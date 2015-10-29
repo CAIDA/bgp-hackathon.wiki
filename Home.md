@@ -1,5 +1,5 @@
-# BGP Hackathon Weekend: Feb 6-7, 2016
-The BGP Hackathon Weekend is scheduled for Feb 6-7th, 2016, the weekend before NANOG66 and the CAIDA AIMS workshop in San Diego.
+# BGP Hackathon: Feb 6-7, 2016
+The BGP Hackathon is scheduled for Feb 6-7th (Sat-Sun), 2016, the weekend before NANOG66 and the CAIDA AIMS workshop in San Diego. The event will take place at the San Diego Supercomputer Center, UC San Diego.
 
 Organizers: CAIDA UC San Diego, BGPMon Colorado State University, University of Southern California, RIPE NCC, Route Views, Universidade Federal de Minas Gerais, FORTH.
 
