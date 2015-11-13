@@ -7,7 +7,7 @@ Organizers: CAIDA / UC San Diego, BGPMon / Colorado State University, University
 
 We will post a call for participation in early December.
 
-In the meantime, if you're interested in attending, sponsoring, or have suggestions for project challenges to work on, contact bgp-hackathon-info at caida.org for more information.
+In the meantime, if you're interested in attending, sponsoring, or have suggestions for project challenges to work on, email us!
 
 How to contribute:
    * join us and come over to hack!
