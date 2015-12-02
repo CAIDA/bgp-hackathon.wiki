@@ -1,18 +1,57 @@
 # BGP Hackathon: Feb 6-7, 2016
-CAIDA, in cooperation with CSU, USC, FORTH, Route Views, RIPE NCC, is organizing a BGP Hackathon to be held on the 6-7th (Saturday and Sunday) of February 2016 at UCSD, the weekend before NANOG66 and the CAIDA AIMS workshop in San Diego. 
+CAIDA, in cooperation with CSU, USC, UFMG, FORTH, Route Views, RIPE
+NCC, will host a BGP Hackathon on the 6-7th of February 2016 at UC San
+Diego (La Jolla, CA, USA).
+The theme of the hackathon is “live BGP measurements and monitoring”.
 
-The theme of the hackathon is live BGP measurements and monitoring. We will provide the participating teams data and a toolbox which include access to live streaming BGP data, the new BGPMon interface, BGP processing tools and APIs, the PEERING testbed, visualization tools, and data-plane active measurement platforms.
+We will provide to the participating teams access to data sources and
+a toolbox: live streaming of BGP data, the new BGPMon interface, BGP
+processing tools and APIs such as the BGPStream opensource software
+framework, the PEERING testbed, RIPE RIS, visualization tools, and
+data-plane active measurement platforms such as CAIDA Ark and RIPE
+Atlas.
+Participating teams will develop code to extend and integrate existing
+open source platforms and tools by demonstrating their utility in
+understanding or solving practical problems (e.g., detecting BGP
+prefix hijacking, evaluating anycast performance, effectively
+visualizing phenomena).
 
-Organizers: CAIDA / UC San Diego, BGPMon / Colorado State University, University of Southern California, RIPE NCC, Route Views, Universidade Federal de Minas Gerais, FORTH.
+The hackathon will be held in San Diego the weekend immediately
+preceding the NANOG conference and the AIMS academic Internet
+measurement workshop.
+The hackathon has a few purposes:
+- bring together these different communities to get them talking,
+  e.g., about what problems operators face that academics may want to
+  research;
+- advertise tools (e.g., PEERING peering.usc.edu, BGPStream
+  bgpstream.caida.org) to the communities and get people familiar with
+  using them, to encourage further use in the future;
+- get people working together on interesting/important problems,
+  hopefully spurring further collaboration on these problems;
+- provide extra incentive for students to attend NANOG.
 
-We will post a call for participation in early December.
+## Format
+Each team of 2-4 people will work on a "challenge".
+The organization committee will propose a set of challenges to
+bootstrap a process based on participants feedback and ideas.
+Participants can propose totally new challenges, modifications to
+existing ones, and mark their preferences.
+The set of potential challenges will be described in a Google doc
+that will evolve in the days preceding the hackathon.
 
-In the meantime, if you're interested in attending, sponsoring, or have suggestions for project challenges to work on, email us!
+On Saturday morning, participants will very briefly introduce their
+interests and ideas and teams will be officially formed. On Saturday
+and Sunday, participants will work together in teams to further
+develop their ideas, culminating in short presentations to the jury on
+Sunday evening and a party to announce the winning teams and
+celebrate everyone's participation.
+During the event, domain-experts will provide support to the teams.
 
-How to contribute:
-   * join us and come over to hack!
-   * help teams as a domain expert
-   * propose projects that hacking teams may pick
-   * offer to join the jury that will assign awards
+Participants are free to work on drafted challenges and on their ideas
+in the days preceding the hackathon. A mailing list and documentation
+will provide support on the platforms/tools/data used in the
+hackathon. However, for the teams to compete in the hackathon for
+prizes, they will have to demonstrate that substantial work was done
+during the two-day event.
 
-Email bgp-hackathon-info at caida.org for information. 
+Food and drinks will be provided throughout the two-day event.
