@@ -55,3 +55,9 @@ prizes, they will have to demonstrate that substantial work was done
 during the two-day event.
 
 Food and drinks will be provided throughout the two-day event.
+
+## Project Challenges
+We are currently defining the pool of possible project challenges and will link to them for review as soon as we are ready to show the first draft. Participants will be asked to narrow down the list of projects based on their interest and areas of expertise.
+
+## Registration
+Registration is not yet open but should be ready by December 11, 2015, if not sooner.  The link to registration will be here when it is made available.
