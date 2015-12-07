@@ -56,10 +56,12 @@ during the two-day event.
 
 Food and drinks will be provided throughout the two-day event.
 
-## Participant Application
-We will be accepting participant applications shortly. Application does not guarantee accepted participation. There is no application fee, and no participation fee.
+## Application to participate
+Application to participate in the 1st BGP Hackathon is open to the general public. Application does not guarantee participation. There is no application fee, and no participation fee.
 
-Participant applications are not yet open but should be ready by December 11, 2015, if not sooner.  The link to participant application will be here when it is made available.
+We will accept applications until one week before the hackathon, or until capacity is reached. 
+
+*The link to participant application will be here when it is made available.*
 
 ## Project Challenges
 We are currently defining the pool of possible project challenges and will link to them for review as soon as we are ready to show the first draft. Participants will be asked to narrow down the list of projects based on their interest and areas of expertise.
