@@ -57,7 +57,7 @@ during the two-day event.
 Food and drinks will be provided throughout the two-day event.
 
 ## Participant Application
-The public is free to apply to be a participant. Application does not guarantee accepted participation. There is no application fee, and no participation fee.
+We will be accepting participant applications shortly. Application does not guarantee accepted participation. There is no application fee, and no participation fee.
 
 Participant applications are not yet open but should be ready by December 11, 2015, if not sooner.  The link to participant application will be here when it is made available.
 
