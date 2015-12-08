@@ -47,7 +47,8 @@ The following is a list of domain experts / mentors available to answer technica
 **Platform/Topics**: RIPE RIS
 
 ## Matthew Luckie
-**Affiliation**: University of Waikato, NZ  
+**Affiliation**: University of Waikato, NZ
+**Platform/Topics**: as-rank, scamper
 
 ## Chiara Orsini
 **Affiliation**: CAIDA, UC San Diego  
