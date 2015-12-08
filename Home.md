@@ -28,3 +28,30 @@ We will accept applications until one week before the hackathon, or until capaci
 
 *The link to participant application will be here when it is made available.*
 
+***
+
+## Sponsors
+   * Comcast
+   * The Internet Society (ISOC)
+   * ACM SIGCOMM
+   * Google NetOps Group
+   * Google Open Source Research Group
+
+#### Organizers
+   * CAIDA: Alberto Dainotti, Alistair King
+   * USC: Ethan Katz-Bassett, Brandon Shlinker
+   * DCC/UFMG: Italo Cunha
+   * FORTH: Xenofontas Dimitropolous
+   * Route Views: John Kemp
+   * CSU/BGPMon: Christos Papadopoulos, Spiros Thanasoulas
+   * RIPE-NCC: Robert Kisteleki, Romeo Zwart, Vesna Manojlovic
+
+#### Special Thanks
+   * Colorado State University
+   * University of Southern California
+   * University of Waikato
+   * RouteViews
+   * RIPE NCC
+   * Universidade Federal de Minas Gerais
+   * FORTH
+   * San Diego Supercomputer Center at UC San Diego
