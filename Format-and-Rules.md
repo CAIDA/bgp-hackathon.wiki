@@ -1,5 +1,5 @@
 # Format and Rules
- Each team of 2-4 people will work on a "challenge". The organization committee will propose a set of challenges to bootstrap feedback and refinement based on community input: participants can propose totally new challenges, modifications to existing ones, and express their preferences. The set of potential challenges is described at [List of Challenges](List-of-Challenges), and will continuously evolve in the days preceding the hackathon.
+ Each team of 2-4 people will work on a "challenge". The organization committee will propose a set of challenges to bootstrap feedback and refinement based on community input: participants can propose totally new challenges, modifications to existing ones, and express their preferences. The set of [potential challenges](List-of-Challenges) will continuously evolve in the days preceding the hackathon.
 
 On Saturday morning, participants will very briefly introduce their interests and ideas and teams will be officially formed. On Saturday and Sunday, participants will work together in teams to hack and develop their ideas, culminating in very short presentations to the jury on Sunday evening and a party to announce the winning teams and celebrate everyone's participation. During the event, [domain-experts](Experts) will provide support to the teams.
 
