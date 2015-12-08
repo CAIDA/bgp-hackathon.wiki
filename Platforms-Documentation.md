@@ -47,7 +47,7 @@ Charthouse is a platform for the storage, and visualization of tens of millions 
 Charthouse is based on the open-source [Graphite](http://graphite.readthedocs.org/en/latest/) framework, and allows interactive exploration of time series data. Results from queries can be visualized using several different techniques (e.g. geographical maps, stacked horizon charts, xy charts, etc.), all of which are implemented in Javascript.
 Although Charthouse has not yet been publicly released, domain-experts will provide support to both to dump their time series data into the Charthouse backend, and to help create novel visualization interfaces.
 
-## BGPmon `[PLACEHOLDER]`
+## BGPmon
 BGPmon is a next generation tool that monitors BGP routing information in real-time. BGPmon gathers BGP data from connected peers and provide realtime routing information in various formats, like XML.
 
 Website: http://www.bgpmon.io
