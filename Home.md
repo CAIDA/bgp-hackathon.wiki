@@ -1,14 +1,15 @@
 # BGP Hackathon: Feb 6-7, 2016
 CAIDA, in cooperation with CSU, USC, UFMG, FORTH, Route Views, RIPE NCC, will host a BGP Hackathon on the 6-7th of February 2016 at UC San Diego (La Jolla, CA, USA). The theme of the hackathon is "live BGP measurements and monitoring." 
 
-See the [Hackathon webpage](http://www.caida.org/workshops/bgp-hackathon/1602/) for more [background and the format of the hackathon](http://www.caida.org/workshops/bgp-hackathon/1602/).
+See the [Hackathon webpage](http://www.caida.org/workshops/bgp-hackathon/1602/) for more background and to [apply as a participant](http://www.caida.org/workshops/bgp-hackathon/1602/apply.xml).
 
-## Application to participate
-Application to participate in the 1st BGP Hackathon is open to the general public. Application does not guarantee participation. There is no application fee, and no participation fee.
-
-We will accept applications until one week before the hackathon, or until capacity is reached. 
-
-*The link to participant application will be here when it is made available.*
+## Noteworthy dates
+|Date|Event|Details|
+|------|-----|-----|
+|Dec 22, 2015|Deadline to apply for travel grant|<sub></sub>|
+|Feb 6-7, 2016|BGP Hackathon|<sub>Saturday, Sunday</sub>|
+|Feb 8-10, 2016|[NANOG San Diego](http://nanog.org/meetings/nanog66/home)|<sub>Monday, Tuesday, Wednesday</sub>|
+|Feb 10-12, 2016|[AIMS 2016 Workshop](http://www.caida.org/workshops/aims/1602/)|<sub>Wednesday, Thursday, Friday</sub>|
 
 ***
 
