@@ -11,6 +11,18 @@ See the [Hackathon webpage](http://www.caida.org/workshops/bgp-hackathon/1602/) 
 |Feb 8-10, 2016|[NANOG San Diego](http://nanog.org/meetings/nanog66/home)|<sub>Monday, Tuesday, Wednesday</sub>|
 |Feb 10-12, 2016|[AIMS 2016 Workshop](http://www.caida.org/workshops/aims/1602/)|<sub>Wednesday, Thursday, Friday</sub>|
 
+## Quick links
+|Resource|Description|
+|---------|-----------|
+|:pencil: **[Apply to Participate](http://www.caida.org/workshops/bgp-hackathon/1602/apply.xml)**|Apply to participate as soon as possible!|
+|:clipboard: [[Agenda]]|Up-to-date agenda|
+|:white_check_mark: [Formats and Rules](https://github.com/CAIDA/bgp-hackathon/wiki/Formats-and-Rules) | Criteria, rules, prizes |
+|:package: [[Platforms Documentation]]|Brief descriptions of platforms available|
+|:dart: [List of Challenges](https://github.com/CAIDA/bgp-hackathon/wiki/List-of-Challenges) | Candidate challenges/projects|
+|:neckbeard: [[Experts]]| List of domain experts / mentors available to ask questions to|
+|:incoming_envelope: [[Mailing Lists]]|Ways to contact people involved with the hackathon|
+|:link: [Hackathon Webpage](http://www.caida.org/workshops/bgp-hackathon/1602/)|Hackathon background and administrative information|
+
 ***
 
 ## Sponsors
