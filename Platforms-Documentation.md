@@ -65,6 +65,15 @@ data to analyze the routing behaviors of the Internet.  Some of the RouteViews
 peers are "live peers" and provide real-time data streams.   The CAIDA BGPstream
 toolkit can be used to work with both the archive data, and the live data peers.
 
+RouteViews data has characteristics of which researchers should be aware.  Firstly, most peers on
+RouteViews are "full table" peers.  This was a design choice, so that operators could see the full table
+view from the perspective of each peer for debugging purposes, as opposed to just owned/advertised prefixes.
+Secondly, some RouteViews collectors are "multihop", while some are located at exchange points.  The multihop
+collectors--such as route-views{2,3,4,6}.routeviews.org-- have peers that are located all over the world.
+The exchange collectors--such as route-views.{paix,eqix,linx,saopaulo,sydney}.routeviews.org-- have peers that
+are located at the specific exchange.  So a researcher might be interested in a single peer at a single exchange,
+and they might reconstruct an entire RIB just from that one peer.
+
 * Website: http://www.routeviews.org
 * Archive: http://archive.routeviews.org
 * Peers: http://www.routeviews.org/peers/peering-status-by-collector.html
