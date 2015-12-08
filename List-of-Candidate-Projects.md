@@ -1,0 +1,298 @@
+This page lists drafts of potential challenges. This list evolves continuously based on new ideas and feedback from the participants and the community.
+
+Some projects have incomplete descriptions, which serve as starting points. Anybody can provide content/criticism to improve them or propose a new challenge.
+
+Feedback/content can be provided in different ways:
+ - in the hackathon application form
+ - writing to bgp-hackathon-info@caida.org
+ - contacting one of the organizers directly
+
+Participants will have the chance to make their final team and challenge selection on the 1st morning of the hackathon event. However, below you will find preliminary associations of participants with challenges based on expressed preferences and/or their expertise.
+
+## ANYCAST-1
+Investigate anycast routing. Various interesting issues:
+ - Understanding routing impact of adding/removing instances
+ - CDNs do a lot of things to make their anycast work well --prepending, communities, selective advertising, regional anycast addresses. How should you decide how to configure your anycast?
+
+Use PEERING to Influence how remote ASes reach your AS. Do informed AS path prepending, rather than tweak and pray :-). Use online feedback to selectively filter announcements to peers, etc.
+
+Use BGPStream (e.g., pybgpstream or bgpreader) to observe changes. Option to coordinate with the challenge on live BGPlay to feed BGPlay, or with challenge [V2] or use other viz. Data plane measurements could generate time series that can be visualized in Charthouse.
+
+**Domain experts that can offer help**: Ethan, Chiara  
+**Interested Participants**: _TBD_
+
+## FAILOVER-1 
+**Motivation**: ASes often connect to multiple providers for better resiliency and performance purposes, which is known as multi-homing. However, BGP backup connections are sometimes tested only when a real outage happens. This is problematic because without testing, potential misconfigurations cannot be promptly identified. As a result, when a BGP outage happens, the failover mechanism could also fail to work.
+
+**Goal**: The goal of this project is to develop a methodology for testing BGP failover mechanisms on the real Internet. For this purpose, the project will collect and analyze real-time feedback from RouteViews and RIPE RIS about how the rest of the Internet is affected when the fail-over happens, i.e., (a) how fast does the Internet converge? (b) does the outage result in persistently unreachable networks? (c) what is the impact on the control plane vs. the data plane? Charthouse and BGPlay can be used to visualize how well or bad the failover mechanisms operate.
+In addition, a possible extension is to test the impact of failures in upstream (rather than directly connected) providers. This can be done by virtually “failing” an upstream AS using BGP path poisoning. In this case too, the effect of the virtual outage of an upstream provider can be measured and analyzed. Related work on LIFEGUARD and POIROOT is necessary background. 
+
+**Tasks**: This project will setup a virtual multi-homed AS using PEERING and then it will test the fail-over mechanisms of the virtual AS. It will use real-time feedback from RouteViews and RIPE RIS to see how the failure is perceived by the rest of the Internet. In addition, data-plane measurements, e.g. using Ark and RIPE Atlas, will be used to measure the effect of the outage on the data plane.  
+
+**Domain experts that can offer help**: Ethan, Chiara    
+**Interested Participants**: _TBD_
+
+## BGPMON-1
+Develop an OpenBMP connector to BGPMon’s cassandra database.
+BGPmon is comprised by a daemon client programs communicating over GRPc. The daemon is responsible
+for accepting messages with BGP data from various sources like MRT files, live BPGds (gobgp) sending
+their incoming messages to their RIBs and BMP daemons. 
+Using our bgp parsing golang libraries we need to:
+
+- implement the configuration of a BMP streaming server communication between the gRPC daemon and client.
+- create the server BMP Session implementation of the interface with the respective Connect/Read/Writes
+- develop appropriate BMP schema annotations for the db backend in cql
+
+**Domain experts that can offer help**: Spiros, Christos  
+**Interested Participants**: _TBD_
+
+## BGPD-1
+Add BMP support to BIRD and/or Quagga
+
+**Proposed by**: John Kemp
+
+**Motivation**: the IETF BMP protocol (https://tools.ietf.org/html/draft-ietf-grow-bmp-16) is now well defined, and is used in all Juniper routers, as well as the Cisco XE/XR routers, and Cisco XRv.  This provides an out-of-band, well-defined data collection mechanism.  The OpenBMP project provides tools for receiving and redistributing BMP collected data. However, while the BIRD (http://bird.network.cz/) and Quagga (http://www.nongnu.org/quagga/) software routers have methods for saving data in MRT, they do not yet support BMP.  A BMP-sender capability would provide real-time (rather than file-based) output, and would integrate with the OpenBMP collection architecture.
+
+**Goal**: Identify and implement the changes required for Quagga and/or BIRD to provide at least partial BMP protocol support.
+
+**Tasks**: 
+ - Study the BMP protocol (https://tools.ietf.org/html/draft-ietf-grow-bmp-16)
+ - Identify and prioritize the changes required to the Quagga and/or BIRD codebases to add BMP support.
+ - Begin implementation of changes
+ - Test implementation using existing (e.g., OpenBMP) tools
+
+**Domain experts that can offer help**: John, Alistair, Spiros, Brandon  
+**Interested Participants**: _TBD_
+
+## BGPD-2 
+Add MPLS support for BIRD / Quagga / gobgp
+MPLS is now supported in Linux kernel 4.1+. BIRD, Quagga, and gobgp do not currently support updating the kernel’s table based on VPN v4/v6 announcements that they receive from peers (thus, they cannot manipulate the data plane).
+
+**Domain experts that can offer help**: John, Spiros, Brandon  
+**Interested Participants**: _TBD_
+
+## BGPD-3 
+Replay BGP updates from BGPStream / MRT / other formats into BGP daemons
+
+**Domain experts that can offer help**: John, Spiros, Brandon, Alistair  
+**Interested Participants**: _TBD_
+
+## ASRANK-1 
+Make ASRank updated automatically continuously (e.g., per day). 
+
+**Proposed by**: Matthew Luckie
+
+**Background**: CAIDA’s AS-rank system is a public-facing website that reports inferences using topology data, including relationships between ASes and a ranking of networks by AS customer cone.  The inferences are made using CAIDA’s AS-relationship inference algorithm using public BGP data.  However, the website is updated only sporadically as the back-end is not automated.  Further, there are many useful operator-focused extensions that could be made to AS-rank utilizing the same sources of data.
+
+**Motivation**: The AS-rank system is not as useful as it could be, because the data quickly becomes stale.  Further, the potential of AS-rank as part of an operator’s toolkit is not yet met.
+
+**Goals**: Automate the AS-rank system from raw data retrieval, to AS relationship inferences, to cleaning and sanitizing data, to building useful features, such as the prefix customer cone (i.e. what prefixes you can expect to receive over a peering session from an AS.
+
+**Tasks**:
+ - update the AS-rank system to be automatically populated with fresh data, at least once a month but could be once per day.
+ - add a “prefix customer cone” feature that allows an operator to obtain a list of address space that they could expect from a neighbor over a peering session.
+ - create a queryable interface to the raw data.
+
+**Domain experts that can offer help**: Matthew, Brad, Amogh  
+**Interested Participants**: _TBD_
+
+## LINKRANK-1
+Develop your own Link-Rank algorithm
+
+**Background**: ASPATHs can be viewed as lists of nodes in a graph: each AS is a node in the graph, whereas ASPATH adjacencies represent links between nodes. Each link can be associated with a weight that is representative of how many AS paths traverse such link. One method for calculating a link “rank” could be  weighted standard deviation over a chosen time period of the previous weight, however it would be important to have a metric/weight which is independent of the number of collectors up at a given time.
+
+**Motivation**: Route-leaks and route-hijacks are often detected utilizing ASPATH change detection. When one of these events happens, new links may appear (e.g. backup links that are now visible because of a different outcome of the BGP decision process), or the preferred routes may start using links that were rather unused before. A Link-Rank algorithm can be used to do baseline leak/hijack detection.
+
+**Goals**: develop your own per-AS Link-Rank algorithm.  Use this algorithm on a test-case to process data of a known route-leak time period.  Experiment with different time periods to determine best performance.
+
+**Tasks**: 
+ - define a link weight that takes into account visibility changes
+ - run this algorithm on a test case (e.g. Malaysia Telekom leak)
+
+**Domain experts that can offer help**: Chiara, Fontas, Ethan, Emile  
+**Interested Participants**: _TBD_
+
+## DATAPLANE-1
+Correlating data plane and control plane path changes
+
+**Motivation**: Data plane path measurements such as traceroutes provide fine-grained (IP-level) paths, but they cannot be refreshed frequently, especially for very diverse platforms like RIPE Atlas, so they go stale before they can be refreshed. Control plane measurements stay fresh--you see every update--but they are at AS granularity. Can we combine to get the best of both worlds?
+
+**Background**:
+It is already known that a BGP path change along a path suggests that overlapping traceroutes may be stale.
+ - Most BGP paths see periods of high churn in between long stable periods.
+   - Most BGP announcements are short-lived.
+   - Most S,D pairs have a dominant path most of the time.
+
+**Goal**:
+Can we extend the usefulness of our traceroutes by:
+ - Caching what the (relevant) BGP state was when a particular traceroute was issued
+ - Marking the traceroute as stale when the BGP state changes
+ - Restoring the traceroute as valid when the BGP state restores
+ - Updated databases on IP and AS metadata:
+   - IP-to-AS mapping
+   - IXP prefixes and IXP AS numbers
+   - Lists of sibling ASes
+
+Project goal is to use BGPStream and existing sets of traceroutes to validate this idea
+
+**Domain experts that can offer help**: Ethan, Italo, Matthew, Young, Emile  
+**Interested Participants**: _TBD_
+
+## BGPSTREAM-1
+Match filters for the BGPStream framework.
+
+**Motivation**: Live data is generally a complete data stream from a set of collectors and/or peers.  Researchers and analysts are however often interested in selecting specific messages based on a set of matching criteria, for example, by prefix, or origin ASN.
+
+**Background**: The current BGPStream filter mechanism is limited to only time, project, collector, and record-type. Users will naturally want to do filtering at a higher level, for example, by prefix, or origin ASN.
+
+**Goal**: Propose and/or begin to develop a filtering component that will integrate with the existing BGPStream library and allow users to easily filter data based on various attributes.
+
+**Tasks**:
+ - Study the BGPStream source code
+ - Design a filtering component that will integrate with the existing BGPStream library.  It should should support both “client-side” filtering (i.e. filtering of records within the BGPStream library), as well as handing off filters for “provider-side” filtering (i.e. filtering of records by the provider). Include in this library the ability to match on the most common BGP message attributes:
+   - Match Prefix
+   - Match Originating ASN	
+   - Match Update Type: Update/Withdrawal
+   - Match ASPath Regexp
+   - Match More specific Prefix
+   - Match Less specific Prefix
+   - Match Community Regexp
+   - Match Extended Community Regexp
+ - Begin implementation of the filter component.
+
+**Domain experts that can offer help**: Alistair, Chiara  
+**Interested Participants**: _TBD_
+
+## TRANSIT-1
+Application-specific Transit over BGP
+
+**Motivation**: ISPs may provide different Service Level Agreements (SLAs) to their customers, associated with latency, bandwidth, and other properties. Customer networks could use different providers (with different SLAs) for different application traffic. For example, they could send mission critical traffic of tele-presence services over a transit AS with a low latency SLA;  or they could send bulk backup traffic to a cloud provider over an AS with SLAs optimised for bandwidth rather than latency. This type of application-specific transit can presently happen only at the level of large IP address prefixes, but not at the level of individual flows, which would be the desired granularity.
+
+**Goal**: The goal of this project is to prototype an application-specific transit service over BGP. The key idea is to use a NAT between the customer AS and its providers, which will remap different classes of flows to different IP prefix blocks, which will be announced to the providers. Different blocks will be announced to different providers and therefore can be subject to different SLAs. Furthermore, the NAT enables applications in the customer network to reside in any prefix block, regardless of the BGP announcements. This way even different flows from the same system (behind a single IP address) could be served by different transit providers under different SLAs.  
+
+**Tasks**: This service will be prototyped on top of the PEERING testbed. 
+
+**Domain experts that can offer help**: Ethan, Brandon, Alistair  
+**Interested Participants**: _TBD_
+
+## HIJACKS-1
+Reaction to hijacks by announcing longer prefix and measure reaction both on data and control plane
+
+**Background**: a fast and effective countermeasure against a prefix hijack consists in announcing the same space de-aggregated (e.g. a /23 as two separate /24s) 
+
+**Goal**: understand how effective and fast is the de-aggregation of the prefix space as a reaction to a possible hijack attack. 
+
+**Tasks**:
+ - detect the hijack of a prefix
+ - split the prefix into sub-prefixes
+ - announce the new sub-prefixes
+ - monitor the convergence times in bgp
+ - monitor with a continuous traceroute the path towards the announced prefixes
+
+**Domain experts that can offer help**: Ethan, Brandon, Chiara, Alberto  
+**Interested Participants**: _TBD_
+
+## RPKI-1
+RPKI beacon measurements + active route announcements to probe ROA cache state
+**Proposed by**: Matthias Waelisch
+
+**Domain experts that can offer help**: Ethan, Brandon, Chiara  
+**Interested Participants**: _TBD_
+
+## HIJACKS-2
+Automated detection of BGP anomalies (e.g., hijacking events)
+
+**Domain experts that can offer help**: Chiara, Alistair, Ethan, Spiros, Christos  
+**Interested Participants**: _TBD_
+
+## OUTAGES-1
+Automated detection of BGP outages.
+
+**using BGPmon**:
+Correlate BGP data stored in the BGPmon keyspaces with our sources of data in the DB
+(ping sweeps? traceroutes? more?) to detect the outage.
+to accomplish:
+- propose an initial schema for the other dataset
+- implement a client program to the db cluster that populates the keyspace
+- either through plain CQL or via using spark write a correlating detector function.we can run that periodically or via signaling the daemon.
+
+**Domain experts that can offer help**: Spiros, Christos  
+**Interested Participants**: _TBD_
+
+## OPENCONFIG-1
+OpenConfig support for Quagga / BIRD / gobgp
+
+**Proposed by**: Anees Shaikh (Google/OpenConfig working group)
+
+**Motivation**:  Despite being a fundamental standard protocol of the global Internet, BGP still requires platform-dependent configuration and management.  This means users who wish to leverage multiple implementations must develop a significant amount of proprietary integration to speak the dialect of each BGP speaker’s management language.
+
+**Background**:  The OpenConfig operator working group is an industry collaboration among network operators to define vendor-neutral data models for configuration and operational state for networking based on operator usage (see www.openconfig.net).  Native support for OpenConfig BGP and routing policy models is now being developed on major commercial platforms including Juniper JUNOS, Cisco IOS-XR, and Arista EOS.
+
+**Goal**:  Develop a management interface for open source BGP speakers that supports the OpenConfig data models
+ - review the YANG data models for BGP and policy from OpenConfig
+ - develop a mapping of supported features (data elements) from the OpenConfig model to the OSS BGP interface (including those features that are not present)
+ - Implement a programmatic API that accepts OpenConfig-based configuration data (e.g., in XML, JSON, etc.) and translates it into corresponding native commands for the software speaker.   The protocol for accepting configuration commands could be NETCONF/RESTCONF, gRPC, or another suitable transport.
+
+**Domain experts that can offer help**: Anees, Ethan, Chiara, Alistair  
+**Interested Participants**: _TBD_
+
+## OPENCONFIG-2 
+OpenConfig-based normalization of configuration and monitoring for research/measurement testbeds (PEERING, BGPStream, BGPMon, RouteViews, RIPE RIS)
+
+**Proposed by**: Anees Shaikh (Google/OpenConfig working group)
+
+**Motivation**:  Experimenters using BGP measurement infrastructure or data sources must configure these testbeds using a variety of platform-specific commands, and similarly handle data (e.g., RIB data, BGP protocol statistics) delivered in different formats.  These per-testbed integrations result in additional effort unrelated to the core experiment goals.
+
+**Background**:  The OpenConfig BGP and RIB data models define a common, vendor-neutral interface for configuring and monitoring BGP, including protocol and policy.  These models can be used to normalize the management and data access interfaces to a variety of BGP measurement testbeds to simplify users’ ability to leverage multiple testbeds or data sources.
+
+**Goal**:  Provide an OpenConfig-based interface to multiple measurement testbeds for configuring BGP behavior (e.g., in PEERING) and to deliver BGP RIB data (e.g., across BGPMon, RouteViews, BGPStream).
+ - Review the YANG data models for BGP protocol, RIB, and routing policy from OpenConfig
+ - Develop a proxy or library that maps OpenConfig-based configuration and monitoring data to and from BGP measurement data sources or measurement testbeds.
+
+**Domain experts that can offer help**: Anees, Ethan, Chiara, Alistair  
+**Interested Participants**: _TBD_
+
+## OPENCONFIG-3
+A framework for operational route verification
+
+**Proposed by**: Anees Shaikh (Google/OpenConfig working group)
+
+**Motivation**:  A primary concern for any Internet-scale network operator is how to ensure that routes originated and received behave as expected (e.g., propagation, filtering) and have properties that comply with those intended.  Currently this requires ad-hoc analyses and infrastructure to collect traces and perform various checks.  A common framework for expressing predicates on routes that would automatically perform checks on specified routes would simplify the problem of route verification.
+
+**Background**:  BGP data sources provide a diverse view of routes across the Internet.  These testbeds can be collectively leveraged to look for specific routes in designated locations to ensure that desired behavior and properties are observed.
+
+**Goal**:
+ - Develop a simple language to express validation predicates on routes, such as specific attribute values, presence of specific community strings, or simply observation that a route appears in a specified RIB.  The language should provide a way to indicate where (e.g., geographic region, a particular router, etc.) predicates should be checked for compliance
+ - Implement a system that checks route predicates based on RIB or UPDATE information from the specified locations -, providing a notification when violations are observed
+
+**Platform dependencies**: could be useful to use LUA interpreter (for the validation language) embedded into a bgpcorsaro plugin, or simply a pybgpstream script.
+
+**Domain experts that can offer help**: Anees, Ethan, Chiara, Alistair  
+**Interested Participants**: _TBD_
+
+## VIZ-1
+Visualization of traceroutes/AS graphs with configurable filters and aggregations	
+
+It would be useful to be able to display variables related to performance.
+
+**Domain experts that can offer help**: Massimo, Brad, Young, Matthew  
+**Interested Participants**: _TBD_
+
+## VIZ-2
+Live BGPlay service with input provided by BGPStream. 
+**Proposed by**: Massimo Candela
+
+**Motivation**: Operators and researchers are interested in visualizing changes in the AS topology when doing post-event analysis. Currently RIPE Stat makes available a BGPlay [https://stat.ripe.net/widget/bgplay] instance for visualizing historical BGP data, but they do not yet support visualizing live data, nor will they support RouteViews data.
+
+**Background**: The BGPlay client has been recently upgraded to support live visualization of BGP data, and a proof-of-concept integration with BGPStream has been developed [a link will soon be available].
+
+**Goal**: Develop a working prototype of a service that provides live data to BGPlay using BGPStream.
+
+**Tasks**: 
+ - Implementing a BGPView consumer that maintains a copy of the most recent “RIB” in a redis (or similar) database. This database must support efficient queries by prefix and it should also support queries by origin ASN.
+(a proof-of-concept consumer that dumps to ASCII a hard-coded subset of the “RIB” will be available)
+ - Implement WebSocket server that supports the BGPlay protocol and can retrieve relevant RIB entries (based on the prefixes/ASNs selected by the user) from redis as well as streaming updates directly from BGPStream. (a proof-of-concept version of this server that supports a hard-coded set of pfxes will be available)
+Note: It would be nice if this server did not need to have one BGPStream instance for each client since prefix-level filtering is done client-side. I.e. read the full stream once, and route updates to the appropriate clients.
+
+**Domain experts that can offer help**: Massimo, Alistair  
+**Interested Participants**: _TBD_
