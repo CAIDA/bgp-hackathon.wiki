@@ -202,7 +202,7 @@ RPKI beacon measurements + active route announcements to probe ROA cache state
 ## HIJACKS-2
 Automated detection of BGP anomalies (e.g., hijacking events)
 
-**Domain experts that can offer help**: Chiara, Alistair, Ethan, Spiros, Christos  
+**Domain experts that can offer help**: Alberto, Chiara, Alistair, Ethan, Spiros, Christos  
 **Interested Participants**: _TBD_
 
 ## OUTAGES-1
