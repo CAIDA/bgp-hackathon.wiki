@@ -17,8 +17,8 @@ See the [Hackathon webpage](http://www.caida.org/workshops/bgp-hackathon/1602/) 
    * Comcast
    * The Internet Society (ISOC)
    * ACM SIGCOMM
-   * Google NetOps Group
-   * Google Open Source Research Group
+   * Google NetOps Group and Open Source Research Group
+   * US National Science Foundation (NSF)
 
 #### Organizers
    * CAIDA: Alberto Dainotti, Alistair King
@@ -29,12 +29,4 @@ See the [Hackathon webpage](http://www.caida.org/workshops/bgp-hackathon/1602/) 
    * CSU/BGPMon: Christos Papadopoulos, Spiros Thanasoulas
    * RIPE-NCC: Robert Kisteleki, Romeo Zwart, Vesna Manojlovic
 
-#### Special Thanks
-   * Colorado State University
-   * University of Southern California
-   * University of Waikato
-   * RouteViews
-   * RIPE NCC
-   * Universidade Federal de Minas Gerais
-   * FORTH
-   * San Diego Supercomputer Center at UC San Diego
+
