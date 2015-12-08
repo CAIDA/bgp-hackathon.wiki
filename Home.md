@@ -6,6 +6,7 @@ See the [Hackathon webpage](http://www.caida.org/workshops/bgp-hackathon/1602/) 
 ## Noteworthy dates
 |Date|Event|Details|
 |------|-----|-----|
+|Dec 8, 2015|[Application to participate](http://www.caida.org/workshops/bgp-hackathon/1602/apply.xml) open|<sub></sub>|
 |Dec 22, 2015|Deadline to apply for travel grant|<sub></sub>|
 |Feb 6-7, 2016|BGP Hackathon|<sub>Saturday, Sunday</sub>|
 |Feb 8-10, 2016|[NANOG San Diego](http://nanog.org/meetings/nanog66/home)|<sub>Monday, Tuesday, Wednesday</sub>|
