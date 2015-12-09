@@ -42,6 +42,10 @@ The following is a list of domain experts / mentors available to answer technica
 **Affiliation**: CAIDA, UC San Diego  
 **Platform/Topics**: BGPStream, Charthouse
 
+## Robert Kisteleki
+**Affiliation**: RIPE NCC  
+**Platform/Topics**: RIPE Atlas, RIPE RIS, RIPE Stat
+
 ## Maxim Lapan
 **Affiliation**: RIPE NCC  
 **Platform/Topics**: RIPE RIS
