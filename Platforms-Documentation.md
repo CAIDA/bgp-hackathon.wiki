@@ -25,8 +25,12 @@ Documentation:
  * http://www.caida.org/data/active/ipv4_routed_24_topology_dataset.xml
 
 ## RIPE Atlas
+An active Internet measurement network with over 9000 vantage points. Data provided by RIPE Atlas include description about existing measurements and vantage points, as well as measurement results in downloadable and real-time streaming formats.
+
+Members of the RIPE Atlas team will support the participants with information, use cases, and most importantly, credits that can be used to execute measurements on the fly, for example to correlate BGP events with data plane changes or compare control/data plane.
 
 Website: https://atlas.ripe.net/
+Documentation index: https://atlas.ripe.net/docs/
 
 ## BGPStream
 BGPStream is an open-source software framework for live and
