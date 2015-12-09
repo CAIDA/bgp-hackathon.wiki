@@ -29,8 +29,8 @@ An active Internet measurement network with over 9000 vantage points. Data provi
 
 Members of the RIPE Atlas team will support the participants with information, use cases, and most importantly, credits that can be used to execute measurements on the fly, for example to correlate BGP events with data plane changes or compare control/data plane.
 
-Website: https://atlas.ripe.net/
-Documentation index: https://atlas.ripe.net/docs/
+* Website: https://atlas.ripe.net/
+* Documentation index: https://atlas.ripe.net/docs/
 
 ## BGPStream
 BGPStream is an open-source software framework for live and
@@ -64,9 +64,9 @@ Website: https://www.ripe.net/analyse/internet-measurements/routing-information-
 ## RIPEstat
 RIPEstat is a web-based interface that provides "everything you ever wanted to know" about IP address space, Autonomous System Numbers (ASNs), and related information for hostnames and countries in one place. It presents registration and routing data, DNS data, geographical information, abuse contacts and more from the RIPE NCC's internal data sets as well as from external sources, such as other Regional Internet Registries and IANA. RIPEstat's main web-based interface presents this information in the form of widgets that can be embedded on any webpage. It also provides an API to access the raw data for use in advanced applications.
 
-Website: https://stat.ripe.net/
-Widgets: https://stat.ripe.net/widget/list
-Data API: https://stat.ripe.net/docs/data_api
+* Website: https://stat.ripe.net/
+* Widgets: https://stat.ripe.net/widget/list
+* Data API: https://stat.ripe.net/docs/data_api
 
 
 ## RouteViews
