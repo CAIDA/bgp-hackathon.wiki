@@ -27,11 +27,12 @@ See the [Hackathon webpage](http://www.caida.org/workshops/bgp-hackathon/1602/) 
 ***
 
 ## Sponsors
-   * Comcast
-   * The Internet Society (ISOC)
    * ACM SIGCOMM
+   * Comcast
    * Google NetOps Group and Open Source Research Group
+   * The Internet Society (ISOC)
    * US National Science Foundation (NSF)
+   * San Diego Supercomputer Center
 
 #### Organizers
    * CAIDA: Alberto Dainotti, Alistair King
