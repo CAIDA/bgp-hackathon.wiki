@@ -9,6 +9,24 @@ Feedback/content can be provided in different ways:
 
 Participants will have the chance to make their final team and challenge selection on the 1st morning of the hackathon event. However, below you will find preliminary associations of participants with challenges based on expressed preferences and/or their expertise.
 
+
+## IXP-1
+**Motivation**: At IXPs route servers are a vital instance to support the exchange of routes amongst its members. In contrast to bilateral peering links between two ASes, the usage of an route server still has major drawbacks. One limitation is that peers do not receive information about other peers going up or down. They only see BGP updates, or in worst case BGP withdraws. In order to improve the peering with route servers compared to bilateral peerings, an additional entity should signal peers going up or down through BMP. IXP members may integrate BMP into their management systems to, e.g., prefer more stable peers.
+Currently, BIRD is the dominant route server implementation for IXPs. However, it is lacking a BMP implementation. This issue is addressed within another challenge of the Hackathon. As large IXPs have up to 1000 peers, the burden of handling such a large number of BMP sessions would add additional load to route servers. Such an architecture is not beneficial from a resilience point of view. Thus, an independent application called BMP multiplexer is proposed. The BMP multiplexer connects to the route server via a single BMP session. The multitude of BMP sessions to the peers are handled by the BMP multiplexer. All peers receive the redistributed information of the BMP multiplexer.
+
+**Implementation details**: The BMP multiplexer should be a stand-alone application. It should be configurable which BMP message are redistributed, e.g., limited to only peer up/down notifications. The BMP multiplexer should be route server independent with respect to the huge number of route server implementations such as Quagga, Bird, or GoBGP. The BMP multiplexer should scale up to 1000+ concurrent BMP sessions.
+
+**Tasks**:
+- Study BMP protocol
+- Study OpenBMP / other BMP implementations
+- Design a scalable BMP multiplexer. Try to reuse as much as possible from OpenBMP / other BMP implementations
+- Begin implementation of the BMP multiplexer
+- Test implementation using OpenBMP and self-developed scalability tools
+
+**Proposed by**: DE-CIX  
+**Domain experts that can offer help**: _TBD_  
+**Interested Participants**: Daniel Kopp, Christoph Dietzel  
+
 ## ANYCAST-1
 Investigate anycast routing. Various interesting issues:
  - Understanding routing impact of adding/removing instances
