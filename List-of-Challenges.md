@@ -190,7 +190,7 @@ Application-specific Transit over BGP
 
 **Tasks**: This service will be prototyped on top of the PEERING testbed. 
 
-**Domain experts that can offer help**: Ethan, Brandon, Alistair  
+**Domain experts that can offer help**: Ethan, Brandon, Alistair, Fontas  
 **Interested Participants**: _TBD_
 
 ## HIJACKS-1
