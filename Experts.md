@@ -70,8 +70,12 @@ The following is a list of domain experts / mentors available to answer technica
 **Affiliation**: University of Southern California  
 **Platform/Topics**: PEERING
 
+## Ítalo Cunha
+**Affiliation**: Universidade Federal de Minas Gerais  
+**Platform/Topics**: PEERING
+
 ## Anees Shaihk
-**Affiliation**: Google
+**Affiliation**: Google  
 **Platform/Topics**: OpenConfig
 
 ## Spiros Thanasoulas
