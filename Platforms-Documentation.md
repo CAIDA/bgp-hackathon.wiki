@@ -1,6 +1,6 @@
 Platforms available for the hackathon are described below.
 
-Check this page for updates in the weeks preceding the hackathon, since we will keep adding docs and info.
+**Periodically check this page for updates** in the weeks preceding the hackathon, since we will keep adding docs and info.
 
 ## Peering
 
