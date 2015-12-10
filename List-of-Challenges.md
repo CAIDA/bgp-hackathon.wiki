@@ -1,4 +1,4 @@
-This page lists drafts of potential challenges. This list evolves continuously based on new ideas and feedback from the participants and the community.
+This page lists drafts of potential challenges. **This list evolves continuously** based on new ideas and feedback from the participants and the community.
 
 Some projects have incomplete descriptions, which serve as starting points. Anybody can provide content/criticism to improve them or propose a new challenge.
 
