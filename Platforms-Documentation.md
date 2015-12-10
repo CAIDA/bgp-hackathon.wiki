@@ -4,7 +4,7 @@ Platforms available for the hackathon are described below.
 
 ## Peering
 
-PEERING is a system that enables safe, secure, and tightly controlled access for researchers and educators to the Internet routing system.  Traditionally, the barriers to conduct Internet routing experiments hindered progress.  To experiment with novel routing ideas or to understand aspects of the current routing ecosystem, researchers need the ability to actively participate in this ecosystem by emulating an autonomous system (AS).  PEERING operates an autonomous system and has points of presence (PoPs) at multiple Internet Exchange Points and universities.  The testbed can multiplex multiple simultaneous research experiments, each of which independently makes routing decisions and sends and receives traffic.
+PEERING is a system that enables safe, secure, and tightly controlled access for researchers and educators to the Internet routing system.  Traditionally, the barriers to conduct Internet routing experiments hindered progress.  To experiment with novel routing ideas or to understand aspects of the current routing ecosystem, researchers need the ability to actively participate in this ecosystem by emulating an autonomous system (AS).  PEERING operates an autonomous system and has points of presence (PoPs) at multiple Internet Exchange Points and universities.  The testbed can multiplex multiple simultaneous research experiments, each of which independently makes announcements and routing decisions as well as exchange traffic with the real Internet.
 
 Website: http://peering.usc.edu  
 Documentation: `under construction`
