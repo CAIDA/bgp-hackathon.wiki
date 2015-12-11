@@ -9,6 +9,10 @@ The following is a list of domain experts / mentors available to answer technica
 **Affiliation**: RIPE NCC  
 **Platform/Topics**: BGPlay, RIPE Atlas, RIPE RIS, RIPE Stat
 
+## Ítalo Cunha
+**Affiliation**: Universidade Federal de Minas Gerais  
+**Platform/Topics**: PEERING
+
 ## Alberto Dainotti
 **Affiliation**: CAIDA, UC San Diego  
 **Platform/Topics**: BGPStream, Charthouse
@@ -70,9 +74,6 @@ The following is a list of domain experts / mentors available to answer technica
 **Affiliation**: University of Southern California  
 **Platform/Topics**: PEERING
 
-## Ítalo Cunha
-**Affiliation**: Universidade Federal de Minas Gerais  
-**Platform/Topics**: PEERING
 
 ## Anees Shaihk
 **Affiliation**: Google  
@@ -81,3 +82,7 @@ The following is a list of domain experts / mentors available to answer technica
 ## Spiros Thanasoulas
 **Affiliation**: Colorado State University  
 **Platform/Topics**: BGPmon
+
+##Matthias Wählisch  (available by email before the hackathon -- [website](http://www.inf.fu-berlin.de/users/waehl/)  
+**Affiliation**: Freie Universität Berlin  
+**Platform/Topics**: RPKI, [RTRlib](https://github.com/rtrlib/rtrlib)  
