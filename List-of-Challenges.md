@@ -9,6 +9,35 @@ Feedback/content can be provided in different ways:
 
 Participants will have the chance to make their final team and challenge selection on the 1st morning of the hackathon event. However, below you will find preliminary associations of participants with challenges based on expressed preferences and/or their expertise.
 
+## RPKI-1
+
+**Motivation:**
+Identify prefix hijacks.
+
+**Background:**
+The Resource Public Key Infrastucture (RPKI) is a security framework dedicated to securing the Internet routing infrastructure. It uses cryptographic certificates to prove the ownership of Internet number resources (i.e. AS numbers and IP prefixes). Part of the RPKI are Route Origin Authorization (ROA) objects, which authorizes an autonomous system to originate one or more prefixes. 
+
+**Goals:**
+Validate BGP updates based on RPKI data, i.e., check if the origin AS of an IP prefix is authorized to announce this prefix. Compare the validation outcome with other approaches (e.g., heuristics developed during the hackathon). Discuss invalid BGP updates (do they indicate a mistake in the BGP announcements or in the RPKI data?).
+
+**Tasks:**
+
+* Extend BGPStream to perform RPKI live validation using the [RTRlib](https://github.com/rtrlib/rtrlib).
+* Verify your implementation by, for example,
+  * observing [(RPKI) Routing Beacons](https://www.ripe.net/analyse/internet-measurements/routing-information-service-ris/current-ris-routing-beacons).
+  * injecting incorrect routes in PEERING.
+* Analyse all BGP updates (how many invalids, valids, and not found?).
+* Analyze invalid BGP updates in more detail (see [SIGCOMM'12](http://conferences.sigcomm.org/sigcomm/2012/paper/sigcomm/p103.pdf), for example).
+
+
+**Background Literature:**
+* G. Huston, R. Bush: [Securing BGP](http://www.cisco.com/web/about/ac123/ac147/archived_issues/ipj_14-2/142_bgp.html), In: The Internet Protocol Journal, Volume 14, No. 2.
+* [IETF Secure Inter-Domain Routing](http://datatracker.ietf.org/wg/sidr/charter/), in particular [RFC 6811](https://tools.ietf.org/html/rfc6811).
+* S. Goldberg: [Why Is It Taking So Long to Secure Internet Routing?](http://queue.acm.org/detail.cfm?id=2668966), In: The Communications of the ACM (ACM Queue). October 2014.
+
+**Proposed by**: Matthias Wählisch  
+**Domain experts that can offer help:** Ethan, Brandon, Chiara, Matthias  
+**Interested Participants:** Andreas Reuter, Robert Schmidt, ...
 
 ## IXP-1
 **Motivation**: At IXPs route servers are a vital instance to support the exchange of routes amongst its members. In contrast to bilateral peering links between two ASes, the usage of an route server still has major drawbacks. One limitation is that peers do not receive information about other peers going up or down. They only see BGP updates, or in worst case BGP withdraws. In order to improve the peering with route servers compared to bilateral peerings, an additional entity should signal peers going up or down through BMP. IXP members may integrate BMP into their management systems to, e.g., prefer more stable peers.
