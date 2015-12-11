@@ -83,6 +83,7 @@ The following is a list of domain experts / mentors available to answer technica
 **Affiliation**: Colorado State University  
 **Platform/Topics**: BGPmon
 
-##Matthias Wählisch  (available by email before the hackathon -- [website](http://www.inf.fu-berlin.de/users/waehl/)  
+##Matthias Wählisch  
+([available](http://www.inf.fu-berlin.de/users/waehl/) by email before the hackathon)  
 **Affiliation**: Freie Universität Berlin  
 **Platform/Topics**: RPKI, [RTRlib](https://github.com/rtrlib/rtrlib)  
