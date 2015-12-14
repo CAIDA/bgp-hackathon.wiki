@@ -1,6 +1,7 @@
 This page lists drafts of potential challenges. **This list evolves continuously** based on new ideas and feedback from the participants and the community.
 
-Some projects have incomplete descriptions, which serve as starting points. Anybody can provide content/criticism to improve them or propose a new challenge.
+### Feedback welcome! We're open to new project suggestions!
+Some projects have incomplete descriptions, which serve as starting points. **Anybody can provide content/criticism to improve them or propose a new challenge.**
 
 Feedback/content can be provided in different ways:
  - in the hackathon application form
@@ -8,6 +9,8 @@ Feedback/content can be provided in different ways:
  - contacting one of the organizers directly
 
 Participants will have the chance to make their final team and challenge selection on the 1st morning of the hackathon event. However, below you will find preliminary associations of participants with challenges based on expressed preferences and/or their expertise.
+
+***
 
 ## RPKI-1
 
@@ -343,3 +346,4 @@ Note: It would be nice if this server did not need to have one BGPStream instanc
 
 **Domain experts that can offer help**: Massimo, Alistair  
 **Interested Participants**: _TBD_
+***
