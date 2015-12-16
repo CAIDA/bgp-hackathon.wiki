@@ -23,12 +23,12 @@ Each component participating mPlane is provided with an interface, namely, the [
 In other words, by building an mPlane proxy for BGPStream we would allow it to expose its capabilities to other mPlane repositories, clients and reasoners spread around the Internet.
 
 **Goals:**
-The goal of the mPlane team participating the BGP Hackaton will be building an mPlane proxy for BGPStream to let it return its measurement results to other mPlane entities. For instance, it will be possible to visualize time series provided by BGPStream in a of [Graphite](http://graphite.wikidot.com/start) repository in Politecnico di Torino premises, or to allow mPlane reasoners interact with it
+The goal of the mPlane team participating the BGP Hackaton will be building an mPlane proxy for BGPStream to let it return its measurement results to other mPlane entities. For instance, it will be possible to visualize time series provided by BGPStream in a of [Graphite](http://graphite.wikidot.com/start) repository in Politecnico di Torino premises, or to allow mPlane reasoners interact with it.
 
 **Tasks:**
 * Study the BGPStream functionalities.
 * Design and develop the mPlane proxy for BGPStream.
-* Test the measurement exporting capabilities.
+* Test BGPStream's proxy capabilities for measurement exporting.
 * Visualize the queried results.
 
 **Proposed by**: Ali Safari Khatouni, Stefano Traverso
