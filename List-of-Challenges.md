@@ -12,6 +12,30 @@ Participants will have the chance to make their final team and challenge selecti
 
 ***
 
+## MPLANE-1
+
+**Motivation:**
+[mPlane](http://www.ict-mplane.eu/) is a European FP7 IP project whose aim is the definition of a protocol for the automatic interaction among active/passive probes, repositories for measurement collection and intelligent reasoners for iterative analysis.
+With its integration into mPlane, BGPStream will be able to export its measurement data to other repositories and reasoners participating mPlane. Most of all, it would be the first source of BGP data available in the mPlame framework.
+
+**Background:**
+Each component participating mPlane is provided with an interface, namely, the [mPlane proxy](https://github.com/fp7mplane/components). It consists of a simple piece of Python3 code which leverages the [reference implementation of the mPlane protocol](https://github.com/fp7mplane/protocol-ri) to expose the capabilities of the component. These capabilities can be, e.g., running and/or collecting measurements in the case of a probe, performing analytics tasks in the case of an repository, launching specific iterative tasks in the case of a reasoner.
+In other words, by building an mPlane proxy for BGPStream we would allow it to expose its capabilities to other mPlane repositories, clients and reasoners spread around the Internet.
+
+**Goals:**
+The goal of the mPlane team participating the BGP Hackaton will be building an mPlane proxy for BGPStream to let it return its measurement results to other mPlane entities. For instance, it will be possible to visualize time series provided by BGPStream in a of [Graphite](http://graphite.wikidot.com/start) repository in Politecnico di Torino premises, or to allow mPlane reasoners interact with it
+
+**Tasks:**
+* Study the BGPStream functionalities.
+* Design and develop the mPlane proxy for BGPStream.
+* Test the measurement exporting capabilities.
+* Visualize the queried results.
+
+**Proposed by**: Ali Safari Khatouni, Stefano Traverso
+**Domain experts that can offer help:** Ali Safari Khatouni, Stefano Traverso
+**Interested Participants:** Ali Safari Khatouni, Danilo Giordano
+**Contacts:** ali.safari[at]polito.it, stefano.traverso[at]polito.it
+
 ## RPKI-1
 
 **Motivation:**
