@@ -31,10 +31,10 @@ The goal of the mPlane team participating the BGP Hackaton will be building an m
 * Test BGPStream's proxy capabilities for measurement exporting.
 * Visualize the queried results.
 
-**Proposed by**: Ali Safari Khatouni, Stefano Traverso
-**Domain experts that can offer help:** Ali Safari Khatouni, Stefano Traverso
-**Interested Participants:** Ali Safari Khatouni, Danilo Giordano
-**Contacts:** ali.safari[at]polito.it, stefano.traverso[at]polito.it
+**Proposed by**: Ali Safari Khatouni, Stefano Traverso  
+**Domain experts that can offer help:** Ali Safari Khatouni, Stefano Traverso  
+**Interested Participants:** Ali Safari Khatouni, Danilo Giordano  
+**Contacts:** ali.safari[at]polito.it, stefano.traverso[at]polito.it  
 
 ## RPKI-1
 
