@@ -3,6 +3,12 @@ CAIDA, in cooperation with CSU, USC, UFMG, FORTH, Route Views, RIPE NCC, will ho
 
 See the [Hackathon webpage](http://www.caida.org/workshops/bgp-hackathon/1602/) for background information and to [apply as a participant](http://www.caida.org/workshops/bgp-hackathon/1602/apply.xml).
 
+## News and Updates
+|Date|Announcement|
+|---|---|
+|Dec&nbsp;18,&nbsp;2015|Only a few more days to apply for travel grants (Tuesday, Dec 22)! Space at the hotel within walking distance from the hackathon site is filling up, so we're only going to make reservations for as many people as we have accepted! Late applicants will have to book their own hotels at another location and make their own transportation arrangements to get to the hackathon site on campus!|
+|Dec&nbsp;16,&nbsp;2015|Feedback and suggestions on new challenges are welcome! Added [IXP-1](https://github.com/CAIDA/bgp-hackathon/wiki/List-of-Challenges#ixp-1) and [MPLANE-1](https://github.com/CAIDA/bgp-hackathon/wiki/List-of-Challenges#mplane-1) to the challenge list.|
+
 ## Noteworthy dates
 |Date|Event|Details|
 |------|-----|-----|
