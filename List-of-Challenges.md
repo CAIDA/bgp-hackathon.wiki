@@ -23,7 +23,7 @@ Each component participating mPlane is provided with an interface, namely, the [
 In other words, by building an mPlane proxy for BGPStream we would allow it to expose its capabilities to other mPlane repositories, clients and reasoners spread around the Internet.
 
 **Goals:**
-The goal of the mPlane team participating the BGP Hackaton will be building an mPlane proxy for BGPStream to let it return its measurement results to other mPlane entities. For instance, it will be possible to visualize time series provided by BGPStream in a of [Graphite](http://graphite.wikidot.com/start) repository in Politecnico di Torino premises, or to allow mPlane reasoners interact with it.
+The goal of the mPlane team participating the BGP Hackathon will be building an mPlane proxy for BGPStream to let it return its measurement results to other mPlane entities. For instance, it will be possible to visualize time series provided by BGPStream in a of [Graphite](http://graphite.wikidot.com/start) repository in Politecnico di Torino premises, or to allow mPlane reasoners interact with it.
 
 **Tasks:**
 * Study the BGPStream functionalities.
@@ -42,7 +42,7 @@ The goal of the mPlane team participating the BGP Hackaton will be building an m
 Identify prefix hijacks.
 
 **Background:**
-The Resource Public Key Infrastucture (RPKI) is a security framework dedicated to securing the Internet routing infrastructure. It uses cryptographic certificates to prove the ownership of Internet number resources (i.e. AS numbers and IP prefixes). Part of the RPKI are Route Origin Authorization (ROA) objects, which authorizes an autonomous system to originate one or more prefixes. 
+The Resource Public Key Infrastructure (RPKI) is a security framework dedicated to securing the Internet routing infrastructure. It uses cryptographic certificates to prove the ownership of Internet number resources (i.e. AS numbers and IP prefixes). Part of the RPKI are Route Origin Authorization (ROA) objects, which authorizes an autonomous system to originate one or more prefixes. 
 
 **Goals:**
 Validate BGP updates based on RPKI data, i.e., check if the origin AS of an IP prefix is authorized to announce this prefix. Compare the validation outcome with other approaches (e.g., heuristics developed during the hackathon). Discuss invalid BGP updates (do they indicate a mistake in the BGP announcements or in the RPKI data?).
@@ -63,7 +63,7 @@ Validate BGP updates based on RPKI data, i.e., check if the origin AS of an IP p
 * S. Goldberg: [Why Is It Taking So Long to Secure Internet Routing?](http://queue.acm.org/detail.cfm?id=2668966), In: The Communications of the ACM (ACM Queue). October 2014.
 
 **Proposed by**: Matthias Wählisch  
-**Domain experts that can offer help:** Ethan, Brandon, Chiara, Matthias  
+**Domain experts that can offer help:** Ethan Katz-Bassett, Brandon Schlinker, Chiara Orsini, Matthias Wählisch  
 **Interested Participants:** Andreas Reuter, Robert Schmidt, ...
 
 ## IXP-1
@@ -96,7 +96,7 @@ Use PEERING to Influence how remote ASes reach your AS. Do informed AS path prep
 
 Use BGPStream (e.g., pybgpstream or bgpreader) to observe changes. Option to coordinate with the challenge on live BGPlay to feed BGPlay, or with challenge [V2] or use other viz. Data plane measurements could generate time series that can be visualized in Charthouse.
 
-**Domain experts that can offer help**: Ethan, Chiara  
+**Domain experts that can offer help**: Ethan Katz-Bassett, Chiara Orsini  
 **Interested Participants**: _TBD_
 
 ## FAILOVER-1 
@@ -107,7 +107,7 @@ In addition, a possible extension is to test the impact of failures in upstream 
 
 **Tasks**: This project will setup a virtual multi-homed AS using PEERING and then it will test the fail-over mechanisms of the virtual AS. It will use real-time feedback from RouteViews and RIPE RIS to see how the failure is perceived by the rest of the Internet. In addition, data-plane measurements, e.g. using Ark and RIPE Atlas, will be used to measure the effect of the outage on the data plane.  
 
-**Domain experts that can offer help**: Ethan, Chiara    
+**Domain experts that can offer help**: Ethan Katz-Bassett, Chiara Orsini     
 **Interested Participants**: _TBD_
 
 ## BGPMON-1
@@ -121,7 +121,7 @@ Using our bgp parsing golang libraries we need to:
 - create the server BMP Session implementation of the interface with the respective Connect/Read/Writes
 - develop appropriate BMP schema annotations for the db backend in cql
 
-**Domain experts that can offer help**: Spiros, Christos  
+**Domain experts that can offer help**: Spiros Thanasoulas, Christos Papadopoulos
 **Interested Participants**: _TBD_
 
 ## BGPD-1
@@ -139,20 +139,20 @@ Add BMP support to BIRD and/or Quagga
  - Begin implementation of changes
  - Test implementation using existing (e.g., OpenBMP) tools
 
-**Domain experts that can offer help**: John, Alistair, Spiros, Brandon  
+**Domain experts that can offer help**: John Kemp, Alistair King, Spiros Thanasoulas, Brandon Schlinker
 **Interested Participants**: _TBD_
 
 ## BGPD-2 
 Add MPLS support for BIRD / Quagga / gobgp
 MPLS is now supported in Linux kernel 4.1+. BIRD, Quagga, and gobgp do not currently support updating the kernel’s table based on VPN v4/v6 announcements that they receive from peers (thus, they cannot manipulate the data plane).
 
-**Domain experts that can offer help**: John, Spiros, Brandon  
+**Domain experts that can offer help**: John Kemp, Spiros Thanasoulas, Brandon Schlinker  
 **Interested Participants**: _TBD_
 
 ## BGPD-3 
 Replay BGP updates from BGPStream / MRT / other formats into BGP daemons
 
-**Domain experts that can offer help**: John, Spiros, Brandon, Alistair  
+**Domain experts that can offer help**: John Kemp, Spiros Thanasoulas, Brandon Schlinker, Alistair King
 **Interested Participants**: _TBD_
 
 ## ASRANK-1 
@@ -171,7 +171,7 @@ Make ASRank updated automatically continuously (e.g., per day).
  - add a “prefix customer cone” feature that allows an operator to obtain a list of address space that they could expect from a neighbor over a peering session.
  - create a queryable interface to the raw data.
 
-**Domain experts that can offer help**: Matthew, Brad, Amogh  
+**Domain experts that can offer help**: Matthew Luckie, Brad Huffaker, Amogh Dhamdhere  
 **Interested Participants**: _TBD_
 
 ## LINKRANK-1
@@ -187,7 +187,7 @@ Develop your own Link-Rank algorithm
  - define a link weight that takes into account visibility changes
  - run this algorithm on a test case (e.g. Malaysia Telekom leak)
 
-**Domain experts that can offer help**: Chiara, Fontas, Ethan, Emile  
+**Domain experts that can offer help**: Chiara Orsini, Fontas Dimitropoulos, Ethan Katz-Bassett, Emile Aben
 **Interested Participants**: _TBD_
 
 ## DATAPLANE-1
@@ -213,7 +213,7 @@ Can we extend the usefulness of our traceroutes by:
 
 Project goal is to use BGPStream and existing sets of traceroutes to validate this idea
 
-**Domain experts that can offer help**: Ethan, Italo, Matthew, Young, Emile  
+**Domain experts that can offer help**: Ethan Katz-Bassett, Italo Cunha, Matthew Luckie, Young Hyun, Emile Aben
 **Interested Participants**: _TBD_
 
 ## BGPSTREAM-1
@@ -238,7 +238,7 @@ Match filters for the BGPStream framework.
    - Match Extended Community Regexp
  - Begin implementation of the filter component.
 
-**Domain experts that can offer help**: Alistair, Chiara  
+**Domain experts that can offer help**: Alistair King, Chiara Orsini
 **Interested Participants**: _TBD_
 
 ## TRANSIT-1
@@ -250,7 +250,7 @@ Application-specific Transit over BGP
 
 **Tasks**: This service will be prototyped on top of the PEERING testbed. 
 
-**Domain experts that can offer help**: Ethan, Brandon, Alistair, Fontas  
+**Domain experts that can offer help**: Ethan Katz-Bassett, Brandon Schlinker, Alistair King, Fontas Dimitropoulos
 **Interested Participants**: _TBD_
 
 ## HIJACKS-1
@@ -267,20 +267,20 @@ Reaction to hijacks by announcing longer prefix and measure reaction both on dat
  - monitor the convergence times in bgp
  - monitor with a continuous traceroute the path towards the announced prefixes
 
-**Domain experts that can offer help**: Ethan, Brandon, Chiara, Alberto  
+**Domain experts that can offer help**: Ethan Katz-Bassett, Brandon Schlinker, Chiara Orsini, Alberto Dainotti
 **Interested Participants**: _TBD_
 
 ## RPKI-1
 RPKI beacon measurements + active route announcements to probe ROA cache state
 **Proposed by**: Matthias Waelisch
 
-**Domain experts that can offer help**: Ethan, Brandon, Chiara  
+**Domain experts that can offer help**: Ethan Katz-Bassett, Brandon Schlinker, Chiara Orsini
 **Interested Participants**: _TBD_
 
 ## HIJACKS-2
 Automated detection of BGP anomalies (e.g., hijacking events)
 
-**Domain experts that can offer help**: Alberto, Chiara, Alistair, Ethan, Spiros, Christos  
+**Domain experts that can offer help**: Alberto Dainotti, Chiara Orsini, Alistair King, Ethan Katz-Bassett, Spiros Thanasoulas, Christos Papadopoulos
 **Interested Participants**: _TBD_
 
 ## OUTAGES-1
@@ -294,7 +294,7 @@ to accomplish:
 - implement a client program to the db cluster that populates the keyspace
 - either through plain CQL or via using spark write a correlating detector function.we can run that periodically or via signaling the daemon.
 
-**Domain experts that can offer help**: Spiros, Christos  
+**Domain experts that can offer help**: Spiros Thanasoulas, Christos Papadopoulos  
 **Interested Participants**: _TBD_
 
 ## OPENCONFIG-1
@@ -311,7 +311,7 @@ OpenConfig support for Quagga / BIRD / gobgp
  - develop a mapping of supported features (data elements) from the OpenConfig model to the OSS BGP interface (including those features that are not present)
  - Implement a programmatic API that accepts OpenConfig-based configuration data (e.g., in XML, JSON, etc.) and translates it into corresponding native commands for the software speaker.   The protocol for accepting configuration commands could be NETCONF/RESTCONF, gRPC, or another suitable transport.
 
-**Domain experts that can offer help**: Anees, Ethan, Chiara, Alistair  
+**Domain experts that can offer help**: Anees Shaikh, Ethan Katz-Bassett, Chiara Orsini, Alistair King  
 **Interested Participants**: _TBD_
 
 ## OPENCONFIG-2 
@@ -327,7 +327,7 @@ OpenConfig-based normalization of configuration and monitoring for research/meas
  - Review the YANG data models for BGP protocol, RIB, and routing policy from OpenConfig
  - Develop a proxy or library that maps OpenConfig-based configuration and monitoring data to and from BGP measurement data sources or measurement testbeds.
 
-**Domain experts that can offer help**: Anees, Ethan, Chiara, Alistair  
+**Domain experts that can offer help**: Anees Shaikh, Ethan Katz-Bassett, Chiara Orsini, Alistair King  
 **Interested Participants**: _TBD_
 
 ## OPENCONFIG-3
@@ -345,7 +345,7 @@ A framework for operational route verification
 
 **Platform dependencies**: could be useful to use LUA interpreter (for the validation language) embedded into a bgpcorsaro plugin, or simply a pybgpstream script.
 
-**Domain experts that can offer help**: Anees, Ethan, Chiara, Alistair  
+**Domain experts that can offer help**: Anees Shaikh, Ethan Katz-Bassett, Chiara Orsini, Alistair King  
 **Interested Participants**: _TBD_
 
 ## VIZ-1
@@ -353,12 +353,12 @@ Visualization of traceroutes/AS graphs with configurable filters and aggregation
 
 It would be useful to be able to display variables related to performance.
 
-**Domain experts that can offer help**: Massimo, Brad, Young, Matthew  
+**Domain experts that can offer help**: Massimo Candela, Brad Huffaker, Young Hyun, Matthew Luckie  
 **Interested Participants**: _TBD_
 
 ## VIZ-2
 Live BGPlay service with input provided by BGPStream. 
-**Proposed by**: Massimo Candela
+**Proposed by**: Massimo Candela Candela
 
 **Motivation**: Operators and researchers are interested in visualizing changes in the AS topology when doing post-event analysis. Currently RIPE Stat makes available a BGPlay [https://stat.ripe.net/widget/bgplay] instance for visualizing historical BGP data, but they do not yet support visualizing live data, nor will they support RouteViews data.
 
@@ -372,6 +372,6 @@ Live BGPlay service with input provided by BGPStream.
  - Implement WebSocket server that supports the BGPlay protocol and can retrieve relevant RIB entries (based on the prefixes/ASNs selected by the user) from redis as well as streaming updates directly from BGPStream. (a proof-of-concept version of this server that supports a hard-coded set of pfxes will be available)
 Note: It would be nice if this server did not need to have one BGPStream instance for each client since prefix-level filtering is done client-side. I.e. read the full stream once, and route updates to the appropriate clients.
 
-**Domain experts that can offer help**: Massimo, Alistair  
+**Domain experts that can offer help**: Massimo Candela, Alistair King  
 **Interested Participants**: _TBD_
 ***
