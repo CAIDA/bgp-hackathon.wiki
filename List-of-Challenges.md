@@ -270,13 +270,6 @@ Reaction to hijacks by announcing longer prefix and measure reaction both on dat
 **Domain experts that can offer help**: Ethan Katz-Bassett, Brandon Schlinker, Chiara Orsini, Alberto Dainotti
 **Interested Participants**: _TBD_
 
-## RPKI-1
-RPKI beacon measurements + active route announcements to probe ROA cache state
-**Proposed by**: Matthias Waelisch
-
-**Domain experts that can offer help**: Ethan Katz-Bassett, Brandon Schlinker, Chiara Orsini
-**Interested Participants**: _TBD_
-
 ## HIJACKS-2
 Automated detection of BGP anomalies (e.g., hijacking events)
 
