@@ -350,7 +350,7 @@ It would be useful to be able to display variables related to performance.
 **Interested Participants**: _TBD_
 
 ## VIZ-2
-Live BGPlay service with input provided by BGPStream. 
+Live BGPlay service with input provided by BGPStream.   
 **Proposed by**: Massimo Candela Candela
 
 **Motivation**: Operators and researchers are interested in visualizing changes in the AS topology when doing post-event analysis. Currently RIPE Stat makes available a BGPlay [https://stat.ripe.net/widget/bgplay] instance for visualizing historical BGP data, but they do not yet support visualizing live data, nor will they support RouteViews data.
