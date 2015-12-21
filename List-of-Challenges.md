@@ -121,7 +121,7 @@ Using our bgp parsing golang libraries we need to:
 - create the server BMP Session implementation of the interface with the respective Connect/Read/Writes
 - develop appropriate BMP schema annotations for the db backend in cql
 
-**Domain experts that can offer help**: Spiros Thanasoulas, Christos Papadopoulos
+**Domain experts that can offer help**: Spiros Thanasoulas, Christos Papadopoulos  
 **Interested Participants**: _TBD_
 
 ## BGPD-1
@@ -139,7 +139,7 @@ Add BMP support to BIRD and/or Quagga
  - Begin implementation of changes
  - Test implementation using existing (e.g., OpenBMP) tools
 
-**Domain experts that can offer help**: John Kemp, Alistair King, Spiros Thanasoulas, Brandon Schlinker
+**Domain experts that can offer help**: John Kemp, Alistair King, Spiros Thanasoulas, Brandon Schlinker  
 **Interested Participants**: _TBD_
 
 ## BGPD-2 
@@ -152,7 +152,7 @@ MPLS is now supported in Linux kernel 4.1+. BIRD, Quagga, and gobgp do not curre
 ## BGPD-3 
 Replay BGP updates from BGPStream / MRT / other formats into BGP daemons
 
-**Domain experts that can offer help**: John Kemp, Spiros Thanasoulas, Brandon Schlinker, Alistair King
+**Domain experts that can offer help**: John Kemp, Spiros Thanasoulas, Brandon Schlinker, Alistair King  
 **Interested Participants**: _TBD_
 
 ## ASRANK-1 
@@ -187,7 +187,7 @@ Develop your own Link-Rank algorithm
  - define a link weight that takes into account visibility changes
  - run this algorithm on a test case (e.g. Malaysia Telekom leak)
 
-**Domain experts that can offer help**: Chiara Orsini, Fontas Dimitropoulos, Ethan Katz-Bassett, Emile Aben
+**Domain experts that can offer help**: Chiara Orsini, Fontas Dimitropoulos, Ethan Katz-Bassett, Emile Aben  
 **Interested Participants**: _TBD_
 
 ## DATAPLANE-1
@@ -213,7 +213,7 @@ Can we extend the usefulness of our traceroutes by:
 
 Project goal is to use BGPStream and existing sets of traceroutes to validate this idea
 
-**Domain experts that can offer help**: Ethan Katz-Bassett, Italo Cunha, Matthew Luckie, Young Hyun, Emile Aben
+**Domain experts that can offer help**: Ethan Katz-Bassett, Italo Cunha, Matthew Luckie, Young Hyun, Emile Aben  
 **Interested Participants**: _TBD_
 
 ## BGPSTREAM-1
@@ -238,7 +238,7 @@ Match filters for the BGPStream framework.
    - Match Extended Community Regexp
  - Begin implementation of the filter component.
 
-**Domain experts that can offer help**: Alistair King, Chiara Orsini
+**Domain experts that can offer help**: Alistair King, Chiara Orsini  
 **Interested Participants**: _TBD_
 
 ## TRANSIT-1
@@ -250,7 +250,7 @@ Application-specific Transit over BGP
 
 **Tasks**: This service will be prototyped on top of the PEERING testbed. 
 
-**Domain experts that can offer help**: Ethan Katz-Bassett, Brandon Schlinker, Alistair King, Fontas Dimitropoulos
+**Domain experts that can offer help**: Ethan Katz-Bassett, Brandon Schlinker, Alistair King, Fontas Dimitropoulos  
 **Interested Participants**: _TBD_
 
 ## HIJACKS-1
@@ -267,13 +267,13 @@ Reaction to hijacks by announcing longer prefix and measure reaction both on dat
  - monitor the convergence times in bgp
  - monitor with a continuous traceroute the path towards the announced prefixes
 
-**Domain experts that can offer help**: Ethan Katz-Bassett, Brandon Schlinker, Chiara Orsini, Alberto Dainotti
+**Domain experts that can offer help**: Ethan Katz-Bassett, Brandon Schlinker, Chiara Orsini, Alberto Dainotti  
 **Interested Participants**: _TBD_
 
 ## HIJACKS-2
 Automated detection of BGP anomalies (e.g., hijacking events)
 
-**Domain experts that can offer help**: Alberto Dainotti, Chiara Orsini, Alistair King, Ethan Katz-Bassett, Spiros Thanasoulas, Christos Papadopoulos
+**Domain experts that can offer help**: Alberto Dainotti, Chiara Orsini, Alistair King, Ethan Katz-Bassett, Spiros Thanasoulas, Christos Papadopoulos  
 **Interested Participants**: _TBD_
 
 ## OUTAGES-1
@@ -304,7 +304,7 @@ OpenConfig support for Quagga / BIRD / gobgp
  - develop a mapping of supported features (data elements) from the OpenConfig model to the OSS BGP interface (including those features that are not present)
  - Implement a programmatic API that accepts OpenConfig-based configuration data (e.g., in XML, JSON, etc.) and translates it into corresponding native commands for the software speaker.   The protocol for accepting configuration commands could be NETCONF/RESTCONF, gRPC, or another suitable transport.
 
-**Domain experts that can offer help**: Anees Shaikh, Ethan Katz-Bassett, Chiara Orsini, Alistair King  
+**Domain experts that can offer help**: Anees Shaikh, Ethan Katz-Bassett, Chiara Orsini, Alistair King   
 **Interested Participants**: _TBD_
 
 ## OPENCONFIG-2 
