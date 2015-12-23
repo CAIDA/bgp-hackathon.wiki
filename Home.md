@@ -6,6 +6,7 @@ See the [Hackathon webpage](http://www.caida.org/workshops/bgp-hackathon/1602/) 
 ## News and Updates
 |Date|Announcement|
 |---|---|
+|Dec&nbsp;23,&nbsp;2015|We've received a lot of positive response from the community eager to participate in the BGP Hackathon! The deadline to apply for travel grants has passed. We can not offer to provide reimbursements for airfare and hotel for applicants from now on, but we are still accepting applications from attendees who are able to make their own way to the hackathon in February. Keep checking here for more updates about the status of your applications.|
 |Dec&nbsp;21,&nbsp;2015|We've clarified the [travel grant information](http://www.caida.org/workshops/bgp-hackathon/1602/index.xml#travelgrants) for applicants.|
 |Dec&nbsp;18,&nbsp;2015|Only a few more days to apply for travel grants (Tuesday, Dec 22)! Space at the hotel within walking distance from the hackathon site is filling up, so we're only going to make reservations for as many people as we have accepted! Late applicants will have to book their own hotels at another location and make their own transportation arrangements to get to the hackathon site on campus!|
 |Dec&nbsp;16,&nbsp;2015|Feedback and suggestions on new challenges are welcome! Added [IXP-1](https://github.com/CAIDA/bgp-hackathon/wiki/List-of-Challenges#ixp-1) and [MPLANE-1](https://github.com/CAIDA/bgp-hackathon/wiki/List-of-Challenges#mplane-1) to the challenge list.|
