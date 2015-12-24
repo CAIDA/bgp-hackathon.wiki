@@ -6,6 +6,7 @@ See the [Hackathon webpage](http://www.caida.org/workshops/bgp-hackathon/1602/) 
 ## News and Updates
 |Date|Announcement|
 |---|---|
+|Dec&nbsp;24,&nbsp;2015|We started sending out the first round of acceptance notifications to the email address you applied with. If you don't receive an acceptance email, then you are on the waitlist for the second round of acceptances in early January.  All notifications (acceptance and declines) will be sent by January 11th, 2016.|
 |Dec&nbsp;23,&nbsp;2015|We've received a lot of positive response from the community eager to participate in the BGP Hackathon! The deadline to apply for travel grants has passed. We can not offer to provide reimbursements for airfare and hotel for applicants from now on, but we are still accepting applications from attendees who are able to make their own way to the hackathon in February. Keep checking here for more updates about the status of your applications.|
 |Dec&nbsp;21,&nbsp;2015|We've clarified the [travel grant information](http://www.caida.org/workshops/bgp-hackathon/1602/index.xml#travelgrants) for applicants.|
 |Dec&nbsp;18,&nbsp;2015|Only a few more days to apply for travel grants (Tuesday, Dec 22)! Space at the hotel within walking distance from the hackathon site is filling up, so we're only going to make reservations for as many people as we have accepted! Late applicants will have to book their own hotels at another location and make their own transportation arrangements to get to the hackathon site on campus!|
@@ -51,5 +52,4 @@ See the [Hackathon webpage](http://www.caida.org/workshops/bgp-hackathon/1602/) 
    * Route Views: John Kemp
    * CSU/BGPMon: Christos Papadopoulos, Spiros Thanasoulas
    * RIPE-NCC: Robert Kisteleki, Romeo Zwart, Vesna Manojlovic
-
 
