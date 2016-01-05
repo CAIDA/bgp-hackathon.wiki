@@ -214,7 +214,7 @@ Can we extend the usefulness of our traceroutes by:
 Project goal is to use BGPStream and existing sets of traceroutes to validate this idea
 
 **Domain experts that can offer help**: Ethan Katz-Bassett, Italo Cunha, Matthew Luckie, Young Hyun, Emile Aben  
-**Interested Participants**: _TBD_
+**Interested Participants**: Reza Motamedi (1)
 
 ## BGPSTREAM-1
 Match filters for the BGPStream framework.
@@ -251,7 +251,7 @@ Application-specific Transit over BGP
 **Tasks**: This service will be prototyped on top of the PEERING testbed. 
 
 **Domain experts that can offer help**: Ethan Katz-Bassett, Brandon Schlinker, Alistair King, Fontas Dimitropoulos  
-**Interested Participants**: _TBD_
+**Interested Participants**: Reza Motamedi (2)
 
 ## HIJACKS-1
 Reaction to hijacks by announcing longer prefix and measure reaction both on data and control plane
@@ -347,7 +347,7 @@ Visualization of traceroutes/AS graphs with configurable filters and aggregation
 It would be useful to be able to display variables related to performance.
 
 **Domain experts that can offer help**: Massimo Candela, Brad Huffaker, Young Hyun, Matthew Luckie  
-**Interested Participants**: _TBD_
+**Interested Participants**: Reza Motamedi (3)
 
 ## VIZ-2
 Live BGPlay service with input provided by BGPStream.   
