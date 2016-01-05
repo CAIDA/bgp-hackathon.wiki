@@ -97,7 +97,7 @@ Use PEERING to Influence how remote ASes reach your AS. Do informed AS path prep
 Use BGPStream (e.g., pybgpstream or bgpreader) to observe changes. Option to coordinate with the challenge on live BGPlay to feed BGPlay, or with challenge [V2] or use other viz. Data plane measurements could generate time series that can be visualized in Charthouse.
 
 **Domain experts that can offer help**: Ethan Katz-Bassett, Chiara Orsini  
-**Interested Participants**: _TBD_
+**Interested Participants**: Wouter de Vries (1)
 
 ## FAILOVER-1 
 **Motivation**: ASes often connect to multiple providers for better resiliency and performance purposes, which is known as multi-homing. However, BGP backup connections are sometimes tested only when a real outage happens. This is problematic because without testing, potential misconfigurations cannot be promptly identified. As a result, when a BGP outage happens, the failover mechanism could also fail to work.
@@ -108,7 +108,7 @@ In addition, a possible extension is to test the impact of failures in upstream 
 **Tasks**: This project will setup a virtual multi-homed AS using PEERING and then it will test the fail-over mechanisms of the virtual AS. It will use real-time feedback from RouteViews and RIPE RIS to see how the failure is perceived by the rest of the Internet. In addition, data-plane measurements, e.g. using Ark and RIPE Atlas, will be used to measure the effect of the outage on the data plane.  
 
 **Domain experts that can offer help**: Ethan Katz-Bassett, Chiara Orsini     
-**Interested Participants**: _TBD_
+**Interested Participants**: Christoph Dietzel (1)
 
 ## BGPMON-1
 Develop an OpenBMP connector to BGPMon’s cassandra database.
@@ -188,7 +188,7 @@ Develop your own Link-Rank algorithm
  - run this algorithm on a test case (e.g. Malaysia Telekom leak)
 
 **Domain experts that can offer help**: Chiara Orsini, Fontas Dimitropoulos, Ethan Katz-Bassett, Emile Aben  
-**Interested Participants**: _TBD_
+**Interested Participants**: Daniel Kopp (1)
 
 ## DATAPLANE-1
 Correlating data plane and control plane path changes
@@ -214,7 +214,7 @@ Can we extend the usefulness of our traceroutes by:
 Project goal is to use BGPStream and existing sets of traceroutes to validate this idea
 
 **Domain experts that can offer help**: Ethan Katz-Bassett, Italo Cunha, Matthew Luckie, Young Hyun, Emile Aben  
-**Interested Participants**: Reza Motamedi (1)
+**Interested Participants**: Reza Motamedi (1), Wouter de Vries (2), Christoph Dietzel (2)
 
 ## BGPSTREAM-1
 Match filters for the BGPStream framework.
@@ -268,13 +268,13 @@ Reaction to hijacks by announcing longer prefix and measure reaction both on dat
  - monitor with a continuous traceroute the path towards the announced prefixes
 
 **Domain experts that can offer help**: Ethan Katz-Bassett, Brandon Schlinker, Chiara Orsini, Alberto Dainotti  
-**Interested Participants**: _TBD_
+**Interested Participants**: Wouter de Vries (3), Christoph Dietzel (3)
 
 ## HIJACKS-2
 Automated detection of BGP anomalies (e.g., hijacking events)
 
 **Domain experts that can offer help**: Alberto Dainotti, Chiara Orsini, Alistair King, Ethan Katz-Bassett, Spiros Thanasoulas, Christos Papadopoulos  
-**Interested Participants**: _TBD_
+**Interested Participants**: Daniel Kopp (2)
 
 ## OUTAGES-1
 Automated detection of BGP outages.
@@ -288,7 +288,7 @@ to accomplish:
 - either through plain CQL or via using spark write a correlating detector function.we can run that periodically or via signaling the daemon.
 
 **Domain experts that can offer help**: Spiros Thanasoulas, Christos Papadopoulos  
-**Interested Participants**: _TBD_
+**Interested Participants**: Daniel Kopp (3)
 
 ## OPENCONFIG-1
 OpenConfig support for Quagga / BIRD / gobgp
