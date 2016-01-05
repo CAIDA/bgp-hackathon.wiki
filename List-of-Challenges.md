@@ -97,7 +97,7 @@ Use PEERING to Influence how remote ASes reach your AS. Do informed AS path prep
 Use BGPStream (e.g., pybgpstream or bgpreader) to observe changes. Option to coordinate with the challenge on live BGPlay to feed BGPlay, or with challenge [V2] or use other viz. Data plane measurements could generate time series that can be visualized in Charthouse.
 
 **Domain experts that can offer help**: Ethan Katz-Bassett, Chiara Orsini  
-**Interested Participants**: Wouter de Vries (1)
+**Interested Participants**: Wouter de Vries (1), Ricardo Schmidt (1), Danilo Cicalese (1)
 
 ## FAILOVER-1 
 **Motivation**: ASes often connect to multiple providers for better resiliency and performance purposes, which is known as multi-homing. However, BGP backup connections are sometimes tested only when a real outage happens. This is problematic because without testing, potential misconfigurations cannot be promptly identified. As a result, when a BGP outage happens, the failover mechanism could also fail to work.
@@ -172,7 +172,7 @@ Make ASRank updated automatically continuously (e.g., per day).
  - create a queryable interface to the raw data.
 
 **Domain experts that can offer help**: Matthew Luckie, Brad Huffaker, Amogh Dhamdhere  
-**Interested Participants**: _TBD_
+**Interested Participants**: Alexander Isavnin (1)
 
 ## LINKRANK-1
 Develop your own Link-Rank algorithm
@@ -188,7 +188,7 @@ Develop your own Link-Rank algorithm
  - run this algorithm on a test case (e.g. Malaysia Telekom leak)
 
 **Domain experts that can offer help**: Chiara Orsini, Fontas Dimitropoulos, Ethan Katz-Bassett, Emile Aben  
-**Interested Participants**: Daniel Kopp (1)
+**Interested Participants**: Daniel Kopp (1), Alexander Isavnin(2)
 
 ## DATAPLANE-1
 Correlating data plane and control plane path changes
@@ -268,13 +268,13 @@ Reaction to hijacks by announcing longer prefix and measure reaction both on dat
  - monitor with a continuous traceroute the path towards the announced prefixes
 
 **Domain experts that can offer help**: Ethan Katz-Bassett, Brandon Schlinker, Chiara Orsini, Alberto Dainotti  
-**Interested Participants**: Wouter de Vries (3), Christoph Dietzel (3)
+**Interested Participants**: Wouter de Vries (3), Christoph Dietzel (3), Danilo Cicalese (2)
 
 ## HIJACKS-2
 Automated detection of BGP anomalies (e.g., hijacking events)
 
 **Domain experts that can offer help**: Alberto Dainotti, Chiara Orsini, Alistair King, Ethan Katz-Bassett, Spiros Thanasoulas, Christos Papadopoulos  
-**Interested Participants**: Daniel Kopp (2)
+**Interested Participants**: Daniel Kopp (2), Alexander Isavnin (3), Danilo Cicalese (3)
 
 ## OUTAGES-1
 Automated detection of BGP outages.
@@ -321,7 +321,7 @@ OpenConfig-based normalization of configuration and monitoring for research/meas
  - Develop a proxy or library that maps OpenConfig-based configuration and monitoring data to and from BGP measurement data sources or measurement testbeds.
 
 **Domain experts that can offer help**: Anees Shaikh, Ethan Katz-Bassett, Chiara Orsini, Alistair King  
-**Interested Participants**: _TBD_
+**Interested Participants**: Shane Alcock (1)
 
 ## OPENCONFIG-3
 A framework for operational route verification
@@ -347,7 +347,7 @@ Visualization of traceroutes/AS graphs with configurable filters and aggregation
 It would be useful to be able to display variables related to performance.
 
 **Domain experts that can offer help**: Massimo Candela, Brad Huffaker, Young Hyun, Matthew Luckie  
-**Interested Participants**: Reza Motamedi (3)
+**Interested Participants**: Reza Motamedi (3), Shane Alcock (2)
 
 ## VIZ-2
 Live BGPlay service with input provided by BGPStream.   
@@ -366,5 +366,5 @@ Live BGPlay service with input provided by BGPStream.
 Note: It would be nice if this server did not need to have one BGPStream instance for each client since prefix-level filtering is done client-side. I.e. read the full stream once, and route updates to the appropriate clients.
 
 **Domain experts that can offer help**: Massimo Candela, Alistair King  
-**Interested Participants**: _TBD_
+**Interested Participants**: Shane Alcock (3)
 ***
