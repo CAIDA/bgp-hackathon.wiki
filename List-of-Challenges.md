@@ -97,7 +97,7 @@ Use PEERING to Influence how remote ASes reach your AS. Do informed AS path prep
 Use BGPStream (e.g., pybgpstream or bgpreader) to observe changes. Option to coordinate with the challenge on live BGPlay to feed BGPlay, or with challenge [V2] or use other viz. Data plane measurements could generate time series that can be visualized in Charthouse.
 
 **Domain experts that can offer help**: Ethan Katz-Bassett, Chiara Orsini  
-**Interested Participants**: Wouter de Vries (1), Ricardo Schmidt (1), Danilo Cicalese (1), Gavriil Chaviaras (1), Petros Gigis (1), Azzam Alsudais (1), Nick Wolff (1)
+**Interested Participants**: Wouter de Vries (1), Ricardo Schmidt (1), Danilo Cicalese (1), Gavriil Chaviaras (1), Petros Gigis (1), Azzam Alsudais (1), Nick Wolff (1), Roya Ensafi (1)
 
 ## FAILOVER-1 
 **Motivation**: ASes often connect to multiple providers for better resiliency and performance purposes, which is known as multi-homing. However, BGP backup connections are sometimes tested only when a real outage happens. This is problematic because without testing, potential misconfigurations cannot be promptly identified. As a result, when a BGP outage happens, the failover mechanism could also fail to work.
@@ -108,7 +108,7 @@ In addition, a possible extension is to test the impact of failures in upstream 
 **Tasks**: This project will setup a virtual multi-homed AS using PEERING and then it will test the fail-over mechanisms of the virtual AS. It will use real-time feedback from RouteViews and RIPE RIS to see how the failure is perceived by the rest of the Internet. In addition, data-plane measurements, e.g. using Ark and RIPE Atlas, will be used to measure the effect of the outage on the data plane.  
 
 **Domain experts that can offer help**: Ethan Katz-Bassett, Chiara Orsini     
-**Interested Participants**: Christoph Dietzel (1), Maite Gonzalez Mendoza (1), Caterina Munoz (1), Tianbo Gu (1), Azzam Alsudais (2), Thomas Holterbach (1)
+**Interested Participants**: Christoph Dietzel (1), Maite Gonzalez Mendoza (1), Caterina Munoz (1), Tianbo Gu (1), Bruno Machado (1), Azzam Alsudais (2), Thomas Holterbach (1)
 
 ## BGPMON-1
 Develop an OpenBMP connector to BGPMon’s cassandra database.
@@ -268,7 +268,7 @@ Reaction to hijacks by announcing longer prefix and measure reaction both on dat
  - monitor with a continuous traceroute the path towards the announced prefixes
 
 **Domain experts that can offer help**: Ethan Katz-Bassett, Brandon Schlinker, Chiara Orsini, Alberto Dainotti  
-**Interested Participants**: Danilo Cicalese (2), M. Jonker (2), Andrew Weiner (2), Wouter de Vries (3), Christoph Dietzel (3), Gavriil Chaviaras (3), Petros Gigis (3), Yi-Ching Chiu (3)
+**Interested Participants**: Danilo Cicalese (2), M. Jonker (2), Andrew Weiner (2), Bruno Machado (2), Roya Ensafi (2), Wouter de Vries (3), Christoph Dietzel (3), Gavriil Chaviaras (3), Petros Gigis (3), Yi-Ching Chiu (3)
 
 ## HIJACKS-2
 Automated detection of BGP anomalies (e.g., hijacking events)
@@ -288,7 +288,7 @@ to accomplish:
 - either through plain CQL or via using spark write a correlating detector function.we can run that periodically or via signaling the daemon.
 
 **Domain experts that can offer help**: Spiros Thanasoulas, Christos Papadopoulos  
-**Interested Participants**: Daniel Kopp (3), Calvin Ardi (2)
+**Interested Participants**: Calvin Ardi (2), Roya Ensafi (3), Daniel Kopp (3)
 
 ## OPENCONFIG-1
 OpenConfig support for Quagga / BIRD / gobgp
@@ -346,8 +346,8 @@ Visualization of traceroutes/AS graphs with configurable filters and aggregation
 
 It would be useful to be able to display variables related to performance.
 
-**Domain experts that can offer help**: Massimo Candela, Brad Huffaker, Young Hyun, Matthew Luckie  
-**Interested Participants**: Francesco Benedetto (1), Shane Alcock (2), Reza Motamedi (3), Maite Gonzalez Mendoza (3), Vasco Asturiano (3)
+**Domain experts that can offer help**: Brad Huffaker, Young Hyun, Matthew Luckie  
+**Interested Participants**: Massimo Candela (1), Francesco Benedetto (1), Shane Alcock (2), Reza Motamedi (3), Maite Gonzalez Mendoza (3), Vasco Asturiano (3)
 
 ## VIZ-2
 Live BGPlay service with input provided by BGPStream.   
@@ -366,5 +366,5 @@ Live BGPlay service with input provided by BGPStream.
 Note: It would be nice if this server did not need to have one BGPStream instance for each client since prefix-level filtering is done client-side. I.e. read the full stream once, and route updates to the appropriate clients.
 
 **Domain experts that can offer help**: Massimo Candela, Alistair King  
-**Interested Participants**: Shane Alcock (3), Randy Bush (2), Francesco Benedetto (2), Nick Wolff (2)
+**Interested Participants**: Massimo Candela (2), Randy Bush (2), Francesco Benedetto (2), Nick Wolff (2), Shane Alcock (3)
 ***
