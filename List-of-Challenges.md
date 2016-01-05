@@ -64,7 +64,7 @@ Validate BGP updates based on RPKI data, i.e., check if the origin AS of an IP p
 
 **Proposed by**: Matthias Wählisch  
 **Domain experts that can offer help:** Ethan Katz-Bassett, Brandon Schlinker, Chiara Orsini, Matthias Wählisch  
-**Interested Participants:** Andreas Reuter, Robert Schmidt, ...
+**Interested Participants:** Randy Bush (1), Andrew Weiner (3)
 
 ## IXP-1
 **Motivation**: At IXPs route servers are a vital instance to support the exchange of routes amongst its members. In contrast to bilateral peering links between two ASes, the usage of a route server still has major drawbacks. One limitation is that peers do not receive information about other peers going up or down. They only see BGP updates, or in worst case BGP withdraws. Taking this into account, an additional entity should signal peers going up or down through BMP. IXP members may integrate BMP into their management systems to, e.g., prefer more stable peers.
@@ -108,7 +108,7 @@ In addition, a possible extension is to test the impact of failures in upstream 
 **Tasks**: This project will setup a virtual multi-homed AS using PEERING and then it will test the fail-over mechanisms of the virtual AS. It will use real-time feedback from RouteViews and RIPE RIS to see how the failure is perceived by the rest of the Internet. In addition, data-plane measurements, e.g. using Ark and RIPE Atlas, will be used to measure the effect of the outage on the data plane.  
 
 **Domain experts that can offer help**: Ethan Katz-Bassett, Chiara Orsini     
-**Interested Participants**: Christoph Dietzel (1)
+**Interested Participants**: Christoph Dietzel (1), Maite Gonzalez Mendoza (1), Caterina Munoz (1)
 
 ## BGPMON-1
 Develop an OpenBMP connector to BGPMon’s cassandra database.
@@ -172,7 +172,7 @@ Make ASRank updated automatically continuously (e.g., per day).
  - create a queryable interface to the raw data.
 
 **Domain experts that can offer help**: Matthew Luckie, Brad Huffaker, Amogh Dhamdhere  
-**Interested Participants**: Alexander Isavnin (1)
+**Interested Participants**: Alexander Isavnin (1), Maite Gonzalez Mendoza (2), Caterina Munoz (2)
 
 ## LINKRANK-1
 Develop your own Link-Rank algorithm
@@ -188,7 +188,7 @@ Develop your own Link-Rank algorithm
  - run this algorithm on a test case (e.g. Malaysia Telekom leak)
 
 **Domain experts that can offer help**: Chiara Orsini, Fontas Dimitropoulos, Ethan Katz-Bassett, Emile Aben  
-**Interested Participants**: Daniel Kopp (1), Alexander Isavnin(2)
+**Interested Participants**: Daniel Kopp (1), Alexander Isavnin (2), Pierre-Antoine Vervier (1)
 
 ## DATAPLANE-1
 Correlating data plane and control plane path changes
@@ -214,7 +214,7 @@ Can we extend the usefulness of our traceroutes by:
 Project goal is to use BGPStream and existing sets of traceroutes to validate this idea
 
 **Domain experts that can offer help**: Ethan Katz-Bassett, Italo Cunha, Matthew Luckie, Young Hyun, Emile Aben  
-**Interested Participants**: Reza Motamedi (1), Wouter de Vries (2), Christoph Dietzel (2)
+**Interested Participants**: Reza Motamedi (1), Wouter de Vries (2), Christoph Dietzel (2), M. Jonker (1), Andrew Weiner (1), Pierre-Antoine Vervier (2)
 
 ## BGPSTREAM-1
 Match filters for the BGPStream framework.
@@ -239,7 +239,7 @@ Match filters for the BGPStream framework.
  - Begin implementation of the filter component.
 
 **Domain experts that can offer help**: Alistair King, Chiara Orsini  
-**Interested Participants**: _TBD_
+**Interested Participants**: Caterina Munoz (3)
 
 ## TRANSIT-1
 Application-specific Transit over BGP
@@ -268,13 +268,13 @@ Reaction to hijacks by announcing longer prefix and measure reaction both on dat
  - monitor with a continuous traceroute the path towards the announced prefixes
 
 **Domain experts that can offer help**: Ethan Katz-Bassett, Brandon Schlinker, Chiara Orsini, Alberto Dainotti  
-**Interested Participants**: Wouter de Vries (3), Christoph Dietzel (3), Danilo Cicalese (2)
+**Interested Participants**: Wouter de Vries (3), Christoph Dietzel (3), Danilo Cicalese (2), M. Jonker (2), Andrew Weiner (2)
 
 ## HIJACKS-2
 Automated detection of BGP anomalies (e.g., hijacking events)
 
 **Domain experts that can offer help**: Alberto Dainotti, Chiara Orsini, Alistair King, Ethan Katz-Bassett, Spiros Thanasoulas, Christos Papadopoulos  
-**Interested Participants**: Daniel Kopp (2), Alexander Isavnin (3), Danilo Cicalese (3)
+**Interested Participants**: Daniel Kopp (2), Alexander Isavnin (3), Danilo Cicalese (3), Ruwaifa Anwar (1), Pierre-Antoine Vervier (3)
 
 ## OUTAGES-1
 Automated detection of BGP outages.
@@ -339,7 +339,7 @@ A framework for operational route verification
 **Platform dependencies**: could be useful to use LUA interpreter (for the validation language) embedded into a bgpcorsaro plugin, or simply a pybgpstream script.
 
 **Domain experts that can offer help**: Anees Shaikh, Ethan Katz-Bassett, Chiara Orsini, Alistair King  
-**Interested Participants**: _TBD_
+**Interested Participants**: M. Jonker (3)
 
 ## VIZ-1
 Visualization of traceroutes/AS graphs with configurable filters and aggregations	
@@ -347,7 +347,7 @@ Visualization of traceroutes/AS graphs with configurable filters and aggregation
 It would be useful to be able to display variables related to performance.
 
 **Domain experts that can offer help**: Massimo Candela, Brad Huffaker, Young Hyun, Matthew Luckie  
-**Interested Participants**: Reza Motamedi (3), Shane Alcock (2)
+**Interested Participants**: Reza Motamedi (3), Shane Alcock (2), Maite Gonzalez Mendoza (3)
 
 ## VIZ-2
 Live BGPlay service with input provided by BGPStream.   
@@ -366,5 +366,5 @@ Live BGPlay service with input provided by BGPStream.
 Note: It would be nice if this server did not need to have one BGPStream instance for each client since prefix-level filtering is done client-side. I.e. read the full stream once, and route updates to the appropriate clients.
 
 **Domain experts that can offer help**: Massimo Candela, Alistair King  
-**Interested Participants**: Shane Alcock (3)
+**Interested Participants**: Shane Alcock (3), Randy Bush (2)
 ***
