@@ -64,7 +64,7 @@ Validate BGP updates based on RPKI data, i.e., check if the origin AS of an IP p
 
 **Proposed by**: Matthias Wählisch  
 **Domain experts that can offer help:** Ethan Katz-Bassett, Brandon Schlinker, Chiara Orsini, Matthias Wählisch  
-**Interested Participants:** Randy Bush (1), Andrew Weiner (3), Andreas Reuter (1)
+**Interested Participants:** Randy Bush (1), Andreas Reuter (1), Andrew Weiner (3), Alejandro Acosta (3)
 
 ## IXP-1
 **Motivation**: At IXPs route servers are a vital instance to support the exchange of routes amongst its members. In contrast to bilateral peering links between two ASes, the usage of a route server still has major drawbacks. One limitation is that peers do not receive information about other peers going up or down. They only see BGP updates, or in worst case BGP withdraws. Taking this into account, an additional entity should signal peers going up or down through BMP. IXP members may integrate BMP into their management systems to, e.g., prefer more stable peers.
@@ -122,7 +122,7 @@ Using our bgp parsing golang libraries we need to:
 - develop appropriate BMP schema annotations for the db backend in cql
 
 **Domain experts that can offer help**: Spiros Thanasoulas, Christos Papadopoulos  
-**Interested Participants**: _TBD_
+**Interested Participants**: Alejandro Acosta (1)
 
 ## BGPD-1
 Add BMP support to BIRD and/or Quagga
@@ -140,7 +140,7 @@ Add BMP support to BIRD and/or Quagga
  - Test implementation using existing (e.g., OpenBMP) tools
 
 **Domain experts that can offer help**: John Kemp, Alistair King, Spiros Thanasoulas, Brandon Schlinker  
-**Interested Participants**: Abhishek Dwaraki (1), Priyanka Kedalagudde (1), Yi-Ching Chiu (1), Azzam Alsudais (3)
+**Interested Participants**: Abhishek Dwaraki (1), Priyanka Kedalagudde (1), Yi-Ching Chiu (1), Alejandro Acosta (2), Azzam Alsudais (3)
 
 ## BGPD-2 
 Add MPLS support for BIRD / Quagga / gobgp
@@ -188,7 +188,7 @@ Develop your own Link-Rank algorithm
  - run this algorithm on a test case (e.g. Malaysia Telekom leak)
 
 **Domain experts that can offer help**: Chiara Orsini, Fontas Dimitropoulos, Ethan Katz-Bassett, Emile Aben  
-**Interested Participants**: Daniel Kopp (1), Alexander Isavnin (2), Pierre-Antoine Vervier (1), Rachee Singh (1), Abhishek Dwaraki (2), Priyanka Kedalagudde (2), Gavriil Chaviaras (2), Petros Gigis (2), Roderick Fanou (2), Victor Sanchez (2)
+**Interested Participants**: Daniel Kopp (1), Vasco Asturiano (1), Pierre-Antoine Vervier (1), Rachee Singh (1), Alexander Isavnin (2), Abhishek Dwaraki (2), Priyanka Kedalagudde (2), Gavriil Chaviaras (2), Petros Gigis (2), Roderick Fanou (2), Victor Sanchez (2)
 
 ## DATAPLANE-1
 Correlating data plane and control plane path changes
@@ -274,7 +274,7 @@ Reaction to hijacks by announcing longer prefix and measure reaction both on dat
 Automated detection of BGP anomalies (e.g., hijacking events)
 
 **Domain experts that can offer help**: Alberto Dainotti, Chiara Orsini, Alistair King, Ethan Katz-Bassett, Spiros Thanasoulas, Christos Papadopoulos  
-**Interested Participants**: Daniel Kopp (2), Alexander Isavnin (3), Danilo Cicalese (3), Ruwaifa Anwar (1), Pierre-Antoine Vervier (3), Calvin Ardi (1), Adriano Faggiani (2)
+**Interested Participants**: Ruwaifa Anwar (1), Calvin Ardi (1), Adriano Faggiani (2), Daniel Kopp (2), Vasco Asturiano (2), Alexander Isavnin (3), Danilo Cicalese (3), Pierre-Antoine Vervier (3)
 
 ## OUTAGES-1
 Automated detection of BGP outages.
@@ -305,7 +305,7 @@ OpenConfig support for Quagga / BIRD / gobgp
  - Implement a programmatic API that accepts OpenConfig-based configuration data (e.g., in XML, JSON, etc.) and translates it into corresponding native commands for the software speaker.   The protocol for accepting configuration commands could be NETCONF/RESTCONF, gRPC, or another suitable transport.
 
 **Domain experts that can offer help**: Anees Shaikh, Ethan Katz-Bassett, Chiara Orsini, Alistair King   
-**Interested Participants**: _TBD_
+**Interested Participants**: Rob Shakir (1)
 
 ## OPENCONFIG-2 
 OpenConfig-based normalization of configuration and monitoring for research/measurement testbeds (PEERING, BGPStream, BGPMon, RouteViews, RIPE RIS)
@@ -321,7 +321,7 @@ OpenConfig-based normalization of configuration and monitoring for research/meas
  - Develop a proxy or library that maps OpenConfig-based configuration and monitoring data to and from BGP measurement data sources or measurement testbeds.
 
 **Domain experts that can offer help**: Anees Shaikh, Ethan Katz-Bassett, Chiara Orsini, Alistair King  
-**Interested Participants**: Shane Alcock (1)
+**Interested Participants**: Shane Alcock (1), Rob Shakir (2)
 
 ## OPENCONFIG-3
 A framework for operational route verification
@@ -339,7 +339,7 @@ A framework for operational route verification
 **Platform dependencies**: could be useful to use LUA interpreter (for the validation language) embedded into a bgpcorsaro plugin, or simply a pybgpstream script.
 
 **Domain experts that can offer help**: Anees Shaikh, Ethan Katz-Bassett, Chiara Orsini, Alistair King  
-**Interested Participants**: M. Jonker (3), Rachee Singh (3), Tianbo Gu (3)
+**Interested Participants**: M. Jonker (3), Rachee Singh (3), Tianbo Gu (3), Rob Shakir (3)
 
 ## VIZ-1
 Visualization of traceroutes/AS graphs with configurable filters and aggregations	
@@ -347,7 +347,7 @@ Visualization of traceroutes/AS graphs with configurable filters and aggregation
 It would be useful to be able to display variables related to performance.
 
 **Domain experts that can offer help**: Massimo Candela, Brad Huffaker, Young Hyun, Matthew Luckie  
-**Interested Participants**: Reza Motamedi (3), Shane Alcock (2), Maite Gonzalez Mendoza (3), Francesco Benedetto (1)
+**Interested Participants**: Francesco Benedetto (1), Shane Alcock (2), Reza Motamedi (3), Maite Gonzalez Mendoza (3), Vasco Asturiano (3)
 
 ## VIZ-2
 Live BGPlay service with input provided by BGPStream.   
