@@ -97,7 +97,7 @@ Use PEERING to Influence how remote ASes reach your AS. Do informed AS path prep
 Use BGPStream (e.g., pybgpstream or bgpreader) to observe changes. Option to coordinate with the challenge on live BGPlay to feed BGPlay, or with challenge [V2] or use other viz. Data plane measurements could generate time series that can be visualized in Charthouse.
 
 **Domain experts that can offer help**: Ethan Katz-Bassett, Chiara Orsini  
-**Interested Participants**: Wouter de Vries (1), Ricardo Schmidt (1), Danilo Cicalese (1), Gavriil Chaviaras (1), Petros Gigis (1), Azzam Alsudais (1)
+**Interested Participants**: Wouter de Vries (1), Ricardo Schmidt (1), Danilo Cicalese (1), Gavriil Chaviaras (1), Petros Gigis (1), Azzam Alsudais (1), Nick Wolff (1)
 
 ## FAILOVER-1 
 **Motivation**: ASes often connect to multiple providers for better resiliency and performance purposes, which is known as multi-homing. However, BGP backup connections are sometimes tested only when a real outage happens. This is problematic because without testing, potential misconfigurations cannot be promptly identified. As a result, when a BGP outage happens, the failover mechanism could also fail to work.
@@ -140,7 +140,7 @@ Add BMP support to BIRD and/or Quagga
  - Test implementation using existing (e.g., OpenBMP) tools
 
 **Domain experts that can offer help**: John Kemp, Alistair King, Spiros Thanasoulas, Brandon Schlinker  
-**Interested Participants**: Abhishek Dwaraki (1), Priyanka Kedalagudde (1), Azzam Alsudais (3)
+**Interested Participants**: Abhishek Dwaraki (1), Priyanka Kedalagudde (1), Yi-Ching Chiu (1), Azzam Alsudais (3)
 
 ## BGPD-2 
 Add MPLS support for BIRD / Quagga / gobgp
@@ -172,7 +172,7 @@ Make ASRank updated automatically continuously (e.g., per day).
  - create a queryable interface to the raw data.
 
 **Domain experts that can offer help**: Matthew Luckie, Brad Huffaker, Amogh Dhamdhere  
-**Interested Participants**: Alexander Isavnin (1), Maite Gonzalez Mendoza (2), Caterina Munoz (2)
+**Interested Participants**: Alexander Isavnin (1), Roderick Fanou (1), Victor Sanchez (1), Maite Gonzalez Mendoza (2), Caterina Munoz (2), Yi-Ching Chiu (2)
 
 ## LINKRANK-1
 Develop your own Link-Rank algorithm
@@ -188,7 +188,7 @@ Develop your own Link-Rank algorithm
  - run this algorithm on a test case (e.g. Malaysia Telekom leak)
 
 **Domain experts that can offer help**: Chiara Orsini, Fontas Dimitropoulos, Ethan Katz-Bassett, Emile Aben  
-**Interested Participants**: Daniel Kopp (1), Alexander Isavnin (2), Pierre-Antoine Vervier (1), Rachee Singh (1), Abhishek Dwaraki (2), Priyanka Kedalagudde (2), Gavriil Chaviaras (2), Petros Gigis (2)
+**Interested Participants**: Daniel Kopp (1), Alexander Isavnin (2), Pierre-Antoine Vervier (1), Rachee Singh (1), Abhishek Dwaraki (2), Priyanka Kedalagudde (2), Gavriil Chaviaras (2), Petros Gigis (2), Roderick Fanou (2), Victor Sanchez (2)
 
 ## DATAPLANE-1
 Correlating data plane and control plane path changes
@@ -214,7 +214,7 @@ Can we extend the usefulness of our traceroutes by:
 Project goal is to use BGPStream and existing sets of traceroutes to validate this idea
 
 **Domain experts that can offer help**: Ethan Katz-Bassett, Italo Cunha, Matthew Luckie, Young Hyun, Emile Aben  
-**Interested Participants**: Reza Motamedi (1), Wouter de Vries (2), Christoph Dietzel (2), M. Jonker (1), Andrew Weiner (1), Pierre-Antoine Vervier (2), Rachee Singh (2), Thomas Holterbach (2)
+**Interested Participants**: Reza Motamedi (1), Wouter de Vries (2), Christoph Dietzel (2), M. Jonker (1), Andrew Weiner (1), Pierre-Antoine Vervier (2), Rachee Singh (2), Thomas Holterbach (2), Adriano Faggiani (1), Roderick Fanou (3), Victor Sanchez (3)
 
 ## BGPSTREAM-1
 Match filters for the BGPStream framework.
@@ -268,13 +268,13 @@ Reaction to hijacks by announcing longer prefix and measure reaction both on dat
  - monitor with a continuous traceroute the path towards the announced prefixes
 
 **Domain experts that can offer help**: Ethan Katz-Bassett, Brandon Schlinker, Chiara Orsini, Alberto Dainotti  
-**Interested Participants**: Wouter de Vries (3), Christoph Dietzel (3), Danilo Cicalese (2), M. Jonker (2), Andrew Weiner (2), Gavriil Chaviaras (3), Petros Gigis (3)
+**Interested Participants**: Danilo Cicalese (2), M. Jonker (2), Andrew Weiner (2), Wouter de Vries (3), Christoph Dietzel (3), Gavriil Chaviaras (3), Petros Gigis (3), Yi-Ching Chiu (3)
 
 ## HIJACKS-2
 Automated detection of BGP anomalies (e.g., hijacking events)
 
 **Domain experts that can offer help**: Alberto Dainotti, Chiara Orsini, Alistair King, Ethan Katz-Bassett, Spiros Thanasoulas, Christos Papadopoulos  
-**Interested Participants**: Daniel Kopp (2), Alexander Isavnin (3), Danilo Cicalese (3), Ruwaifa Anwar (1), Pierre-Antoine Vervier (3), Calvin Ardi (1)
+**Interested Participants**: Daniel Kopp (2), Alexander Isavnin (3), Danilo Cicalese (3), Ruwaifa Anwar (1), Pierre-Antoine Vervier (3), Calvin Ardi (1), Adriano Faggiani (2)
 
 ## OUTAGES-1
 Automated detection of BGP outages.
@@ -366,5 +366,5 @@ Live BGPlay service with input provided by BGPStream.
 Note: It would be nice if this server did not need to have one BGPStream instance for each client since prefix-level filtering is done client-side. I.e. read the full stream once, and route updates to the appropriate clients.
 
 **Domain experts that can offer help**: Massimo Candela, Alistair King  
-**Interested Participants**: Shane Alcock (3), Randy Bush (2), Francesco Benedetto (2)
+**Interested Participants**: Shane Alcock (3), Randy Bush (2), Francesco Benedetto (2), Nick Wolff (2)
 ***
