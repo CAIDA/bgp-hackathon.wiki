@@ -75,7 +75,7 @@ The following is a list of domain experts / mentors available to answer technica
 **Platform/Topics**: PEERING
 
 
-## Anees Shaihk
+## Anees Shaikh
 **Affiliation**: Google  
 **Platform/Topics**: OpenConfig
 
