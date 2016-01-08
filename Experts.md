@@ -5,6 +5,12 @@ The following is a list of domain experts / mentors available to answer technica
 **Affiliation**: RIPE NCC  
 **Platform/Topics**: RIPE Atlas, RIPE RIS, RIPE Stat  
 
+## Thomas Augustine
+**Affiliation**: SPAWAR Systems Center
+
+## Alexander Azimov
+**Affiliation**: Qrator Labs
+
 ## Massimo Candela
 **Affiliation**: RIPE NCC  
 **Platform/Topics**: BGPlay, RIPE Atlas, RIPE RIS, RIPE Stat
@@ -23,6 +29,9 @@ The following is a list of domain experts / mentors available to answer technica
 ## Xenofontas Dimitropoulos
 **Affiliation**: FORTH  
 
+## Tim Evens
+**Affiliation**: Cisco
+
 ## Vasileios Giotsas
 **Affiliation**: CAIDA, UC San Diego  
 **Platform/Topics**: Looking Glass API (Periscope)
@@ -33,6 +42,9 @@ The following is a list of domain experts / mentors available to answer technica
 ## Ethan Katz-Bassett
 **Affiliation**: University of Southern California  
 **Platform/Topics**: PEERING
+
+## Erin Kenneally
+**Affiliation**: DHS
 
 ## Young Hyun
 **Affiliation**: CAIDA, UC San Diego  
@@ -54,6 +66,9 @@ The following is a list of domain experts / mentors available to answer technica
 **Affiliation**: RIPE NCC  
 **Platform/Topics**: RIPE RIS
 
+## Martin Levy
+**Affiliation**: Cloudflare, Inc.
+
 ## Matthew Luckie
 **Affiliation**: University of Waikato, NZ  
 **Platform/Topics**: as-rank, scamper
@@ -68,6 +83,10 @@ The following is a list of domain experts / mentors available to answer technica
 
 ## Colin Petrie
 **Affiliation**: RIPE NCC  
+**Platform/Topics**: RIPE RIS
+
+## Kaveh Ranjbar
+**Affiliation**: RIPE NCC
 **Platform/Topics**: RIPE RIS
 
 ## Brandon Schlinker
@@ -87,3 +106,5 @@ The following is a list of domain experts / mentors available to answer technica
 ([available](http://www.inf.fu-berlin.de/users/waehl/) by email before the hackathon)  
 **Affiliation**: Freie Universität Berlin  
 **Platform/Topics**: RPKI, [RTRlib](https://github.com/rtrlib/rtrlib)  
+
+
