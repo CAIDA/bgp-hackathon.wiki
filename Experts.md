@@ -5,11 +5,9 @@ The following is a list of domain experts / mentors available to answer technica
 **Affiliation**: RIPE NCC  
 **Platform/Topics**: RIPE Atlas, RIPE RIS, RIPE Stat  
 
-## Thomas Augustine
-**Affiliation**: SPAWAR Systems Center
-
 ## Alexander Azimov
 **Affiliation**: Qrator Labs
+**Platform/Topics**: Anycast
 
 ## Massimo Candela
 **Affiliation**: RIPE NCC  
@@ -31,6 +29,7 @@ The following is a list of domain experts / mentors available to answer technica
 
 ## Tim Evens
 **Affiliation**: Cisco
+**Platform/Topics**: BMP
 
 ## Vasileios Giotsas
 **Affiliation**: CAIDA, UC San Diego  
@@ -38,13 +37,11 @@ The following is a list of domain experts / mentors available to answer technica
 
 ## Brad Huffaker
 **Affiliation**: CAIDA, UC San Diego  
+**Platform/Topics**: Visualization, AS Rank
 
 ## Ethan Katz-Bassett
 **Affiliation**: University of Southern California  
 **Platform/Topics**: PEERING
-
-## Erin Kenneally
-**Affiliation**: DHS
 
 ## Young Hyun
 **Affiliation**: CAIDA, UC San Diego  
