@@ -188,7 +188,7 @@ Develop your own Link-Rank algorithm
  - run this algorithm on a test case (e.g. Malaysia Telekom leak)
 
 **Domain experts that can offer help**: Chiara Orsini, Fontas Dimitropoulos, Ethan Katz-Bassett, Emile Aben  
-**Interested Participants**: Daniel Kopp (1), Vasco Asturiano (1), Pierre-Antoine Vervier (1), Rachee Singh (1), Alexander Isavnin (2), Abhishek Dwaraki (2), Priyanka Kedalagudde (2), Gavriil Chaviaras (2), Petros Gigis (2), Roderick Fanou (2), Victor Sanchez (2)
+**Interested Participants**: Daniel Kopp (1), Vasco Asturiano (1), Pierre-Antoine Vervier (1), Rachee Singh (1), Alexander Isavnin (2), Abhishek Dwaraki (2), Priyanka Kedalagudde (2), Roderick Fanou (2), Victor Sanchez (2)
 
 ## DATAPLANE-1
 Correlating data plane and control plane path changes
@@ -268,7 +268,7 @@ Reaction to hijacks by announcing longer prefix and measure reaction both on dat
  - monitor with a continuous traceroute the path towards the announced prefixes
 
 **Domain experts that can offer help**: Ethan Katz-Bassett, Brandon Schlinker, Chiara Orsini, Alberto Dainotti  
-**Interested Participants**: Danilo Cicalese (2), M. Jonker (2), Andrew Weiner (2), Bruno Machado (2), Roya Ensafi (2), Wouter de Vries (3), Christoph Dietzel (3), Gavriil Chaviaras (3), Petros Gigis (3), Yi-Ching Chiu (3)
+**Interested Participants**: Danilo Cicalese (2), M. Jonker (2), Andrew Weiner (2), Bruno Machado (2), Roya Ensafi (2), Gavriil Chaviaras (2), Petros Gigis (2), Wouter de Vries (3), Christoph Dietzel (3), Yi-Ching Chiu (3)
 
 ## HIJACKS-2
 Automated detection of BGP anomalies (e.g., hijacking events)
