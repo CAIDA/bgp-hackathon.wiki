@@ -1,7 +1,7 @@
 # CAIDA BGP Hackathon: Feb 6-7, 2016
 CAIDA, in cooperation with CSU, USC, UFMG, FORTH, Route Views, RIPE NCC, will host a BGP Hackathon on the 6-7th of February 2016 at UC San Diego (La Jolla, CA, USA). The theme of the hackathon is "live BGP measurements and monitoring." 
 
-See the [Hackathon webpage](http://www.caida.org/workshops/bgp-hackathon/1602/) for background information and to [apply as a participant](http://www.caida.org/workshops/bgp-hackathon/1602/apply.xml).
+See the [Hackathon webpage](http://www.caida.org/workshops/bgp-hackathon/1602/) for background information.
 
 ## News and Updates
 |Date|Announcement|
@@ -15,8 +15,9 @@ See the [Hackathon webpage](http://www.caida.org/workshops/bgp-hackathon/1602/) 
 ## Noteworthy dates
 |Date|Event|Details|
 |------|-----|-----|
-|Dec 8, 2015|[Application to participate](http://www.caida.org/workshops/bgp-hackathon/1602/apply.xml) open|<sub>Applications open until the end of January</sub>|
+|Dec 8, 2015|Open application period|<sub>Closed on January 11, 2016</sub>|
 |Dec 22, 2015|Deadline to apply for travel grant|<sub>No longer offering travel grants to new applicants</sub>|
+|Jan 11, 2016|Applications closed|<sub>Maximum capacity reached</sub>|
 |Feb 6-7, 2016|BGP Hackathon|<sub>Saturday, Sunday</sub>|
 |Feb 8-10, 2016|[NANOG San Diego](http://nanog.org/meetings/nanog66/home)|<sub>Monday, Tuesday, Wednesday</sub>|
 |Feb 10-12, 2016|[AIMS 2016 Workshop](http://www.caida.org/workshops/aims/1602/)|<sub>Wednesday, Thursday, Friday</sub>|
@@ -24,7 +25,7 @@ See the [Hackathon webpage](http://www.caida.org/workshops/bgp-hackathon/1602/) 
 ## Quick links
 |Resource|Description|
 |---------|-----------|
-|:pencil: **[Apply to Participate](http://www.caida.org/workshops/bgp-hackathon/1602/apply.xml)**|Apply to participate as soon as possible!|
+|:no_entry_sign: **Applications closed**|Sorry, applications for this year's hackathon are no longer being accepted|
 |:clipboard: [[Agenda]]|Up-to-date agenda|
 |:white_check_mark: [Format and Rules](https://github.com/CAIDA/bgp-hackathon/wiki/Format-and-Rules) | Criteria, rules, prizes |
 |:package: [[Platforms Documentation]]|Brief descriptions of platforms available|
