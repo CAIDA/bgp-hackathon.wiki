@@ -1,107 +1,32 @@
 # Experts
 The following is a list of domain experts / mentors available to answer technical questions that challenge participants may have during the course of the hackathon.
 
-## Emile Aben
-**Affiliation**: RIPE NCC  
-**Platform/Topics**: RIPE Atlas, RIPE RIS, RIPE Stat  
-
-## Alexander Azimov
-**Affiliation**: Qrator Labs
-**Platform/Topics**: Anycast
-
-## Massimo Candela
-**Affiliation**: RIPE NCC  
-**Platform/Topics**: BGPlay, RIPE Atlas, RIPE RIS, RIPE Stat
-
-## Ítalo Cunha
-**Affiliation**: Universidade Federal de Minas Gerais  
-**Platform/Topics**: PEERING
-
-## Alberto Dainotti
-**Affiliation**: CAIDA, UC San Diego  
-**Platform/Topics**: BGPStream, Charthouse
-
-## Amogh Dhamdhere
-**Affiliation**: CAIDA, UC San Diego  
-
-## Xenofontas Dimitropoulos
-**Affiliation**: FORTH  
-
-## Tim Evens
-**Affiliation**: Cisco
-**Platform/Topics**: BMP
-
-## Vasileios Giotsas
-**Affiliation**: CAIDA, UC San Diego  
-**Platform/Topics**: Looking Glass API (Periscope)
-
-## Brad Huffaker
-**Affiliation**: CAIDA, UC San Diego  
-**Platform/Topics**: Visualization, AS Rank
-
-## Ethan Katz-Bassett
-**Affiliation**: University of Southern California  
-**Platform/Topics**: PEERING
-
-## Young Hyun
-**Affiliation**: CAIDA, UC San Diego  
-**Platform/Topics**: Archipelago (Ark)
-
-## John Kemp
-**Affiliation**: University of Oregon  
-**Platform/Topics**: Route Views  
-
-## Alistair King
-**Affiliation**: CAIDA, UC San Diego  
-**Platform/Topics**: BGPStream, Charthouse
-
-## Robert Kisteleki
-**Affiliation**: RIPE NCC  
-**Platform/Topics**: RIPE Atlas, RIPE RIS, RIPE Stat
-
-## Maxim Lapan
-**Affiliation**: RIPE NCC  
-**Platform/Topics**: RIPE RIS
-
-## Martin Levy
-**Affiliation**: Cloudflare, Inc.
-
-## Matthew Luckie
-**Affiliation**: University of Waikato, NZ  
-**Platform/Topics**: as-rank, scamper
-
-## Chiara Orsini
-**Affiliation**: CAIDA, UC San Diego  
-**Platform/Topics**: BGPStream, Charthouse
-
-## Christos Papadopoulos
-**Affiliation**: Colorado State University  
-**Platform/Topics**: BGPmon
-
-## Colin Petrie
-**Affiliation**: RIPE NCC  
-**Platform/Topics**: RIPE RIS
-
-## Kaveh Ranjbar
-**Affiliation**: RIPE NCC
-**Platform/Topics**: RIPE RIS
-
-## Brandon Schlinker
-**Affiliation**: University of Southern California  
-**Platform/Topics**: PEERING
-
-
-## Anees Shaikh
-**Affiliation**: Google  
-**Platform/Topics**: OpenConfig
-
-## Spiros Thanasoulas
-**Affiliation**: Colorado State University  
-**Platform/Topics**: BGPmon
-
-##Matthias Wählisch  
-([available](http://www.inf.fu-berlin.de/users/waehl/) by email before the hackathon)  
-**Affiliation**: Freie Universität Berlin  
-**Platform/Topics**: RPKI, [RTRlib](https://github.com/rtrlib/rtrlib)  
-
-
+|Name|Affiliation|Platforms/Topics|
+|---|---|---|
+|Emile Aben|RIPE NCC|RIPE Atlas, RIPE RIS, RIPE Stat|
+|Alexander Azimov|Qrator Labs|Anycast|
+|Massimo Candela|RIPE NCC|BGPlay, RIPE Atlas, RIPE RIS, RIPE Stat|
+|Ítalo Cunha|Universidade Federal de Minas Gerais|PEERING|
+|Alberto Dainotti|CAIDA, UC San Diego|BGPStream, Charthouse|
+|Amogh Dhamdhere|CAIDA, UC San Diego||
+|Xenofontas Dimitropoulos|FORTH||
+|Tim Evens|Cisco|BMP|
+|Vasileios Giotsas|CAIDA, UC San Diego|Looking Glass API (Periscope)|
+|Brad Huffaker|CAIDA, UC San Diego|Visualization, AS Rank|
+|Ethan Katz-Bassett|University of Southern California|PEERING|
+|Young Hyun|CAIDA, UC San Diego|Archipelago (Ark)|
+|John Kemp|University of Oregon|Route Views|
+|Alistair King|CAIDA, UC San Diego|BGPStream, Charthouse|
+|Robert Kisteleki|RIPE NCC|RIPE Atlas, RIPE RIS, RIPE Stat|
+|Maxim Lapan|RIPE NCC|RIPE RIS|
+|Martin Levy|Cloudflare, Inc.||
+|Matthew Luckie|University of Waikato, NZ|as-rank, scamper|
+|Chiara Orsini|CAIDA, UC San Diego|BGPStream, Charthouse|
+|Christos Papadopoulos|Colorado State University|BGPmon|
+|Colin Petrie|RIPE NCC|RIPE RIS|
+|Kaveh Ranjbar|RIPE NCC|RIPE RIS|
+|Brandon Schlinker|University of Southern California|PEERING|
+|Anees Shaikh|Google|OpenConfig|
+|Spiros Thanasoulas|Colorado State University|BGPmon|
+|Matthias Wählisch*|Freie Universität Berlin|RPKI, [RTRlib](https://github.com/rtrlib/rtrlib)|
+\* Matthias is ([available](http://www.inf.fu-berlin.de/users/waehl/) by email before the hackathon)
