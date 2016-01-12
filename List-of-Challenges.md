@@ -178,6 +178,8 @@ MPLS is now supported in Linux kernel 4.1+. BIRD, Quagga, and gobgp do not curre
 ## BGPD-3 
 Replay BGP updates from BGPStream / MRT / other formats into BGP daemons
 
+* Comment from Brandon Schlinker: _we'd like to be able to play BGP updates into Quagga, BIRD, and other routing engines. In addition, I think this is a good case for using ExaBGP, although I'll admit that I'm a little concerned about Python's ability to keep up with playback of updates at an IXP route server or something similar. One option may be to run multiple ExaBGP instances, each handling playback from a small set of peers, thus allowing parallelization._
+
 **Domain experts that can offer help**: John Kemp, Spiros Thanasoulas, Brandon Schlinker, Alistair King  
 **Interested Participants**: _TBD_
 
