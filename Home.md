@@ -39,6 +39,7 @@ See the [Hackathon webpage](http://www.caida.org/workshops/bgp-hackathon/1602/) 
 
 ## Sponsors
    * ACM SIGCOMM
+   * Cisco
    * Comcast
    * Google NetOps Group and Open Source Research Group
    * The Internet Society (ISOC)
