@@ -61,6 +61,9 @@ Validate BGP updates based on RPKI data, i.e., check if the origin AS of an IP p
 * [IETF Secure Inter-Domain Routing](http://datatracker.ietf.org/wg/sidr/charter/), in particular [RFC 6811](https://tools.ietf.org/html/rfc6811).
 * S. Goldberg: [Why Is It Taking So Long to Secure Internet Routing?](http://queue.acm.org/detail.cfm?id=2668966), In: The Communications of the ACM (ACM Queue). October 2014.
 
+* Comment from Andrew Weiner: _I believe there is significant overlap between this challenge and HIJACKS-1._
+
+
 **Proposed by**: Matthias Wählisch  
 **Domain experts that can offer help:** Ethan Katz-Bassett, Brandon Schlinker, Chiara Orsini, Matthias Wählisch  
 **Interested Participants:** Randy Bush (1), Andreas Reuter (1), Andrew Weiner (3), Alejandro Acosta (3)
@@ -437,6 +440,9 @@ OpenConfig support for Quagga / BIRD / gobgp
  - develop a mapping of supported features (data elements) from the OpenConfig model to the OSS BGP interface (including those features that are not present)
  - Implement a programmatic API that accepts OpenConfig-based configuration data (e.g., in XML, JSON, etc.) and translates it into corresponding native commands for the software speaker.   The protocol for accepting configuration commands could be NETCONF/RESTCONF, gRPC, or another suitable transport.
 
+* Comment from Rob Shakir: _I am one of the primary authors of the BGP YANG models that are mentioned in this proposal - and have implemented open source mappings from YANG models to Python classes, including serialising and deserialising input documents. I'm happy to help out with coding this in other languages as part of this challenge. I think it would help to relatively tightly scope which config is best to dynamically change in this way (I'd suggest neighbors and peer groups being added), and choose one of the daemons to work on, prior to the dates - such that some knowledge of the internal config structure can be built._
+
+
 **Domain experts that can offer help**: Anees Shaikh, Ethan Katz-Bassett, Chiara Orsini, Alistair King   
 **Interested Participants**: Rob Shakir (1)
 
@@ -452,6 +458,11 @@ OpenConfig-based normalization of configuration and monitoring for research/meas
 **Goal**:  Provide an OpenConfig-based interface to multiple measurement testbeds for configuring BGP behavior (e.g., in PEERING) and to deliver BGP RIB data (e.g., across BGPMon, RouteViews, BGPStream).
  - Review the YANG data models for BGP protocol, RIB, and routing policy from OpenConfig
  - Develop a proxy or library that maps OpenConfig-based configuration and monitoring data to and from BGP measurement data sources or measurement testbeds.
+
+* Comment from Rob Shakir: _As per the previous challenge, I am one of the primary authors of the BGP YANG models mentioned in the proposal, and reviewed the RIB model relatively extensively. It would also be possible to build something based on the pyangbind open source I maintain to complete this challenge. Again, I think that scoping what parts of the RIB information are to be collected would be useful here._
+
+* Comment from Italo Cunha: _It seems to me this challenge is more about design; if so, I could contribute in the discussion of adding support for configuring PEERING, and hosted experiments, using OpenConfig._
+
 
 **Domain experts that can offer help**: Anees Shaikh, Ethan Katz-Bassett, Chiara Orsini, Alistair King  
 **Interested Participants**: Shane Alcock (1), Rob Shakir (2)
@@ -471,6 +482,13 @@ A framework for operational route verification
 
 **Platform dependencies**: could be useful to use LUA interpreter (for the validation language) embedded into a bgpcorsaro plugin, or simply a pybgpstream script.
 
+* Comment from Rob Shakir: _Whilst there is less dependence on the YANG models here - I'd expect that a useful interim format that an operator may want to express their requirements against would be the OpenConfig RIB model._ 
+
+* Comment from Mattijs Jonker: _I am not sure if this approach is overkill since I have not done this type of work in recent years, but I think ANTLR can be used for the language part of the proposed framework. If we specify the simple language to express validation predicates on routes, ANTLR could generate a lexer, parser, context analyzer and part of the route predicate checker. We can then check predicates in our own code (e.g., C, Python or Java)._
+
+* Comment from Tianbo Gu: _Goal: we could develop a general interface to open source BGP speaking routers. Then developer can dynamically transmit the BGP updates, BGP policy info to the BGP speaking routers, and get routing computation results from the routers._
+
+
 **Domain experts that can offer help**: Anees Shaikh, Ethan Katz-Bassett, Chiara Orsini, Alistair King  
 **Interested Participants**: M. Jonker (3), Rachee Singh (3), Tianbo Gu (3), Rob Shakir (3)
 
@@ -478,6 +496,13 @@ A framework for operational route verification
 Visualization of traceroutes/AS graphs with configurable filters and aggregations	
 
 It would be useful to be able to display variables related to performance.
+
+* Comment from Brendon Jones: _Interested to see what approaches we can take to displaying large graphs (while keeping information!) without them becoming too overwhelming._
+
+* Comment from Maite González Mendoza: _It might be good to show metrics on the edges and nodes of the graph, like betweenness or other metrics. I would suggest that the development of this visualization were using D3 or visJS libraries._
+
+* Comment from Francesco Benedetto: _It could be fun doing something related to streaming, using for example the streams provided by Ripe Atlas trough websocket joined with BGPStream and visualize real time (or near) phenomena using streamed graph drawing algorithms._
+
 
 **Proposed by**: Ethan Katz-Bassett and CAIDA
 **Domain experts that can offer help**: Brad Huffaker, Young Hyun, Matthew Luckie, Ethan Katz-Bassett  
