@@ -75,7 +75,7 @@ Currently, BIRD is the dominant route server implementation and lacks a BMP impl
 
 **Implementation details**: The BMP multiplexer should be a stand-alone application. It should be configurable which BMP message are redistributed, e.g., limited to only peer up/down notifications. The BMP multiplexer should be route server independent with respect to the huge number of route server implementations such as Quagga, Bird, or GoBGP. The BMP multiplexer should scale up to 1000+ concurrent BMP sessions.
 
-* Comment from Tim Evens @ cisco: _Rather than write custom code, it may make more sense for the IXP to host an OpenBMP collector (and therefore Kafka instance) that anybody (e.g., peers) can connect to and stream the raw or parsed information (e.g., there is a topic containing parsed peer up/down info). There is also some code (https://github.com/OpenBMP/openbmp-forwarder) to forward a BMP stream from a collector (effectively using Kafka as a buffer). This challenge could extend the forwarder to support multiple “clients”, and add filtering for the raw BMP stream (so that “clients” only receive peer messages, not the updates._
+* Comment from Tim Evens: _Rather than write custom code, it may make more sense for the IXP to host an OpenBMP collector (and therefore Kafka instance) that anybody (e.g., peers) can connect to and stream the raw or parsed information (e.g., there is a topic containing parsed peer up/down info). There is also some code (https://github.com/OpenBMP/openbmp-forwarder) to forward a BMP stream from a collector (effectively using Kafka as a buffer). This challenge could extend the forwarder to support multiple “clients”, and add filtering for the raw BMP stream (so that “clients” only receive peer messages, not the updates._
 
 
 **Tasks**:
@@ -98,13 +98,13 @@ Use PEERING to Influence how remote ASes reach your AS. Do informed AS path prep
 
 Use BGPStream (e.g., pybgpstream or bgpreader) to observe changes. Option to coordinate with the challenge on live BGPlay to feed BGPlay, or with challenge [V2] or use other viz. Data plane measurements could generate time series that can be visualized in Charthouse.
 
-* Comment from Nicholas Wolff @ OARnet: _It would also be interesting to investigate anycast from both perspectives of trying to influence the local network(ibgp) (such as on-network content caches/dns) and across peers/transit(ebgp)(for serving data out to the internet at large).For anycast to be properly investigated it needs correlated to services that are being anycast. (i.e. dns behaves differently then http)._
+* Comment from Nicholas Wolff: _It would also be interesting to investigate anycast from both perspectives of trying to influence the local network(ibgp) (such as on-network content caches/dns) and across peers/transit(ebgp)(for serving data out to the internet at large).For anycast to be properly investigated it needs correlated to services that are being anycast. (i.e. dns behaves differently then http)._
 
-* Comment from Gavriil Chaviaras and Petros Gigis @ FORTH: _Anycast is a critical aspect of the internet addressing methodology, therefore various changes in the announced AS paths impact the delay times of those involved. In this experiment, we will use the PEERING testbed to simulate a service using anycast in real-world, real-time conditions. The goal is to comprehend the routing impact of adding/removing instances from the announced paths using BGPStream, in order to reach a decision on the configuration parameters of the service's anycast_
+* Comment from Gavriil Chaviaras and Petros Gigis: _Anycast is a critical aspect of the internet addressing methodology, therefore various changes in the announced AS paths impact the delay times of those involved. In this experiment, we will use the PEERING testbed to simulate a service using anycast in real-world, real-time conditions. The goal is to comprehend the routing impact of adding/removing instances from the announced paths using BGPStream, in order to reach a decision on the configuration parameters of the service's anycast_
 
-* Comment from Wouter de Vries @ U Twente: _Would also be nice to combine this with RIPE Atlas, to do large-scale measurements each time a new PEERING location is added._
+* Comment from Wouter de Vries: _Would also be nice to combine this with RIPE Atlas, to do large-scale measurements each time a new PEERING location is added._
 
-* Comment from Italo Cunha @ UFMG: _I guess this is covered under "Understanding routing impact of adding/removing instances", but an interesting analysis would be to evaluate how many points you need to announce from to achieve a performance target, or predicting the impact of anycasting from extra locations._
+* Comment from Italo Cunha: _I guess this is covered under "Understanding routing impact of adding/removing instances", but an interesting analysis would be to evaluate how many points you need to announce from to achieve a performance target, or predicting the impact of anycasting from extra locations._
 
 
 **Domain experts that can offer help**: Ethan Katz-Bassett, Chiara Orsini  
@@ -122,6 +122,11 @@ In addition, a possible extension is to test the impact of failures in upstream 
 * Comment from Thomas Holterbach @ ETHZ: _This challenge is close to my current work, which consists in identifying and locating a failure between two ASes thanks to the BGP information (and in particular the BGP withdrawals) and quickly fast reroute the impacted traffic towards the backup route. LIFEGUARD and POIROOT are papers that I have studied. In addition, I am also familiar with the RIPE Atlas platform and tools as well as the BGP collectors provided by RIPE RIS and Route-Views. 
 While my current work focuses on the BGP convergence time due to the FIB update time, I am also interested to know how the data plane is impacted when an AS changes its forwarding decisions. In this project, I could take care of the data plane measurements, for instance how to design a measurements campaign that is able to detect the impact on the data-plane when an AS changes its forwarding decisions (measurement platforms such as RIPE Atlas usually come with several limitations, such as the measurements frequency, and we would need to think about a method to accurately measure the impact on the data plane)._
 
+Comment from Italo Cunha: _Another interesting question is which providers should one pick to minimize the impact of failures.  This could be evaluated for different types of failures (e.g., at tier-1s, tier-2s, or direct providers) and also for different impact metrics such as number of disconnected networks or performance degradation._
+
+Comment from Christoph Dietzel: _Additionally to the upstream measurements I would like to answer such questions with respect to IXP outages._
+
+Comment from Tianbo gu: 
 
 **Domain experts that can offer help**: Ethan Katz-Bassett, Chiara Orsini     
 **Interested Participants**: Christoph Dietzel (1), Maite Gonzalez Mendoza (1), Caterina Munoz (1), Tianbo Gu (1), Bruno Machado (1), Azzam Alsudais (2), Thomas Holterbach (1)
@@ -358,12 +363,11 @@ A framework for operational route verification
 **Interested Participants**: M. Jonker (3), Rachee Singh (3), Tianbo Gu (3), Rob Shakir (3)
 
 ## VIZ-1
-**Proposed by**: Ethan Katz-Bassett and CAIDA
 Visualization of traceroutes/AS graphs with configurable filters and aggregations	
 
 It would be useful to be able to display variables related to performance.
 
-**Domain experts that can offer help**: Brad Huffaker, Young Hyun, Matthew Luckie, Ethan Katz-Bassett  
+**Domain experts that can offer help**: Brad Huffaker, Young Hyun, Matthew Luckie  
 **Interested Participants**: Massimo Candela (1), Francesco Benedetto (1), Shane Alcock (2), Reza Motamedi (3), Maite Gonzalez Mendoza (3), Vasco Asturiano (3)
 
 ## VIZ-2
