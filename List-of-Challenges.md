@@ -304,6 +304,10 @@ Match filters for the BGPStream framework.
    - Match Extended Community Regexp
  - Begin implementation of the filter component.
 
+* Caterina Munoz: _I have some experience on streaming and real time filtering, so I would like to work as a developer in this project._
+
+* Francisco Montoto: _SQL-Stream processors might be a nice add to the stream pipeline, so users can easily query the data using a known language_
+
 **Domain experts that can offer help**: Alistair King, Chiara Orsini  
 **Interested Participants**: Caterina Munoz (3)
 
@@ -315,6 +319,11 @@ Application-specific Transit over BGP
 **Goal**: The goal of this project is to prototype an application-specific transit service over BGP. The key idea is to use a NAT between the customer AS and its providers, which will remap different classes of flows to different IP prefix blocks, which will be announced to the providers. Different blocks will be announced to different providers and therefore can be subject to different SLAs. Furthermore, the NAT enables applications in the customer network to reside in any prefix block, regardless of the BGP announcements. This way even different flows from the same system (behind a single IP address) could be served by different transit providers under different SLAs.  
 
 **Tasks**: This service will be prototyped on top of the PEERING testbed. 
+
+* Comment from Brandon Schlinker: _I'm a little concerned that this project is too similar to existing work in this area, although that doesn't mean that it would not be a good project. The following paper covers a similar system: Peng Sun, Laurent Vanbever, and Jennifer Rexford, "Scalable programmable inbound traffic engineering," short paper, in Symposium on SDN Research, June 2015._
+
+* Comment from Abhishek Dwaraki: _This could definitely prove to be more interesting on an SDN network that can do BGP peering._
+
 
 **Domain experts that can offer help**: Ethan Katz-Bassett, Brandon Schlinker, Alistair King, Fontas Dimitropoulos  
 **Interested Participants**: Reza Motamedi (2), Abhishek Dwaraki (3), Tianbo Gu (2), Priyanka Kedalagudde (3)
