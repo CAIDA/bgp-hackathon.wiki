@@ -223,6 +223,11 @@ Develop your own Link-Rank algorithm
  - define a link weight that takes into account visibility changes
  - run this algorithm on a test case (e.g. Malaysia Telekom leak)
 
+* Comment from Gavriil Chaviaras and Petros Gigis: _Possible Tasks:
+-Graph representation using a graph framework (e.g. Gephi, GraphStream, JgraphT, NetworkX).
+-Develop the ASLINK weight algorithm using standard deviation over a chosen time period.
+-Acquire data from Malaysia Telekom leak for test case environment initialization._
+
 **Domain experts that can offer help**: Chiara Orsini, Fontas Dimitropoulos, Ethan Katz-Bassett, Emile Aben  
 **Interested Participants**: Daniel Kopp (1), Vasco Asturiano (1), Pierre-Antoine Vervier (1), Rachee Singh (1), Alexander Isavnin (2), Abhishek Dwaraki (2), Priyanka Kedalagudde (2), Roderick Fanou (2), Victor Sanchez (2)
 
