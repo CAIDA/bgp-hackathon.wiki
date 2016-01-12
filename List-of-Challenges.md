@@ -98,7 +98,10 @@ Use PEERING to Influence how remote ASes reach your AS. Do informed AS path prep
 
 Use BGPStream (e.g., pybgpstream or bgpreader) to observe changes. Option to coordinate with the challenge on live BGPlay to feed BGPlay, or with challenge [V2] or use other viz. Data plane measurements could generate time series that can be visualized in Charthouse.
 
-* Comment from Nicholas Wolff: _It would also be interesting to investigate anycast from both perspectives of trying to influence the local network(ibgp) (such as on-network content caches/dns) and across peers/transit(ebgp)(for serving data out to the internet at large).For anycast to be properly investigated it needs correlated to services that are being anycast. (i.e. dns behaves differently then http)._
+* Comment from Nicholas Wolff @ OARnet: _It would also be interesting to investigate anycast from both perspectives of trying to influence the local network(ibgp) (such as on-network content caches/dns) and across peers/transit(ebgp)(for serving data out to the internet at large).For anycast to be properly investigated it needs correlated to services that are being anycast. (i.e. dns behaves differently then http)._
+
+* Comment from Gavriil Chaviaras and Petros Gigis: _Anycast is a critical aspect of the internet addressing methodology, therefore various changes in the announced AS paths impact the delay times of those involved. In this experiment, we will use the PEERING testbed to simulate a service using anycast in real-world, real-time conditions. The goal is to comprehend the routing impact of adding/removing instances from the announced paths using BGPStream, in order to reach a decision on the configuration parameters of the service's anycast_
+
 
 **Domain experts that can offer help**: Ethan Katz-Bassett, Chiara Orsini  
 **Interested Participants**: Wouter de Vries (1), Ricardo Schmidt (1), Danilo Cicalese (1), Gavriil Chaviaras (1), Petros Gigis (1), Azzam Alsudais (1), Nick Wolff (1), Roya Ensafi (1)
