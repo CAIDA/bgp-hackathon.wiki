@@ -228,6 +228,15 @@ Develop your own Link-Rank algorithm
 -Develop the ASLINK weight algorithm using standard deviation over a chosen time period.
 -Acquire data from Malaysia Telekom leak for test case environment initialization._
 
+* Quentin Jacquemart: _I have been thinking about this for quite a while but never managed to come up with a metric that would be satisfactory. I would be interested in discussing with other participants in a way of defining a metric that is stable and can be used to detect route deviations and or hijacks._
+
+* Comment from Brendon Jones: _Curious about the difference in appearance between backup links coming up due to failover and hijacked links._
+
+* Comment from Pierre-Antoine Vervier: _Provide maybe some pointers on link ranking to start with (e.g., [1,2])
+[1] C. Kruegel, D. Mutz, W. Robertson, and F. Valeur. Topology-Based Detection of Anomalous BGP Messages. In RAID, pages 17--35, 2003. [2] J. Qiu and L. Gao. Detecting Bogus BGP Route Information: Going Beyond Prefix Hijacking. In SecureComm, pages 381--390. IEEE, 2007._
+
+* Comment from Italo Cunha: _Might be worth considering traffic attraction in the challenge._
+
 **Domain experts that can offer help**: Chiara Orsini, Fontas Dimitropoulos, Ethan Katz-Bassett, Emile Aben  
 **Interested Participants**: Daniel Kopp (1), Vasco Asturiano (1), Pierre-Antoine Vervier (1), Rachee Singh (1), Alexander Isavnin (2), Abhishek Dwaraki (2), Priyanka Kedalagudde (2), Roderick Fanou (2), Victor Sanchez (2)
 
