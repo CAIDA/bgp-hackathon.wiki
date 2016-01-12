@@ -126,7 +126,7 @@ Comment from Italo Cunha: _Another interesting question is which providers shoul
 
 Comment from Christoph Dietzel: _Additionally to the upstream measurements I would like to answer such questions with respect to IXP outages._
 
-Comment from Tianbo gu: 
+Comment from Tianbo gu: _We can also add some other goals here. (a) BGP "failing" events can happen in Tier-1, T-ier2 or Tier-3 ISP. These failing event may trigger differenct influence on both control and data plane. We can measure such things when fail-over happens. (b) Analyze the failover process, and investigate if we have any methods to speed up the converge._
 
 **Domain experts that can offer help**: Ethan Katz-Bassett, Chiara Orsini     
 **Interested Participants**: Christoph Dietzel (1), Maite Gonzalez Mendoza (1), Caterina Munoz (1), Tianbo Gu (1), Bruno Machado (1), Azzam Alsudais (2), Thomas Holterbach (1)
