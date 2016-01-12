@@ -263,6 +263,22 @@ Can we extend the usefulness of our traceroutes by:
 
 Project goal is to use BGPStream and existing sets of traceroutes to validate this idea
 
+* Comment from Thomas Holterbach: _As a possible task, I could try to quantify the correlation between control-plane updates and data-plane changes. For instance, if the AS path has changed for a prefix P on X% of the BGP collectors, then there is Y% of chance that the traceroute results towards this prefix change as well.
+A correlation index between a BGP controller and a traceroute measurement could also be defined, based on the intersection between the AS path seen by the collector and the AS path of the traceroute for a particular prefix. 
+If such a correlation is indeed possible, there may be several applications. In addition to the marking valid/stale mentioned in the description of the project, perhaps RIPE Atlas could implement a new way to perform traceroutes, something like "perform a traceroute towards a destination every day or when a change in the control-plane for the targeted prefix has been detected"._
+
+* Comment from Brendon Jones: _Could also see it being useful to present all traceroutes recorded with the same BGP state, so if a traceroute hasn't been performed recently then you get a set of possible paths (e.g. through load balancers) rather than the most recent one that matched the BGP state._
+
+* Comment from Wouter de Vries: _Nice idea, although we will not be able to find all changes to the route using the control plane (for example, because of changes inside an AS). It would be cool to see how much of the changes that happen we can "predict" using the control plane data and how much we can not. My suggestion would be that we look at all the data plane data, and see for which changes we can find a corresponding BGP update. That way we will have a clear idea of how effective this would be in determining whether a traceroute is still valid._
+
+* Comment from Italo Cunha: _This challenge applies directly to one project I collaborate on with Ethan Katz-Bassett where we need to maintain an up-to-date atlas of Internet paths.  Tracking staleness by correlating changes (passively) observed on BGP and changes on the data plane will help us save (active) traceroute measurements when maintaining the atlas up-to-date._
+
+* Comment from Christoph Dietzel: _Somehow related we look into combining flow information with the route server IXP view for potential future investigations at DE-CIX._
+
+* Comment from Adriano Faggiani: _automate extraction of IXP info from peeringDB, AS path inference from traceroute_
+
+* Rahul Hiran: _I have already tried to accomplish such a task in my research paper "PrefiSec: A Distributed Alliance Framework for Collaborative BGP Monitoring and Prefix-based Security"._
+
 **Domain experts that can offer help**: Ethan Katz-Bassett, Italo Cunha, Matthew Luckie, Young Hyun, Emile Aben  
 **Interested Participants**: Reza Motamedi (1), Wouter de Vries (2), Christoph Dietzel (2), M. Jonker (1), Andrew Weiner (1), Pierre-Antoine Vervier (2), Rachee Singh (2), Thomas Holterbach (2), Adriano Faggiani (1), Roderick Fanou (3), Victor Sanchez (3)
 
