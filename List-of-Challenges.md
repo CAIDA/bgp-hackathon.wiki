@@ -363,11 +363,11 @@ A framework for operational route verification
 **Interested Participants**: M. Jonker (3), Rachee Singh (3), Tianbo Gu (3), Rob Shakir (3)
 
 ## VIZ-1
-**Proposed by**: Ethan Katz-Bassett and CAIDA
 Visualization of traceroutes/AS graphs with configurable filters and aggregations	
 
 It would be useful to be able to display variables related to performance.
 
+**Proposed by**: Ethan Katz-Bassett and CAIDA
 **Domain experts that can offer help**: Brad Huffaker, Young Hyun, Matthew Luckie, Ethan Katz-Bassett  
 **Interested Participants**: Massimo Candela (1), Francesco Benedetto (1), Shane Alcock (2), Reza Motamedi (3), Maite Gonzalez Mendoza (3), Vasco Asturiano (3)
 
