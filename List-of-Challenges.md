@@ -342,6 +342,28 @@ Reaction to hijacks by announcing longer prefix and measure reaction both on dat
  - monitor the convergence times in bgp
  - monitor with a continuous traceroute the path towards the announced prefixes
 
+* Comment from Gavriil Chaviaras and Petros Gigis: _Possible Tasks: Creation of a web tool which will allow user to monitor IPv4 and IPv6 prefixes and warn him if a prefix is hijacked.
+Tool based on trace routes and continuous monitoring of BGP updates from sources like the routeviews project and the BGP stream. Examine the proposed strategy to deal with the hijack attempt (split the prefix into sub-prefixes and announce new sub-prefixes) and monitor the convergence times in BGP._
+
+* Comment from Wouter de Vries: _Again, this is a challenge that can make use of the data plane measurement frameworks that are available (Ark, RIPE Atlas). This solution would probably not work well in the case that a hijacker is already announcing the smallest possible prefix (/24). One idea that came to mind when facing a /24 hijack, is that it might be possible, depending on operational filters I imagine, to start announcing that /24 from a lot of other locations. For example using PEERING (basically, re-hijacking/anycasting it). And then rerouting the incoming data back to the original host(s)._
+
+* Comment from Italo Cunha: _It would be interesting to consider the number of more specific prefixes that need to be announced.  Announcing more prefixes may require human intervention (e.g., prefix limits at IXPs) or overload routers.  It could also be interesting to evaluate how far very specific prefixes (e.g., /25s or /26s) propagate in the Internet.  (Are there defenses against /24 hijacks?)_ 
+
+* Comment from Cristoph Dietzel: _Additionally to the proposed task I would like to look into historic data to see if this technique was effectively used already. And trying to quantify it._
+
+* Comment from Mattijs Jonker: _Perhaps it is also worthwhile to consider the performance implications of de-aggregation, such as the effect on the IP routing table size._
+
+* Comment from Andrew Weiner: _I believe there is significant overlap between this challenge and RPKI-1._
+
+* Comment from Quentin Jacquemart: _I think the scope of HIJACK-1 challenge is limited by the observations detailed in Randy Bush's Internet Optometry paper._
+
+* Comment from Roya Ensafi: _One of my current research projects has been on measuring the effects of countries's network interference policies on transit traffic. I would like to be able to quickly measure BGP hijacks and measure how fast the de-aggregation of the prefix space as a reaction to a possible hijack attack is. The answers to these questions can help with quantifying  how vulnerable the transit traffic is when crossing different countries._
+
+* Comment from Nicolas Vivet: _Once BGP hijacks are detected in real time (see HIJACKS-2), it might be possible to filter events on interesting prefixes and/or ASNs and announce, as a result, more specific prefixes, for example, using ExaBGP. However, this solution is potentially limited if the hijacker already announces one or more /24.
+It might also be possible to make use of probes from RIPE Atlas to measure where the traffic is going by issuing traceroutes to the hijacked prefix. These feature could be developed during the hackathon._
+
+
+
 **Domain experts that can offer help**: Ethan Katz-Bassett, Brandon Schlinker, Chiara Orsini, Alberto Dainotti  
 **Interested Participants**: Danilo Cicalese (2), M. Jonker (2), Andrew Weiner (2), Bruno Machado (2), Roya Ensafi (2), Gavriil Chaviaras (2), Petros Gigis (2), Wouter de Vries (3), Christoph Dietzel (3), Yi-Ching Chiu (3)
 
