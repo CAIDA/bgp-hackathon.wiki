@@ -370,25 +370,25 @@ It might also be possible to make use of probes from RIPE Atlas to measure where
 ## HIJACKS-2
 Automated detection of BGP anomalies (e.g., hijacking events)
 
-Comment from Ruwaifa Anwar: _Extending BGPstream to detect hijacks and
+* Comment from Ruwaifa Anwar: _Extending BGPstream to detect hijacks and
 interception in real time. For prototyping, we can induce bgp hijacks
 using Peering platform and try detecting it using BGPstream extensions
 and traceroutes_
 
-Comment from Quentin Jacquemart: _HIJACK-2 is very abstract and
+* Comment from Quentin Jacquemart: _HIJACK-2 is very abstract and
 undefined and needs to be narrowed down._
 
-Comment from Adriano Faggiani: _Interested in route flap detection,
+* Comment from Adriano Faggiani: _Interested in route flap detection,
 categorizing BGP hijacks_
 
-Comment from Valerio Luconi: _Interested in using active measurements
+* Comment from Valerio Luconi: _Interested in using active measurements
 to help classify BGP anomalies._
 
-Comment from Kaname Nishizuka: _Finding a way to detect hijacking
+* Comment from Kaname Nishizuka: _Finding a way to detect hijacking
 events with the (faked) same origin and to distinguish between
 malicious hijacking and anti-DDoS bgp announcement._
 
-Comment from Nicolas Vivet: _Detecting BGP hijacks requires to be able
+* Comment from Nicolas Vivet: _Detecting BGP hijacks requires to be able
 to analyse BGP updates from a large number of BGP peers. I believe
 that it is possible to do this detection in near real time using
 inputs from RIPE RIS and BGPstream in order to take further actions
@@ -403,11 +403,6 @@ Additionally, these feature could be developed by other team members:
 * plugins to trigger actions such as discussed in HIJACKS-1 (make more specific announcements, launch traceroutes).
 * interface to visualize current BGP hijacks
 * Twitter/email connector to send alerts when an hijack is happening_
-
-
-
-
-
 
 
 
