@@ -6,6 +6,7 @@ See the [Hackathon webpage](http://www.caida.org/workshops/bgp-hackathon/1602/) 
 ## News and Updates
 |Date|Announcement|
 |---|---|
+|Jan&nbsp;12,&nbsp;2016|A complete list of accepted [BGP Hackathon Participants](https://github.com/CAIDA/bgp-hackathon/wiki/Participants) is posted.|
 |Jan&nbsp;11,&nbsp;2016|We are no longer accepting applications for participation to the hackathon, due to overwhelming response. Thank you for those who have applied. All accepted attendees should check their email this week for time-sensitive updates. A full attendees list will be posted shortly.|
 |Dec&nbsp;24,&nbsp;2015|We started sending out the first round of acceptance notifications to the email address you applied with. If you don't receive an acceptance email, then you are on the waitlist for the second round of acceptances in early January.  All notifications (acceptance and declines) will be sent by January 11th, 2016.|
 |Dec&nbsp;23,&nbsp;2015|We've received a lot of positive response from the community eager to participate in the BGP Hackathon! The deadline to apply for travel grants has passed. We can not offer to provide reimbursements for airfare and hotel for applicants from now on, but we are still accepting applications from attendees who are able to make their own way to the hackathon in February. Keep checking here for more updates about the status of your applications.|
@@ -31,6 +32,7 @@ See the [Hackathon webpage](http://www.caida.org/workshops/bgp-hackathon/1602/) 
 |:white_check_mark: [Format and Rules](https://github.com/CAIDA/bgp-hackathon/wiki/Format-and-Rules) | Criteria, rules, prizes |
 |:package: [[Platforms Documentation]]|Brief descriptions of platforms available|
 |:dart: [List of Challenges](https://github.com/CAIDA/bgp-hackathon/wiki/List-of-Challenges) | Candidate challenges/projects|
+|:busts_in_silhouette: [[Participants]]|Complete attendee list, including Domain Experts, Organizers, Jury|
 |:neckbeard: [[Experts]]| List of domain experts / mentors available to ask questions to|
 |:incoming_envelope: [[Mailing Lists]]|Ways to contact people involved with the hackathon|
 |:link: [Hackathon Webpage](http://www.caida.org/workshops/bgp-hackathon/1602/)|Hackathon background and administrative information|
