@@ -400,9 +400,9 @@ external data such as route objects and RPKI (but not only) to
 classify the events._
 _As part of the hackathon, I plan to develop an open source tool which is able to detect BGP conflicts from BGPstream and classify it as an hijack using RIPEstat.
 Additionally, these feature could be developed by other team members:
-* plugins to trigger actions such as discussed in HIJACKS-1 (make more specific announcements, launch traceroutes).
-* interface to visualize current BGP hijacks
-* Twitter/email connector to send alerts when an hijack is happening_
+-plugins to trigger actions such as discussed in HIJACKS-1 (make more specific announcements, launch traceroutes).
+-interface to visualize current BGP hijacks
+-Twitter/email connector to send alerts when an hijack is happening_
 
 
 
