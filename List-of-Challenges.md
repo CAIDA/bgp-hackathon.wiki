@@ -75,6 +75,9 @@ Currently, BIRD is the dominant route server implementation and lacks a BMP impl
 
 **Implementation details**: The BMP multiplexer should be a stand-alone application. It should be configurable which BMP message are redistributed, e.g., limited to only peer up/down notifications. The BMP multiplexer should be route server independent with respect to the huge number of route server implementations such as Quagga, Bird, or GoBGP. The BMP multiplexer should scale up to 1000+ concurrent BMP sessions.
 
+* Comment from Tim Evens @ cisco: _Rather than write custom code, it may make more sense for the IXP to host an OpenBMP collector (and therefore Kafka instance) that anybody (e.g., peers) can connect to and stream the raw or parsed information (e.g., there is a topic containing parsed peer up/down info). There is also some code (https://github.com/OpenBMP/openbmp-forwarder) to forward a BMP stream from a collector (effectively using Kafka as a buffer). This challenge could extend the forwarder to support multiple “clients”, and add filtering for the raw BMP stream (so that “clients” only receive peer messages, not the updates._
+
+
 **Tasks**:
 - Study BMP protocol
 - Study OpenBMP / other BMP implementations
