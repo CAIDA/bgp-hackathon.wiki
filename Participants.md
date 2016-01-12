@@ -3,7 +3,7 @@
 |<sub>Challenge participant</sub>|**Abhishek Dwaraki**|University of Massachusetts, Amherst|
 |<sub>Challenge participant</sub>|**Adriano Faggiani**|IIT-CNR|
 |<sub>Organizer</sub>|Alberto Dainotti|CAIDA|
-|<sub>Challenge participant</sub>|**Alejandro Acosta**|Lacnic|
+|<sub>Challenge participant</sub>|**Alejandro Acosta**|LACNIC|
 |<sub>Organizer</sub>|Alex Ma|CAIDA|
 |<sub>Domain Expert</sub>|Alexander Azimov|Qrator Labs|
 |<sub>Challenge participant</sub>|**Alexander Isavnin**|The Open Net Association|
