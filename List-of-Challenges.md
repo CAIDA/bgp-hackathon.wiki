@@ -100,7 +100,11 @@ Use BGPStream (e.g., pybgpstream or bgpreader) to observe changes. Option to coo
 
 * Comment from Nicholas Wolff @ OARnet: _It would also be interesting to investigate anycast from both perspectives of trying to influence the local network(ibgp) (such as on-network content caches/dns) and across peers/transit(ebgp)(for serving data out to the internet at large).For anycast to be properly investigated it needs correlated to services that are being anycast. (i.e. dns behaves differently then http)._
 
-* Comment from Gavriil Chaviaras and Petros Gigis: _Anycast is a critical aspect of the internet addressing methodology, therefore various changes in the announced AS paths impact the delay times of those involved. In this experiment, we will use the PEERING testbed to simulate a service using anycast in real-world, real-time conditions. The goal is to comprehend the routing impact of adding/removing instances from the announced paths using BGPStream, in order to reach a decision on the configuration parameters of the service's anycast_
+* Comment from Gavriil Chaviaras and Petros Gigis @ FORTH: _Anycast is a critical aspect of the internet addressing methodology, therefore various changes in the announced AS paths impact the delay times of those involved. In this experiment, we will use the PEERING testbed to simulate a service using anycast in real-world, real-time conditions. The goal is to comprehend the routing impact of adding/removing instances from the announced paths using BGPStream, in order to reach a decision on the configuration parameters of the service's anycast_
+
+* Comment from Wouter de Vries @ U Twente: _Would also be nice to combine this with RIPE Atlas, to do large-scale measurements each time a new PEERING location is added._
+
+* Comment from Italo Cunha @ UFMG: _I guess this is covered under "Understanding routing impact of adding/removing instances", but an interesting analysis would be to evaluate how many points you need to announce from to achieve a performance target, or predicting the impact of anycasting from extra locations._
 
 
 **Domain experts that can offer help**: Ethan Katz-Bassett, Chiara Orsini  
@@ -114,6 +118,10 @@ Use BGPStream (e.g., pybgpstream or bgpreader) to observe changes. Option to coo
 In addition, a possible extension is to test the impact of failures in upstream (rather than directly connected) providers. This can be done by virtually “failing” an upstream AS using BGP path poisoning. In this case too, the effect of the virtual outage of an upstream provider can be measured and analyzed. Related work on LIFEGUARD and POIROOT is necessary background. 
 
 **Tasks**: This project will setup a virtual multi-homed AS using PEERING and then it will test the fail-over mechanisms of the virtual AS. It will use real-time feedback from RouteViews and RIPE RIS to see how the failure is perceived by the rest of the Internet. In addition, data-plane measurements, e.g. using Ark and RIPE Atlas, will be used to measure the effect of the outage on the data plane.  
+
+* Comment from Thomas Holterbach @ ETHZ: _This challenge is close to my current work, which consists in identifying and locating a failure between two ASes thanks to the BGP information (and in particular the BGP withdrawals) and quickly fast reroute the impacted traffic towards the backup route. LIFEGUARD and POIROOT are papers that I have studied. In addition, I am also familiar with the RIPE Atlas platform and tools as well as the BGP collectors provided by RIPE RIS and Route-Views. 
+While my current work focuses on the BGP convergence time due to the FIB update time, I am also interested to know how the data plane is impacted when an AS changes its forwarding decisions. In this project, I could take care of the data plane measurements, for instance how to design a measurements campaign that is able to detect the impact on the data-plane when an AS changes its forwarding decisions (measurement platforms such as RIPE Atlas usually come with several limitations, such as the measurements frequency, and we would need to think about a method to accurately measure the impact on the data plane)._
+
 
 **Domain experts that can offer help**: Ethan Katz-Bassett, Chiara Orsini     
 **Interested Participants**: Christoph Dietzel (1), Maite Gonzalez Mendoza (1), Caterina Munoz (1), Tianbo Gu (1), Bruno Machado (1), Azzam Alsudais (2), Thomas Holterbach (1)
