@@ -1,0 +1,85 @@
+|Role|Full Name|Insitution/Affiliation|
+|---|---|---|
+|<sub>Challenge participant</sub>|**Abhishek Dwaraki**|University of Massachusetts, Amherst|
+|<sub>Challenge participant</sub>|**Adriano Faggiani**|IIT-CNR|
+|<sub>Organizer</sub>|Alberto Dainotti|CAIDA|
+|<sub>Challenge participant</sub>|**Alejandro Acosta**|Lacnic|
+|<sub>Organizer</sub>|Alex Ma|CAIDA|
+|<sub>Domain Expert</sub>|Alexander Azimov|Qrator Labs|
+|<sub>Challenge participant</sub>|**Alexander Isavnin**|The Open Net Association|
+|<sub>Challenge participant</sub>|**Ali Safari Khatouni**|Politecnico di Torino|
+|<sub>Organizer</sub>|Alistair King|CAIDA|
+|<sub>Jury</sub>|Alvaro Retana|Cisco|
+|<sub>Domain Expert</sub>|Amogh Dhamdhere|CAIDA|
+|<sub>Challenge participant</sub>|**Andreas Reuter**|Freie Universitat Berlin|
+|<sub>Challenge participant</sub>|**Andrew Mulhern**|Comcast|
+|<sub>Challenge participant</sub>|**Andrew Weiner**|Northwestern University |
+|<sub>Domain Expert</sub>|Anees  Shaikh|Google|
+|<sub>Challenge participant</sub>|**Azzam Alsudais**|CU Boulder|
+|<sub>Domain Expert</sub>|Bradley Huffaker|CAIDA|
+|<sub>Organizer</sub>|Brandon Schlinker|University of Southern California|
+|<sub>Challenge participant</sub>|**Bruno Machado**|Universidade Federal de Minas Gerais|
+|<sub>Challenge participant</sub>|**Calvin Ardi**|University of Southern California|
+|<sub>Challenge participant</sub>|**Caterina Munoz**|Universidad de Chile, NicLabs Chile|
+|<sub>Domain Expert</sub>|Chiara Orsini|CAIDA|
+|<sub>Challenge participant</sub>|**Christoph Dietzel**|DE-CIX / TU Berlin|
+|<sub>Organizer</sub>|Christos Papadopoulos|Colorado State University|
+|<sub>Organizer</sub>|Cindy Wong|CAIDA|
+|<sub>Domain Expert</sub>|Colin Petrie|RIPE NCC|
+|<sub>Challenge participant</sub>|**Daniel Kopp**|DE-CIX|
+|<sub>Challenge participant</sub>|**Danilo Cicalese**|Telecom ParisTech|
+|<sub>Challenge participant</sub>|**Dmitry Kohmanyuk**|UA|
+|<sub>Domain Expert</sub>|Emile Aben|RIPE NCC|
+|<sub>Observer</sub>|Erin Kenneally|DHS|
+|<sub>Organizer</sub>|Ethan Katz-Bassett|University of Southern California|
+|<sub>Challenge participant</sub>|**Francesco Benedetto**|Roma Tre University|
+|<sub>Challenge participant</sub>|**Gavriil Chaviaras**|FORTH|
+|<sub>Jury</sub>|Geoff Huston|APNIC|
+|<sub>Jury</sub>|Geoff Voelker|UCSD|
+|<sub>Domain Expert</sub>|Italo Cunha|Universidade Federal de Minas Gerais|
+|<sub>Challenge participant</sub>|**Javier Bustos**|NICLabs, Universidad de Chile|
+|<sub>Organizer</sub>|John Kemp|Routeviews|
+|<sub>Domain Expert</sub>|Joshua George|Google|
+|<sub>Challenge participant</sub>|**Kaname Nishizuka**|NTT Communications|
+|<sub>Domain Expert</sub>|Kaveh Ranjbar|RIPE NCC|
+|<sub>Domain Expert</sub>|kc claffy|CAIDA|
+|<sub>Challenge participant</sub>|**Maite Gonzalez**|NICLabs, Universidad de Chile|
+|<sub>Challenge participant</sub>|**Mark Iversen**|SPAWAR Systems Center, Pacific|
+|<sub>Domain Expert</sub>|Martin Levy|CloudFlare, inc.|
+|<sub>Challenge participant</sub>|**Massimo Candela**|RIPE NCC|
+|<sub>Jury</sub>|Matthew Ford|Internet Society|
+|<sub>Domain Expert</sub>|Matthew Luckie|University of Waikato|
+|<sub>Challenge participant</sub>|**Mattijs Jonker**|Twente University|
+|<sub>Domain Expert</sub>|Maxim Lapan|RIPE NCC|
+|<sub>Challenge participant</sub>|**Mingwei Zhang**|University of Oregon|
+|<sub>Challenge participant</sub>|**Nathan Owens**|Comcast|
+|<sub>Challenge participant</sub>|**Nicholas Wolff**|OARnet|
+|<sub>Challenge participant</sub>|**Nicolas Vivet**|FNISA|
+|<sub>Challenge participant</sub>|**Petros Gkigkis**|FORTH & University of Crete (UoC)|
+|<sub>Challenge participant</sub>|**Pierre-Antoine Vervier**|Symantec Research Labs|
+|<sub>Challenge participant</sub>|**Priyanka Dattatri Kedalagudde**|University of Massachusetts, Amherst|
+|<sub>Challenge participant</sub>|**Rachee Singh**|Stony Brook University|
+|<sub>Challenge participant</sub>|**Randy Bush**|Internet Initiative Japan & Dragod Research Labs|
+|<sub>Challenge participant</sub>|**Reza Motamedi**|University of Oregon|
+|<sub>Challenge participant</sub>|**Ricardo Schmidt**|University of Twente|
+|<sub>Challenge participant</sub>|**Rob Shakir**|Jive Communications|
+|<sub>Organizer</sub>|Robert Kisteleki|RIPE NCC|
+|<sub>Challenge participant</sub>|**Roderick Fanou**|CAIDA / IMDEA Networks Institute|
+|<sub>Challenge participant</sub>|**Roya Ensafi**|Princeton University|
+|<sub>Challenge participant</sub>|**Ruwaifa Anwar**|Stony Brook University, New York|
+|<sub>Challenge participant</sub>|**Shane Alcock**|University of Waikato|
+|<sub>Organizer</sub>|Spiros Thanasoulas|Colorado State University|
+|<sub>Observer</sub>|Tanja Zseby|TU Wien|
+|<sub>Observer</sub>|Thomas Augustine|SPAWAR Systems Center, Pacific|
+|<sub>Challenge participant</sub>|**Thomas Holterbach**|ETH Zurich|
+|<sub>Challenge participant</sub>|**Tianbo Gu**|University of Massachusetts, Amherst|
+|<sub>Domain Expert</sub>|Tim Evens|Cisco|
+|<sub>Jury</sub>|Tony Tauber|Comcast|
+|<sub>Challenge participant</sub>|**Vasco Asturiano**|Medallia|
+|<sub>Challenge participant</sub>|**Victor Sanchez Aguero**|Carlos III University|
+|<sub>Domain Expert</sub>|Wataru Ishida|NTT Communications|
+|<sub>Challenge participant</sub>|**Wouter de Vries**|University of Twente|
+|<sub>Organizer</sub>|Xenofontas Dimitropoulos|University of Crete / FORTH|
+|<sub>Challenge participant</sub>|**Yasuhiro Ohara**|NTT Communications|
+|<sub>Challenge participant</sub>|**Yi-Ching Chiu**|University of Southern California|
+|<sub>Domain Expert</sub>|Young Hyun|CAIDA|
