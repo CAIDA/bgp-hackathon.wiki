@@ -199,6 +199,14 @@ Make ASRank updated automatically continuously (e.g., per day).
  - add a “prefix customer cone” feature that allows an operator to obtain a list of address space that they could expect from a neighbor over a peering session.
  - create a queryable interface to the raw data.
 
+* Comment from Maite González Mendoza: _It could be interesting to visualize the data that is shown in the CAIDA AS-rank, and sort them maybe by registered country or by geolocation_
+
+* Comment from Italo Cunha: _I wonder whether it makes sense to make data sets that go into computing ASRANK available in a streaming interface (like BGPstream)._
+
+* Comment from Francisco Montoto: _Looks like a REST API for querying the data could add value to the data consumers_
+
+
+
 **Domain experts that can offer help**: Matthew Luckie, Brad Huffaker, Amogh Dhamdhere  
 **Interested Participants**: Alexander Isavnin (1), Roderick Fanou (1), Victor Sanchez (1), Maite Gonzalez Mendoza (2), Caterina Munoz (2), Yi-Ching Chiu (2)
 
