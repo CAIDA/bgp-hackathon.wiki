@@ -12,6 +12,39 @@ Participants will have the chance to make their final team and challenge selecti
 
 ***
 
+## STABILITY-1
+
+**Motivation:**
+Investigating the correlation between control and data plane
+(in) stability.
+
+**Background:**
+The control plane and data plane provide two (sometimes different)
+views of network reachability and stabilty from a given Vantage Point
+(VP). It is known that instability in the control plane (frequent
+route changes or withdrawals towards a given prefix) can result in
+performance degradation in the data plane. However, there may be
+control plane instabilities that do not cause any degradation in
+data-plane performance; conversely, there may be data plane performance
+degradations that are not caused by control-plane instabilities. The
+goal of this project is to investigate the correlation between control
+and data plane instability using real-time BGP update data and
+reactive measurements from Ark an Atlas VPs.
+
+**Tasks:**
+1. use BGPstream and BGPmon to detect BGP instability in real-time,
+and active probing from RIPE and Atlas VPs to detect unreachability
+episodes or instability in the data plane.
+2. use Ark and ATLAS vantage points to launch active measurements in
+real-time (traceroutes and pings) towards prefixes detected to be
+unstable, while the instability still persists.
+3. investigate correlations between instability in data and control
+plane as observed from different data and control plane VPs.
+
+**Proposed by**: Amogh Dhamdhere  
+**Interested Participants:** _TBD_
+**Contacts:** amogh[at]caida.org  
+
 ## MPLANE-1
 
 **Motivation:**
