@@ -144,7 +144,7 @@ Use BGPStream (e.g., pybgpstream or bgpreader) to observe changes. Option to coo
 * Comment from Italo Cunha: _I guess this is covered under "Understanding routing impact of adding/removing instances", but an interesting analysis would be to evaluate how many points you need to announce from to achieve a performance target, or predicting the impact of anycasting from extra locations._
 
 
-**Domain experts that can offer help**: Ethan Katz-Bassett, Chiara Orsini  
+**Domain experts that can offer help**: Ethan Katz-Bassett, Chiara Orsini, Fontas Dimitropoulos  
 **Interested Participants**: Wouter de Vries (1), Ricardo Schmidt (1), Danilo Cicalese (1), Gavriil Chaviaras (1), Petros Gigis (1), Azzam Alsudais (1), Nick Wolff (1), Roya Ensafi (1)
 
 
@@ -165,7 +165,7 @@ Comment from Christoph Dietzel: _Additionally to the upstream measurements I wou
 
 Comment from Tianbo Gu: _We can also add some other goals here. (a) BGP "failing" events can happen in Tier-1, T-ier2 or Tier-3 ISP. These failing event may trigger differenct influence on both control and data plane. We can measure such things when fail-over happens. (b) Analyze the failover process, and investigate if we have any methods to speed up the converge._
 
-**Domain experts that can offer help**: Ethan Katz-Bassett, Chiara Orsini     
+**Domain experts that can offer help**: Ethan Katz-Bassett, Chiara Orsini, Fontas Dimitropoulos     
 **Interested Participants**: Christoph Dietzel (1), Maite Gonzalez Mendoza (1), Caterina Munoz (1), Tianbo Gu (1), Bruno Machado (1), Azzam Alsudais (2), Thomas Holterbach (1)
 
 ## BGPMON-1
