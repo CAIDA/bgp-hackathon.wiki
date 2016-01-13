@@ -272,7 +272,7 @@ Develop your own Link-Rank algorithm
 * Comment from Italo Cunha: _Might be worth considering traffic attraction in the challenge._
 
 **Domain experts that can offer help**: Chiara Orsini, Fontas Dimitropoulos, Ethan Katz-Bassett, Emile Aben  
-**Interested Participants**: Daniel Kopp (1), Vasco Asturiano (1), Pierre-Antoine Vervier (1), Rachee Singh (1), Alexander Isavnin (2), Abhishek Dwaraki (2), Priyanka Kedalagudde (2), Roderick Fanou (2), Victor Sanchez (2)
+**Interested Participants**: Daniel Kopp (1), Vasco Asturiano (1), Pierre-Antoine Vervier (1), Rachee Singh (1), Mingwei Zhang (1), Alexander Isavnin (2), Abhishek Dwaraki (2), Priyanka Kedalagudde (2), Roderick Fanou (2), Victor Sanchez (2)
 
 ## DATAPLANE-1
 Correlating data plane and control plane path changes
@@ -397,7 +397,7 @@ Tool based on trace routes and continuous monitoring of BGP updates from sources
 It might also be possible to make use of probes from RIPE Atlas to measure where the traffic is going by issuing traceroutes to the hijacked prefix. These feature could be developed during the hackathon._
 
 **Domain experts that can offer help**: Ethan Katz-Bassett, Brandon Schlinker, Chiara Orsini, Alberto Dainotti  
-**Interested Participants**: Nicolas Vivet (1), Danilo Cicalese (2), M. Jonker (2), Andrew Weiner (2), Bruno Machado (2), Roya Ensafi (2), Gavriil Chaviaras (2), Petros Gigis (2), Wouter de Vries (3), Christoph Dietzel (3), Yi-Ching Chiu (3)
+**Interested Participants**: Nicolas Vivet (1), Mingwei Zhang (2), Danilo Cicalese (2), M. Jonker (2), Andrew Weiner (2), Bruno Machado (2), Roya Ensafi (2), Gavriil Chaviaras (2), Petros Gigis (2), Wouter de Vries (3), Christoph Dietzel (3), Yi-Ching Chiu (3)
 
 ## HIJACKS-2
 Automated detection of BGP anomalies (e.g., hijacking events)
@@ -552,5 +552,5 @@ Live BGPlay service with input provided by BGPStream.
 Note: It would be nice if this server did not need to have one BGPStream instance for each client since prefix-level filtering is done client-side. I.e. read the full stream once, and route updates to the appropriate clients.
 
 **Domain experts that can offer help**: Massimo Candela, Alistair King  
-**Interested Participants**: Massimo Candela (2), Randy Bush (2), Francesco Benedetto (2), Nick Wolff (2), Shane Alcock (3)
+**Interested Participants**: Massimo Candela (2), Randy Bush (2), Francesco Benedetto (2), Nick Wolff (2), Shane Alcock (3), Mingwei Zhang (3)  
 ***
