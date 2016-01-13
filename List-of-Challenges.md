@@ -144,7 +144,7 @@ Use BGPStream (e.g., pybgpstream or bgpreader) to observe changes. Option to coo
 * Comment from Italo Cunha: _I guess this is covered under "Understanding routing impact of adding/removing instances", but an interesting analysis would be to evaluate how many points you need to announce from to achieve a performance target, or predicting the impact of anycasting from extra locations._
 
 **Domain experts that can offer help**: Ethan Katz-Bassett, Chiara Orsini, Fontas Dimitropoulos  
-**Interested Participants**: Wouter de Vries (1), Ricardo Schmidt (1), Danilo Cicalese (1), Gavriil Chaviaras (1), Petros Gigis (1), Azzam Alsudais (1), Nick Wolff (1), Roya Ensafi (1), Dmitry Kohmanyuk (1), Nathan Owens (1), Andrew Mulhern (1)
+**Interested Participants**: Wouter de Vries (1), Ricardo Schmidt (1), Danilo Cicalese (1), Gavriil Chaviaras (1), Petros Gigis (1), Azzam Alsudais (1), Nick Wolff (1), Roya Ensafi (1), Dmitry Kohmanyuk (1), Nathan Owens (1), Andrew Mulhern (1), Mark Iversen (1)
 
 
 ## FAILOVER-1 
@@ -314,7 +314,7 @@ If such a correlation is indeed possible, there may be several applications. In 
 * Rahul Hiran: _I have already tried to accomplish such a task in my research paper "PrefiSec: A Distributed Alliance Framework for Collaborative BGP Monitoring and Prefix-based Security"._
 
 **Domain experts that can offer help**: Ethan Katz-Bassett, Italo Cunha, Matthew Luckie, Young Hyun, Emile Aben  
-**Interested Participants**: Reza Motamedi (1), Wouter de Vries (2), Christoph Dietzel (2), M. Jonker (1), Andrew Weiner (1), Pierre-Antoine Vervier (2), Rachee Singh (2), Thomas Holterbach (2), Adriano Faggiani (1), Roderick Fanou (3), Victor Sanchez (3)
+**Interested Participants**: Reza Motamedi (1), Wouter de Vries (2), Christoph Dietzel (2), M. Jonker (1), Andrew Weiner (1), Pierre-Antoine Vervier (2), Rachee Singh (2), Thomas Holterbach (2), Mark Iversen (2), Adriano Faggiani (1), Roderick Fanou (3), Victor Sanchez (3)
 
 ## BGPSTREAM-1
 Match filters for the BGPStream framework.
@@ -436,10 +436,8 @@ Additionally, these feature could be developed by other team members:
 -interface to visualize current BGP hijacks
 -Twitter/email connector to send alerts when an hijack is happening_
 
-
-
 **Domain experts that can offer help**: Alberto Dainotti, Chiara Orsini, Alistair King, Ethan Katz-Bassett, Spiros Thanasoulas, Christos Papadopoulos  
-**Interested Participants**: Ruwaifa Anwar (1), Calvin Ardi (1), Adriano Faggiani (2), Daniel Kopp (2), Vasco Asturiano (2), Emile Aben (2), Nicolas Vivet (2), Alexander Isavnin (3), Danilo Cicalese (3), Pierre-Antoine Vervier (3)
+**Interested Participants**: Ruwaifa Anwar (1), Calvin Ardi (1), Adriano Faggiani (2), Daniel Kopp (2), Vasco Asturiano (2), Emile Aben (2), Nicolas Vivet (2), Alexander Isavnin (3), Danilo Cicalese (3), Pierre-Antoine Vervier (3), Mark Iversen (3)
 
 ## OUTAGES-1
 Automated detection of BGP outages.
