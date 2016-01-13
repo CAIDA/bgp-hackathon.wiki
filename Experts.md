@@ -9,7 +9,7 @@ The following is a list of domain experts / mentors available to answer technica
 |Ítalo Cunha|Universidade Federal de Minas Gerais|PEERING|
 |Alberto Dainotti|CAIDA, UC San Diego|BGPStream, Charthouse|
 |Amogh Dhamdhere|CAIDA, UC San Diego||
-|Xenofontas Dimitropoulos|FORTH||
+|Xenofontas Dimitropoulos|FORTH| SDN, RIPE RIS, AS Rank |
 |Tim Evens|Cisco|BMP|
 |Vasileios Giotsas|CAIDA, UC San Diego|Looking Glass API (Periscope)|
 |Brad Huffaker|CAIDA, UC San Diego|Visualization, AS Rank|
