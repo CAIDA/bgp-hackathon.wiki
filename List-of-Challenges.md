@@ -100,7 +100,7 @@ Validate BGP updates based on RPKI data, i.e., check if the origin AS of an IP p
 
 **Proposed by**: Matthias Wählisch  
 **Domain experts that can offer help:** Ethan Katz-Bassett, Brandon Schlinker, Chiara Orsini, Matthias Wählisch  
-**Interested Participants:** Randy Bush (1), Andreas Reuter (1), Andrew Weiner (3), Alejandro Acosta (3)
+**Interested Participants:** Randy Bush (1), Andreas Reuter (1), Emile Aben (1), Andrew Weiner (3), Alejandro Acosta (3)
 
 ## IXP-1
 **Motivation**: At IXPs route servers are a vital instance to support the exchange of routes amongst its members. In contrast to bilateral peering links between two ASes, the usage of a route server still has major drawbacks. One limitation is that peers do not receive information about other peers going up or down. They only see BGP updates, or in worst case BGP withdraws. Taking this into account, an additional entity should signal peers going up or down through BMP. IXP members may integrate BMP into their management systems to, e.g., prefer more stable peers.
@@ -145,7 +145,7 @@ Use BGPStream (e.g., pybgpstream or bgpreader) to observe changes. Option to coo
 
 
 **Domain experts that can offer help**: Ethan Katz-Bassett, Chiara Orsini, Fontas Dimitropoulos  
-**Interested Participants**: Wouter de Vries (1), Ricardo Schmidt (1), Danilo Cicalese (1), Gavriil Chaviaras (1), Petros Gigis (1), Azzam Alsudais (1), Nick Wolff (1), Roya Ensafi (1)
+**Interested Participants**: Wouter de Vries (1), Ricardo Schmidt (1), Danilo Cicalese (1), Gavriil Chaviaras (1), Petros Gigis (1), Azzam Alsudais (1), Nick Wolff (1), Roya Ensafi (1), Dmitry Kohmanyuk (1)
 
 
 ## FAILOVER-1 
@@ -245,7 +245,7 @@ Make ASRank updated automatically continuously (e.g., per day).
 
 
 **Domain experts that can offer help**: Matthew Luckie, Brad Huffaker, Amogh Dhamdhere  
-**Interested Participants**: Alexander Isavnin (1), Roderick Fanou (1), Victor Sanchez (1), Maite Gonzalez Mendoza (2), Caterina Munoz (2), Yi-Ching Chiu (2)
+**Interested Participants**: Alexander Isavnin (1), Roderick Fanou (1), Victor Sanchez (1), Maite Gonzalez Mendoza (2), Caterina Munoz (2), Yi-Ching Chiu (2), Dmitry Kohmanyuk (2)
 
 ## LINKRANK-1
 Develop your own Link-Rank algorithm
@@ -399,10 +399,8 @@ Tool based on trace routes and continuous monitoring of BGP updates from sources
 * Comment from Nicolas Vivet: _Once BGP hijacks are detected in real time (see HIJACKS-2), it might be possible to filter events on interesting prefixes and/or ASNs and announce, as a result, more specific prefixes, for example, using ExaBGP. However, this solution is potentially limited if the hijacker already announces one or more /24.
 It might also be possible to make use of probes from RIPE Atlas to measure where the traffic is going by issuing traceroutes to the hijacked prefix. These feature could be developed during the hackathon._
 
-
-
 **Domain experts that can offer help**: Ethan Katz-Bassett, Brandon Schlinker, Chiara Orsini, Alberto Dainotti  
-**Interested Participants**: Danilo Cicalese (2), M. Jonker (2), Andrew Weiner (2), Bruno Machado (2), Roya Ensafi (2), Gavriil Chaviaras (2), Petros Gigis (2), Wouter de Vries (3), Christoph Dietzel (3), Yi-Ching Chiu (3)
+**Interested Participants**: Nicolas Vivet (1), Danilo Cicalese (2), M. Jonker (2), Andrew Weiner (2), Bruno Machado (2), Roya Ensafi (2), Gavriil Chaviaras (2), Petros Gigis (2), Wouter de Vries (3), Christoph Dietzel (3), Yi-Ching Chiu (3)
 
 ## HIJACKS-2
 Automated detection of BGP anomalies (e.g., hijacking events)
@@ -444,7 +442,7 @@ Additionally, these feature could be developed by other team members:
 
 
 **Domain experts that can offer help**: Alberto Dainotti, Chiara Orsini, Alistair King, Ethan Katz-Bassett, Spiros Thanasoulas, Christos Papadopoulos  
-**Interested Participants**: Ruwaifa Anwar (1), Calvin Ardi (1), Adriano Faggiani (2), Daniel Kopp (2), Vasco Asturiano (2), Alexander Isavnin (3), Danilo Cicalese (3), Pierre-Antoine Vervier (3)
+**Interested Participants**: Ruwaifa Anwar (1), Calvin Ardi (1), Adriano Faggiani (2), Daniel Kopp (2), Vasco Asturiano (2), Emile Aben (2), Nicolas Vivet (2), Alexander Isavnin (3), Danilo Cicalese (3), Pierre-Antoine Vervier (3)
 
 ## OUTAGES-1
 Automated detection of BGP outages.
@@ -540,7 +538,7 @@ It would be useful to be able to display variables related to performance.
 
 **Proposed by**: Ethan Katz-Bassett and CAIDA
 **Domain experts that can offer help**: Brad Huffaker, Young Hyun, Matthew Luckie, Ethan Katz-Bassett  
-**Interested Participants**: Massimo Candela (1), Francesco Benedetto (1), Shane Alcock (2), Reza Motamedi (3), Maite Gonzalez Mendoza (3), Vasco Asturiano (3)
+**Interested Participants**: Massimo Candela (1), Francesco Benedetto (1), Shane Alcock (2), Reza Motamedi (3), Maite Gonzalez Mendoza (3), Vasco Asturiano (3), Dmitry Kohmanyuk (3)
 
 ## VIZ-2
 Live BGPlay service with input provided by BGPStream.   
