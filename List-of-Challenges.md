@@ -202,7 +202,7 @@ Add BMP support to BIRD and/or Quagga
 
 
 **Domain experts that can offer help**: John Kemp, Alistair King, Spiros Thanasoulas, Brandon Schlinker  
-**Interested Participants**: Abhishek Dwaraki (1), Priyanka Kedalagudde (1), Yi-Ching Chiu (1), Alejandro Acosta (2), Azzam Alsudais (3)
+**Interested Participants**: Abhishek Dwaraki (1), Priyanka Kedalagudde (1), Yi-Ching Chiu (1), Yasuhiro Ohara (1), Alejandro Acosta (2), Azzam Alsudais (3)
 
 ## BGPD-2 
 Add MPLS support for BIRD / Quagga / gobgp
@@ -242,7 +242,7 @@ Make ASRank updated automatically continuously (e.g., per day).
 * Comment from Francisco Montoto: _Looks like a REST API for querying the data could add value to the data consumers_
 
 **Domain experts that can offer help**: Matthew Luckie, Brad Huffaker, Amogh Dhamdhere  
-**Interested Participants**: Alexander Isavnin (1), Roderick Fanou (1), Victor Sanchez (1), Maite Gonzalez Mendoza (2), Caterina Munoz (2), Yi-Ching Chiu (2), Dmitry Kohmanyuk (2), Nathan Owens (2), Andrew Mulhern (3)
+**Interested Participants**: Alexander Isavnin (1), Roderick Fanou (1), Victor Sanchez (1), Maite Gonzalez Mendoza (2), Caterina Munoz (2), Yi-Ching Chiu (2), Dmitry Kohmanyuk (2), Nathan Owens (2), Yasuhiro Ohara (2), Andrew Mulhern (3)
 
 ## LINKRANK-1
 Develop your own Link-Rank algorithm
@@ -272,7 +272,7 @@ Develop your own Link-Rank algorithm
 * Comment from Italo Cunha: _Might be worth considering traffic attraction in the challenge._
 
 **Domain experts that can offer help**: Chiara Orsini, Fontas Dimitropoulos, Ethan Katz-Bassett, Emile Aben  
-**Interested Participants**: Daniel Kopp (1), Vasco Asturiano (1), Pierre-Antoine Vervier (1), Rachee Singh (1), Mingwei Zhang (1), Alexander Isavnin (2), Abhishek Dwaraki (2), Priyanka Kedalagudde (2), Roderick Fanou (2), Victor Sanchez (2)
+**Interested Participants**: Daniel Kopp (1), Vasco Asturiano (1), Pierre-Antoine Vervier (1), Rachee Singh (1), Mingwei Zhang (1), Alexander Isavnin (2), Abhishek Dwaraki (2), Priyanka Kedalagudde (2), Roderick Fanou (2), Victor Sanchez (2), Yasuhiro Ohara (3)
 
 ## DATAPLANE-1
 Correlating data plane and control plane path changes
@@ -437,7 +437,7 @@ Additionally, these feature could be developed by other team members:
 -Twitter/email connector to send alerts when an hijack is happening_
 
 **Domain experts that can offer help**: Alberto Dainotti, Chiara Orsini, Alistair King, Ethan Katz-Bassett, Spiros Thanasoulas, Christos Papadopoulos  
-**Interested Participants**: Ruwaifa Anwar (1), Calvin Ardi (1), Adriano Faggiani (2), Daniel Kopp (2), Vasco Asturiano (2), Emile Aben (2), Nicolas Vivet (2), Alexander Isavnin (3), Danilo Cicalese (3), Pierre-Antoine Vervier (3), Mark Iversen (3)
+**Interested Participants**: Ruwaifa Anwar (1), Calvin Ardi (1), kaname nishizuka (1), Adriano Faggiani (2), Daniel Kopp (2), Vasco Asturiano (2), Emile Aben (2), Nicolas Vivet (2), Alexander Isavnin (3), Danilo Cicalese (3), Pierre-Antoine Vervier (3), Mark Iversen (3)
 
 ## OUTAGES-1
 Automated detection of BGP outages.
