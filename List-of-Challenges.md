@@ -143,9 +143,8 @@ Use BGPStream (e.g., pybgpstream or bgpreader) to observe changes. Option to coo
 
 * Comment from Italo Cunha: _I guess this is covered under "Understanding routing impact of adding/removing instances", but an interesting analysis would be to evaluate how many points you need to announce from to achieve a performance target, or predicting the impact of anycasting from extra locations._
 
-
 **Domain experts that can offer help**: Ethan Katz-Bassett, Chiara Orsini, Fontas Dimitropoulos  
-**Interested Participants**: Wouter de Vries (1), Ricardo Schmidt (1), Danilo Cicalese (1), Gavriil Chaviaras (1), Petros Gigis (1), Azzam Alsudais (1), Nick Wolff (1), Roya Ensafi (1), Dmitry Kohmanyuk (1)
+**Interested Participants**: Wouter de Vries (1), Ricardo Schmidt (1), Danilo Cicalese (1), Gavriil Chaviaras (1), Petros Gigis (1), Azzam Alsudais (1), Nick Wolff (1), Roya Ensafi (1), Dmitry Kohmanyuk (1), Nathan Owens (1), Andrew Mulhern (1)
 
 
 ## FAILOVER-1 
@@ -180,7 +179,7 @@ Using our bgp parsing golang libraries we need to:
 - develop appropriate BMP schema annotations for the db backend in cql
 
 **Domain experts that can offer help**: Spiros Thanasoulas, Christos Papadopoulos  
-**Interested Participants**: Alejandro Acosta (1)
+**Interested Participants**: Alejandro Acosta (1), Andrew Mulhern (2)
 
 ## BGPD-1
 Add BMP support to BIRD and/or Quagga
@@ -242,10 +241,8 @@ Make ASRank updated automatically continuously (e.g., per day).
 
 * Comment from Francisco Montoto: _Looks like a REST API for querying the data could add value to the data consumers_
 
-
-
 **Domain experts that can offer help**: Matthew Luckie, Brad Huffaker, Amogh Dhamdhere  
-**Interested Participants**: Alexander Isavnin (1), Roderick Fanou (1), Victor Sanchez (1), Maite Gonzalez Mendoza (2), Caterina Munoz (2), Yi-Ching Chiu (2), Dmitry Kohmanyuk (2)
+**Interested Participants**: Alexander Isavnin (1), Roderick Fanou (1), Victor Sanchez (1), Maite Gonzalez Mendoza (2), Caterina Munoz (2), Yi-Ching Chiu (2), Dmitry Kohmanyuk (2), Nathan Owens (2), Andrew Mulhern (3)
 
 ## LINKRANK-1
 Develop your own Link-Rank algorithm
