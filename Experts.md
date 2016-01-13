@@ -30,5 +30,5 @@ The following is a list of domain experts / mentors available to answer technica
 |Anees Shaikh|Google|OpenConfig|
 |Spiros Thanasoulas|Colorado State University|BGPmon|
 |Matthias Wählisch\*\*|Freie Universität Berlin|RPKI, [RTRlib](https://github.com/rtrlib/rtrlib)|
-\* Massimo is also participating as a team member on a challenge
+\* Massimo is also participating as a team member on a challenge   
 \*\* Matthias is ([available](http://www.inf.fu-berlin.de/users/waehl/) by email before the hackathon)
