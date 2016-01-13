@@ -32,6 +32,7 @@ and data plane instability using real-time BGP update data and
 reactive measurements from Ark an Atlas VPs.
 
 **Tasks:**
+
 1. use BGPstream and BGPmon to detect BGP instability in real-time,
 and active probing from RIPE and Atlas VPs to detect unreachability
 episodes or instability in the data plane.
