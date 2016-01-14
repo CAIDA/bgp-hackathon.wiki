@@ -36,7 +36,6 @@
 |<sub>Jury</sub>|Geoff Huston|APNIC|
 |<sub>Jury</sub>|Geoff Voelker|UCSD|
 |<sub>Domain Expert</sub>|Italo Cunha|Universidade Federal de Minas Gerais|
-|<sub>Challenge participant</sub>|**Javier Bustos**|NICLabs, Universidad de Chile|
 |<sub>Organizer</sub>|John Kemp|Routeviews|
 |<sub>Domain Expert</sub>|Joshua George|Google|
 |<sub>Challenge participant</sub>|**Kaname Nishizuka**|NTT Communications|
