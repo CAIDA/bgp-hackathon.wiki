@@ -1,7 +1,6 @@
 |Role|Full Name|Insitution/Affiliation|
 |---|---|---|
 |<sub>Challenge participant</sub>|**Abhishek Dwaraki**|University of Massachusetts, Amherst|
-|<sub>Challenge participant</sub>|**Adriano Faggiani**|IIT-CNR|
 |<sub>Organizer</sub>|Alberto Dainotti|CAIDA|
 |<sub>Challenge participant</sub>|**Alejandro Acosta**|LACNIC|
 |<sub>Organizer</sub>|Alex Ma|CAIDA|
