@@ -32,7 +32,7 @@ See the [Hackathon webpage](http://www.caida.org/workshops/bgp-hackathon/1602/) 
 |:white_check_mark: [Format and Rules](https://github.com/CAIDA/bgp-hackathon/wiki/Format-and-Rules) | Criteria, rules, prizes |
 |:package: [[Platforms Documentation]]|Brief descriptions of platforms available|
 |:dart: [List of Challenges](https://github.com/CAIDA/bgp-hackathon/wiki/List-of-Challenges) | Candidate challenges/projects|
-|:busts_in_silhouette: [[Participants]]|Complete attendee list, including Domain Experts, Organizers, Jury|
+|:busts_in_silhouette: [[Attendees]]|Complete attendee list, including Domain Experts, Organizers, Jury|
 |:neckbeard: [[Experts]]| List of domain experts / mentors available to ask questions to|
 |:incoming_envelope: [[Mailing Lists]]|Ways to contact people involved with the hackathon|
 |:link: [Hackathon Webpage](http://www.caida.org/workshops/bgp-hackathon/1602/)|Hackathon background and administrative information|
