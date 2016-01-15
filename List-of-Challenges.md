@@ -1,7 +1,6 @@
-This page lists drafts of potential challenges. **This list evolves continuously** based on new ideas and feedback from the participants and the community.
+This page lists drafts of potential challenges. This list evolved based on new ideas and feedback from the participants and the community.
 
-### Feedback welcome! We're open to new project suggestions!
-Some projects have incomplete descriptions, which serve as starting points. **Anybody can provide content/criticism to improve them or propose a new challenge.**
+Some projects have incomplete descriptions, which serve as starting points. Anybody can provide content/criticism to improve them or propose a new challenge.
 
 Feedback/content can be provided in different ways:
  - in the hackathon application form
