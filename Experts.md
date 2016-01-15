@@ -11,6 +11,7 @@ The following is a list of domain experts / mentors available to answer technica
 |Amogh Dhamdhere|CAIDA, UC San Diego||
 |Xenofontas Dimitropoulos|FORTH| SDN, RIPE RIS, AS Rank |
 |Tim Evens|Cisco|BMP|
+|Tomonori Fujita|NTT Communications|GoBGP|
 |Vasileios Giotsas|CAIDA, UC San Diego|Looking Glass API (Periscope)|
 |Brad Huffaker|CAIDA, UC San Diego|Visualization, AS Rank|
 |Wataru Ishida|NTT Communications|GoBGP|
