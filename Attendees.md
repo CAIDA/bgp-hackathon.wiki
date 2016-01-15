@@ -57,7 +57,7 @@
 |<sub>Challenge participant</sub>|**Pierre-Antoine Vervier**|Symantec Research Labs|
 |<sub>Challenge participant</sub>|**Priyanka Dattatri Kedalagudde**|University of Massachusetts, Amherst|
 |<sub>Challenge participant</sub>|**Rachee Singh**|Stony Brook University|
-|<sub>Challenge participant</sub>|**Randy Bush**|Internet Initiative Japan & Dragod Research Labs|
+|<sub>Challenge participant</sub>|**Randy Bush**|Internet Initiative Japan & Dragon Research Labs|
 |<sub>Challenge participant</sub>|**Reza Motamedi**|University of Oregon|
 |<sub>Challenge participant</sub>|**Ricardo Schmidt**|University of Twente|
 |<sub>Challenge participant</sub>|**Rob Shakir**|Jive Communications|
