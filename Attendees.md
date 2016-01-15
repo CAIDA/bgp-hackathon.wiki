@@ -72,6 +72,7 @@
 |<sub>Challenge participant</sub>|**Thomas Holterbach**|ETH Zurich|
 |<sub>Challenge participant</sub>|**Tianbo Gu**|University of Massachusetts, Amherst|
 |<sub>Domain Expert</sub>|Tim Evens|Cisco|
+|<sub>Domain Expert</sub>|Tomonori Fujita|NTT Communications|
 |<sub>Jury</sub>|Tony Tauber|Comcast|
 |<sub>Challenge participant</sub>|**Vasco Asturiano**|Medallia|
 |<sub>Challenge participant</sub>|**Victor Sanchez Aguero**|Carlos III University|
