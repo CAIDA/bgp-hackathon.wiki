@@ -1,4 +1,3 @@
-# Experts
 The following is a list of domain experts / mentors available to answer technical questions that challenge participants may have during the course of the hackathon.
 
 |Name|Affiliation|Platforms/Topics|
