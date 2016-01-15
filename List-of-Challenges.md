@@ -76,7 +76,7 @@ The goal of the mPlane team participating the BGP Hackathon will be building an 
 **Contacts:** ali.safari[at]polito.it, stefano.traverso[at]polito.it  
 
 **Team 1:**  
-1) -open-  
+1) Ali Safari Khatouni   
 2) -open-  
 3) -open-  
 4) -open-  
@@ -112,12 +112,12 @@ Validate BGP updates based on RPKI data, i.e., check if the origin AS of an IP p
 * Comment from Andrew Weiner: _I believe there is significant overlap between this challenge and HIJACKS-1._
 
 
-**Proposed by**: Matthias Wählisch  
+**Proposed by**: Matthias Wählisch, Andreas Reuter  
 **Domain experts that can offer help:** Ethan Katz-Bassett, Brandon Schlinker, Chiara Orsini, Matthias Wählisch  
 **Interested Participants:** Randy Bush (1), Andreas Reuter (1), Emile Aben (1), Andrew Weiner (3), Alejandro Acosta (3)
 
 **Team 1:**  
-1) -open-  
+1) Andreas Reuter  
 2) -open-  
 3) -open-  
 4) -open-  
@@ -144,13 +144,13 @@ Currently, BIRD is the dominant route server implementation and lacks a BMP impl
 - Begin implementation of the BMP multiplexer
 - Test implementation using OpenBMP and self-developed scalability tools
 
-**Proposed by**: DE-CIX  
+**Proposed by**: Daniel Kopp, Christoph Dietzel  
 **Domain experts that can offer help**: _TBD_  
 **Interested Participants**: Daniel Kopp, Christoph Dietzel  
 
 **Team 1:**  
-1) -open-  
-2) -open-  
+1) Daniel Kopp  
+2) Christoph Dietzel  
 3) -open-  
 4) -open-  
 5) -open-  
