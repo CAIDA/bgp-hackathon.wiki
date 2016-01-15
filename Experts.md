@@ -5,7 +5,7 @@ The following is a list of domain experts / mentors available to answer technica
 |Emile Aben|RIPE NCC|RIPE Atlas, RIPE RIS, RIPE Stat|
 |Alexander Azimov|Qrator Labs|Anycast|
 |Randy Bush|Internet Initiative Japan & Dragon Research Labs|RPKI|
-|Massimo Candela\*|RIPE NCC|BGPlay, RIPE Atlas, RIPE RIS, RIPE Stat|
+|Massimo Candela|RIPE NCC|BGPlay, RIPE Atlas, RIPE RIS, RIPE Stat|
 |Ítalo Cunha|Universidade Federal de Minas Gerais|PEERING|
 |Alberto Dainotti|CAIDA, UC San Diego|BGPStream, Charthouse|
 |Amogh Dhamdhere|CAIDA, UC San Diego||
@@ -30,6 +30,5 @@ The following is a list of domain experts / mentors available to answer technica
 |Brandon Schlinker|University of Southern California|PEERING|
 |Anees Shaikh|Google|OpenConfig|
 |Spiros Thanasoulas|Colorado State University|BGPmon|
-|Matthias Wählisch\*\*|Freie Universität Berlin|RPKI, [RTRlib](https://github.com/rtrlib/rtrlib)|
-\* Massimo is also participating as a challenge participant   
-\*\* Matthias is ([available](http://www.inf.fu-berlin.de/users/waehl/) by email before the hackathon)
+|Matthias Wählisch\*|Freie Universität Berlin|RPKI, [RTRlib](https://github.com/rtrlib/rtrlib)|
+\* Matthias is ([available](http://www.inf.fu-berlin.de/users/waehl/) by email before the hackathon)
