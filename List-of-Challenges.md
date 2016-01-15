@@ -9,8 +9,7 @@ Feedback/content can be provided in different ways:
 
 Participants will have the chance to make their final team and challenge selection on the 1st morning of the hackathon event. However, below you will find preliminary associations of participants with challenges based on expressed preferences and/or their expertise.
 
-***
-
+*****************************************************************************************************************
 ## STABILITY-1
 
 **Motivation:**
@@ -45,6 +44,14 @@ plane as observed from different data and control plane VPs.
 **Interested Participants:** _TBD_  
 **Contacts:** amogh[at]caida.org  
 
+**Team 1:**  
+1) -open-  
+2) -open-  
+3) -open-  
+4) -open-  
+5) -open-  
+
+*****************************************************************************************************************
 ## MPLANE-1
 
 **Motivation:**
@@ -68,6 +75,14 @@ The goal of the mPlane team participating the BGP Hackathon will be building an 
 **Interested Participants:** Ali Safari Khatouni, Danilo Giordano  
 **Contacts:** ali.safari[at]polito.it, stefano.traverso[at]polito.it  
 
+**Team 1:**  
+1) -open-  
+2) -open-  
+3) -open-  
+4) -open-  
+5) -open-  
+
+*****************************************************************************************************************
 ## RPKI-1
 
 **Motivation:**
@@ -101,6 +116,14 @@ Validate BGP updates based on RPKI data, i.e., check if the origin AS of an IP p
 **Domain experts that can offer help:** Ethan Katz-Bassett, Brandon Schlinker, Chiara Orsini, Matthias Wählisch  
 **Interested Participants:** Randy Bush (1), Andreas Reuter (1), Emile Aben (1), Andrew Weiner (3), Alejandro Acosta (3)
 
+**Team 1:**  
+1) -open-  
+2) -open-  
+3) -open-  
+4) -open-  
+5) -open-  
+
+*****************************************************************************************************************
 ## IXP-1
 **Motivation**: At IXPs route servers are a vital instance to support the exchange of routes amongst its members. In contrast to bilateral peering links between two ASes, the usage of a route server still has major drawbacks. One limitation is that peers do not receive information about other peers going up or down. They only see BGP updates, or in worst case BGP withdraws. Taking this into account, an additional entity should signal peers going up or down through BMP. IXP members may integrate BMP into their management systems to, e.g., prefer more stable peers.
 
@@ -125,6 +148,14 @@ Currently, BIRD is the dominant route server implementation and lacks a BMP impl
 **Domain experts that can offer help**: _TBD_  
 **Interested Participants**: Daniel Kopp, Christoph Dietzel  
 
+**Team 1:**  
+1) -open-  
+2) -open-  
+3) -open-  
+4) -open-  
+5) -open-  
+
+*****************************************************************************************************************
 ## ANYCAST-1
 Investigate anycast routing. Various interesting issues:
  - Understanding routing impact of adding/removing instances
@@ -145,7 +176,14 @@ Use BGPStream (e.g., pybgpstream or bgpreader) to observe changes. Option to coo
 **Domain experts that can offer help**: Ethan Katz-Bassett, Chiara Orsini, Fontas Dimitropoulos  
 **Interested Participants**: Wouter de Vries (1), Ricardo Schmidt (1), Danilo Cicalese (1), Gavriil Chaviaras (1), Petros Gigis (1), Azzam Alsudais (1), Nick Wolff (1), Roya Ensafi (1), Dmitry Kohmanyuk (1), Nathan Owens (1), Andrew Mulhern (1), Mark Iversen (1)
 
+**Team 1:**  
+1) -open-  
+2) -open-  
+3) -open-  
+4) -open-  
+5) -open-  
 
+*****************************************************************************************************************
 ## FAILOVER-1 
 **Motivation**: ASes often connect to multiple providers for better resiliency and performance purposes, which is known as multi-homing. However, BGP backup connections are sometimes tested only when a real outage happens. This is problematic because without testing, potential misconfigurations cannot be promptly identified. As a result, when a BGP outage happens, the failover mechanism could also fail to work.
 
@@ -166,6 +204,14 @@ Comment from Tianbo Gu: _We can also add some other goals here. (a) BGP "failing
 **Domain experts that can offer help**: Ethan Katz-Bassett, Chiara Orsini, Fontas Dimitropoulos     
 **Interested Participants**: Christoph Dietzel (1), Maite Gonzalez Mendoza (1), Caterina Munoz (1), Tianbo Gu (1), Bruno Machado (1), Azzam Alsudais (2), Thomas Holterbach (1)
 
+**Team 1:**  
+1) -open-  
+2) -open-  
+3) -open-  
+4) -open-  
+5) -open-  
+
+*****************************************************************************************************************
 ## BGPMON-1
 Develop an OpenBMP connector to BGPMon’s cassandra database.
 BGPmon is comprised by a daemon client programs communicating over GRPc. The daemon is responsible
@@ -180,6 +226,14 @@ Using our bgp parsing golang libraries we need to:
 **Domain experts that can offer help**: Spiros Thanasoulas, Christos Papadopoulos  
 **Interested Participants**: Alejandro Acosta (1), Andrew Mulhern (2)
 
+**Team 1:**  
+1) -open-  
+2) -open-  
+3) -open-  
+4) -open-  
+5) -open-  
+
+*****************************************************************************************************************
 ## BGPD-1
 Add BMP support to BIRD and/or Quagga
 
@@ -203,6 +257,14 @@ Add BMP support to BIRD and/or Quagga
 **Domain experts that can offer help**: John Kemp, Alistair King, Spiros Thanasoulas, Brandon Schlinker  
 **Interested Participants**: Abhishek Dwaraki (1), Priyanka Kedalagudde (1), Yi-Ching Chiu (1), Yasuhiro Ohara (1), Alejandro Acosta (2), Azzam Alsudais (3)
 
+**Team 1:**  
+1) -open-  
+2) -open-  
+3) -open-  
+4) -open-  
+5) -open-  
+
+*****************************************************************************************************************
 ## BGPD-2 
 Add MPLS support for BIRD / Quagga / gobgp
 MPLS is now supported in Linux kernel 4.1+. BIRD, Quagga, and gobgp do not currently support updating the kernel’s table based on VPN v4/v6 announcements that they receive from peers (thus, they cannot manipulate the data plane).
@@ -210,6 +272,14 @@ MPLS is now supported in Linux kernel 4.1+. BIRD, Quagga, and gobgp do not curre
 **Domain experts that can offer help**: John Kemp, Spiros Thanasoulas, Brandon Schlinker  
 **Interested Participants**: _TBD_
 
+**Team 1:**  
+1) -open-  
+2) -open-  
+3) -open-  
+4) -open-  
+5) -open-  
+
+*****************************************************************************************************************
 ## BGPD-3 
 Replay BGP updates from BGPStream / MRT / other formats into BGP daemons
 
@@ -218,6 +288,14 @@ Replay BGP updates from BGPStream / MRT / other formats into BGP daemons
 **Domain experts that can offer help**: John Kemp, Spiros Thanasoulas, Brandon Schlinker, Alistair King  
 **Interested Participants**: _TBD_
 
+**Team 1:**  
+1) -open-  
+2) -open-  
+3) -open-  
+4) -open-  
+5) -open-  
+
+*****************************************************************************************************************
 ## ASRANK-1 
 Make ASRank updated automatically continuously (e.g., per day). 
 
@@ -243,6 +321,14 @@ Make ASRank updated automatically continuously (e.g., per day).
 **Domain experts that can offer help**: Matthew Luckie, Brad Huffaker, Amogh Dhamdhere  
 **Interested Participants**: Alexander Isavnin (1), Roderick Fanou (1), Victor Sanchez (1), Maite Gonzalez Mendoza (2), Caterina Munoz (2), Yi-Ching Chiu (2), Dmitry Kohmanyuk (2), Nathan Owens (2), Yasuhiro Ohara (2), Andrew Mulhern (3)
 
+**Team 1:**  
+1) -open-  
+2) -open-  
+3) -open-  
+4) -open-  
+5) -open-  
+
+*****************************************************************************************************************
 ## LINKRANK-1
 Develop your own Link-Rank algorithm
 
@@ -273,6 +359,14 @@ Develop your own Link-Rank algorithm
 **Domain experts that can offer help**: Chiara Orsini, Fontas Dimitropoulos, Ethan Katz-Bassett, Emile Aben  
 **Interested Participants**: Daniel Kopp (1), Vasco Asturiano (1), Pierre-Antoine Vervier (1), Rachee Singh (1), Mingwei Zhang (1), Alexander Isavnin (2), Abhishek Dwaraki (2), Priyanka Kedalagudde (2), Roderick Fanou (2), Victor Sanchez (2), Yasuhiro Ohara (3)
 
+**Team 1:**  
+1) -open-  
+2) -open-  
+3) -open-  
+4) -open-  
+5) -open-  
+
+*****************************************************************************************************************
 ## DATAPLANE-1
 Correlating data plane and control plane path changes
 
@@ -315,6 +409,14 @@ If such a correlation is indeed possible, there may be several applications. In 
 **Domain experts that can offer help**: Ethan Katz-Bassett, Italo Cunha, Matthew Luckie, Young Hyun, Emile Aben  
 **Interested Participants**: Reza Motamedi (1), Wouter de Vries (2), Christoph Dietzel (2), M. Jonker (1), Andrew Weiner (1), Pierre-Antoine Vervier (2), Rachee Singh (2), Thomas Holterbach (2), Mark Iversen (2), Adriano Faggiani (1), Roderick Fanou (3), Victor Sanchez (3)
 
+**Team 1:**  
+1) -open-  
+2) -open-  
+3) -open-  
+4) -open-  
+5) -open-  
+
+*****************************************************************************************************************
 ## BGPSTREAM-1
 Match filters for the BGPStream framework.
 
@@ -344,6 +446,14 @@ Match filters for the BGPStream framework.
 **Domain experts that can offer help**: Alistair King, Chiara Orsini  
 **Interested Participants**: Caterina Munoz (3)
 
+**Team 1:**  
+1) -open-  
+2) -open-  
+3) -open-  
+4) -open-  
+5) -open-  
+
+*****************************************************************************************************************
 ## TRANSIT-1
 Application-specific Transit over BGP
 
@@ -361,6 +471,14 @@ Application-specific Transit over BGP
 **Domain experts that can offer help**: Ethan Katz-Bassett, Brandon Schlinker, Alistair King, Fontas Dimitropoulos  
 **Interested Participants**: Reza Motamedi (2), Abhishek Dwaraki (3), Tianbo Gu (2), Priyanka Kedalagudde (3)
 
+**Team 1:**  
+1) -open-  
+2) -open-  
+3) -open-  
+4) -open-  
+5) -open-  
+
+*****************************************************************************************************************
 ## HIJACKS-1
 Reaction to hijacks by announcing longer prefix and measure reaction both on data and control plane
 
@@ -398,6 +516,14 @@ It might also be possible to make use of probes from RIPE Atlas to measure where
 **Domain experts that can offer help**: Ethan Katz-Bassett, Brandon Schlinker, Chiara Orsini, Alberto Dainotti  
 **Interested Participants**: Nicolas Vivet (1), Mingwei Zhang (2), Danilo Cicalese (2), M. Jonker (2), Andrew Weiner (2), Bruno Machado (2), Roya Ensafi (2), Gavriil Chaviaras (2), Petros Gigis (2), Wouter de Vries (3), Christoph Dietzel (3), Yi-Ching Chiu (3)
 
+**Team 1:**  
+1) -open-  
+2) -open-  
+3) -open-  
+4) -open-  
+5) -open-  
+
+*****************************************************************************************************************
 ## HIJACKS-2
 Automated detection of BGP anomalies (e.g., hijacking events)
 
@@ -438,6 +564,14 @@ Additionally, these feature could be developed by other team members:
 **Domain experts that can offer help**: Alberto Dainotti, Chiara Orsini, Alistair King, Ethan Katz-Bassett, Spiros Thanasoulas, Christos Papadopoulos  
 **Interested Participants**: Ruwaifa Anwar (1), Calvin Ardi (1), kaname nishizuka (1), Adriano Faggiani (2), Daniel Kopp (2), Vasco Asturiano (2), Emile Aben (2), Nicolas Vivet (2), Alexander Isavnin (3), Danilo Cicalese (3), Pierre-Antoine Vervier (3), Mark Iversen (3)
 
+**Team 1:**  
+1) -open-  
+2) -open-  
+3) -open-  
+4) -open-  
+5) -open-  
+
+*****************************************************************************************************************
 ## OUTAGES-1
 Automated detection of BGP outages.
 
@@ -452,6 +586,14 @@ to accomplish:
 **Domain experts that can offer help**: Spiros Thanasoulas, Christos Papadopoulos  
 **Interested Participants**: Calvin Ardi (2), Roya Ensafi (3), Daniel Kopp (3)
 
+**Team 1:**  
+1) -open-  
+2) -open-  
+3) -open-  
+4) -open-  
+5) -open-  
+
+*****************************************************************************************************************
 ## OPENCONFIG-1
 OpenConfig support for Quagga / BIRD / gobgp
 
@@ -468,10 +610,17 @@ OpenConfig support for Quagga / BIRD / gobgp
 
 * Comment from Rob Shakir: _I am one of the primary authors of the BGP YANG models that are mentioned in this proposal - and have implemented open source mappings from YANG models to Python classes, including serialising and deserialising input documents. I'm happy to help out with coding this in other languages as part of this challenge. I think it would help to relatively tightly scope which config is best to dynamically change in this way (I'd suggest neighbors and peer groups being added), and choose one of the daemons to work on, prior to the dates - such that some knowledge of the internal config structure can be built._
 
-
 **Domain experts that can offer help**: Anees Shaikh, Ethan Katz-Bassett, Chiara Orsini, Alistair King   
 **Interested Participants**: Rob Shakir (1)
 
+**Team 1:**  
+1) -open-  
+2) -open-  
+3) -open-  
+4) -open-  
+5) -open-  
+
+*****************************************************************************************************************
 ## OPENCONFIG-2 
 OpenConfig-based normalization of configuration and monitoring for research/measurement testbeds (PEERING, BGPStream, BGPMon, RouteViews, RIPE RIS)
 
@@ -493,6 +642,14 @@ OpenConfig-based normalization of configuration and monitoring for research/meas
 **Domain experts that can offer help**: Anees Shaikh, Ethan Katz-Bassett, Chiara Orsini, Alistair King  
 **Interested Participants**: Shane Alcock (1), Rob Shakir (2)
 
+**Team 1:**  
+1) -open-  
+2) -open-  
+3) -open-  
+4) -open-  
+5) -open-  
+
+*****************************************************************************************************************
 ## OPENCONFIG-3
 A framework for operational route verification
 
@@ -518,6 +675,14 @@ A framework for operational route verification
 **Domain experts that can offer help**: Anees Shaikh, Ethan Katz-Bassett, Chiara Orsini, Alistair King  
 **Interested Participants**: M. Jonker (3), Rachee Singh (3), Tianbo Gu (3), Rob Shakir (3)
 
+**Team 1:**  
+1) -open-  
+2) -open-  
+3) -open-  
+4) -open-  
+5) -open-  
+
+*****************************************************************************************************************
 ## VIZ-1
 Visualization of traceroutes/AS graphs with configurable filters and aggregations	
 
@@ -534,6 +699,14 @@ It would be useful to be able to display variables related to performance.
 **Domain experts that can offer help**: Brad Huffaker, Young Hyun, Matthew Luckie, Ethan Katz-Bassett  
 **Interested Participants**: Massimo Candela (1), Francesco Benedetto (1), Shane Alcock (2), Reza Motamedi (3), Maite Gonzalez Mendoza (3), Vasco Asturiano (3), Dmitry Kohmanyuk (3)
 
+**Team 1:**  
+1) -open-  
+2) -open-  
+3) -open-  
+4) -open-  
+5) -open-  
+
+*****************************************************************************************************************
 ## VIZ-2
 Live BGPlay service with input provided by BGPStream.   
 **Proposed by**: Massimo Candela Candela
@@ -552,4 +725,11 @@ Note: It would be nice if this server did not need to have one BGPStream instanc
 
 **Domain experts that can offer help**: Massimo Candela, Alistair King  
 **Interested Participants**: Massimo Candela (2), Randy Bush (2), Francesco Benedetto (2), Nick Wolff (2), Shane Alcock (3), Mingwei Zhang (3)  
-***
+
+**Team 1:**  
+1) -open-  
+2) -open-  
+3) -open-  
+4) -open-  
+5) -open-  
+*****************************************************************************************************************
