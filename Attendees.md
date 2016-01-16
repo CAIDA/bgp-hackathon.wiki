@@ -14,6 +14,7 @@
 |<sub>Challenge participant</sub>|**Andrew Mulhern**|Comcast|
 |<sub>Challenge participant</sub>|**Andrew Weiner**|Northwestern University |
 |<sub>Domain Expert</sub>|Anees  Shaikh|Google|
+|<sub>Jury</sub>|Ann Cox|DHS|
 |<sub>Challenge participant</sub>|**Azzam Alsudais**|CU Boulder|
 |<sub>Domain Expert</sub>|Bradley Huffaker|CAIDA|
 |<sub>Organizer</sub>|Brandon Schlinker|University of Southern California|
