@@ -194,7 +194,7 @@ Use BGPStream (e.g., pybgpstream or bgpreader) to observe changes. Option to coo
 **Interested Participants**: Wouter de Vries (1), Ricardo Schmidt (1), Danilo Cicalese (1), Gavriil Chaviaras (1), Petros Gigis (1), Azzam Alsudais (1), Nick Wolff (1), Roya Ensafi (1), Dmitry Kohmanyuk (1), Nathan Owens (1), Andrew Mulhern (1), Mark Iversen (1)
 
 #####Team 1:  
- 1. -open-  
+ 1. Ricardo Schmidt, Wouter de Vries
  2. -open-  
  3. -open-  
  4. -open-  
