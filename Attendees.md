@@ -28,6 +28,7 @@
 |<sub>Domain Expert</sub>|Colin Petrie|RIPE NCC|
 |<sub>Challenge participant</sub>|**Daniel Kopp**|DE-CIX|
 |<sub>Challenge participant</sub>|**Danilo Cicalese**|Telecom ParisTech|
+|<sub>Challenge participant</sub>|**Danilo Giordano**|Politecnico di Torino|
 |<sub>Challenge participant</sub>|**Dmitry Kohmanyuk**|UA|
 |<sub>Domain Expert</sub>|Emile Aben|RIPE NCC|
 |<sub>Observer</sub>|Erin Kenneally|DHS|
