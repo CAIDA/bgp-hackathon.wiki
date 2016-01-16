@@ -23,7 +23,7 @@ or nearby computers over bluetooth, and display information provided by them, or
 1. Investigate the possibility of either using pebble.js or a custom app on a smartphone to fetch live data either from the BGPMon web interface or from other sources.
 2. For the bgpmon source case, if needed create a custom web API for the watch that only provides back the relevant info that it can display
 
-**Proposed by**: Randy Bush 
+**Proposed by**: Randy Bush  
 **Interested Participants:** Spiros Thanasoulas, Daniel Rammer 
 **Contacts:** randy@psg.com
   
