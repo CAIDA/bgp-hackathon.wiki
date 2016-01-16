@@ -583,7 +583,7 @@ Additionally, these feature could be developed by other team members:
 **Interested Participants**: Ruwaifa Anwar (1), Calvin Ardi (1), kaname nishizuka (1), Adriano Faggiani (2), Daniel Kopp (2), Vasco Asturiano (2), Emile Aben (2), Nicolas Vivet (2), Alexander Isavnin (3), Danilo Cicalese (3), Pierre-Antoine Vervier (3), Mark Iversen (3)
 
 #####Team 1:  
- 1. -open-  
+ 1. Ruwaifa Anwar  
  2. -open-  
  3. -open-  
  4. -open-  
