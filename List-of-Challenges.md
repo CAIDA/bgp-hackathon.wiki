@@ -24,7 +24,7 @@ or nearby computers over bluetooth, and display information provided by them, or
 2. For the bgpmon source case, if needed create a custom web API for the watch that only provides back the relevant info that it can display
 
 **Proposed by**: Randy Bush  
-**Interested Participants:** Spiros Thanasoulas, Daniel Rammer 
+**Interested Participants:** Spiros Thanasoulas, Daniel Rammer  
 **Contacts:** randy@psg.com
   
 ## STABILITY-1
