@@ -4,7 +4,7 @@ The following is a list of domain experts / mentors available to answer technica
 |---|---|---|
 |Emile Aben|RIPE NCC|RIPE Atlas, RIPE RIS, RIPE Stat|
 |Alexander Azimov|Qrator Labs|Anycast|
-|Randy Bush|Internet Initiative Japan & Dragon Research Labs|RPKI|
+|Randy Bush|Internet Initiative Japan & Dragon Research Labs|RPKI & RtgSec |
 |Massimo Candela|RIPE NCC|BGPlay, RIPE Atlas, RIPE RIS, RIPE Stat|
 |Ítalo Cunha|Universidade Federal de Minas Gerais|PEERING|
 |Alberto Dainotti|CAIDA, UC San Diego|BGPStream, Charthouse|
