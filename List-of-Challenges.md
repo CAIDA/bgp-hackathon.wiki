@@ -125,7 +125,7 @@ Validate BGP updates based on RPKI data, i.e., check if the origin AS of an IP p
 * G. Huston, R. Bush: [Securing BGP](http://www.cisco.com/web/about/ac123/ac147/archived_issues/ipj_14-2/142_bgp.html), In: The Internet Protocol Journal, Volume 14, No. 2.
 * [IETF Secure Inter-Domain Routing](http://datatracker.ietf.org/wg/sidr/charter/), in particular [RFC 6811](https://tools.ietf.org/html/rfc6811).
 * S. Goldberg: [Why Is It Taking So Long to Secure Internet Routing?](http://queue.acm.org/detail.cfm?id=2668966), In: The Communications of the ACM (ACM Queue). October 2014.
-* Daniele Iamartino, Cristel Pelsser, Randy Bush. ]Measuring BGP Route Origin Registration and Validation, PAM 2015](https://archive.psg.com/141223.route-origin-pam2015.pdf)
+* Daniele Iamartino, Cristel Pelsser, Randy Bush. [Measuring BGP Route Origin Registration and Validation, PAM 2015](https://archive.psg.com/141223.route-origin-pam2015.pdf)
 
 * Comment from Andrew Weiner: _I believe there is significant overlap between this challenge and HIJACKS-1._
 
