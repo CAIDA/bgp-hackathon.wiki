@@ -744,7 +744,7 @@ Note: It would be nice if this server did not need to have one BGPStream instanc
 **Interested Participants**: Massimo Candela (2), Randy Bush (2), Francesco Benedetto (2), Nick Wolff (2), Shane Alcock (3), Mingwei Zhang ( 3.  
 
 #####Team 1:  
- 1. -open-  
+ 1. randy
  2. -open-  
  3. -open-  
  4. -open-  
