@@ -168,7 +168,7 @@ Currently, BIRD is the dominant route server implementation and lacks a BMP impl
 
 #####Team 1:  
  1. Daniel Kopp  
- 2. Christoph Dietzel  
+ 2. -open-
  3. -open-  
  4. -open-  
  5. -open-  
@@ -223,7 +223,7 @@ Comment from Tianbo Gu: _We can also add some other goals here. (a) BGP "failing
 **Interested Participants**: Christoph Dietzel (1), Maite Gonzalez Mendoza (1), Caterina Munoz (1), Tianbo Gu (1), Bruno Machado (1), Azzam Alsudais (2), Thomas Holterbach (1)
 
 #####Team 1:  
- 1. -open-  
+ 1. Christoph Dietzel  
  2. -open-  
  3. -open-  
  4. -open-  
