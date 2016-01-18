@@ -584,7 +584,7 @@ Additionally, these feature could be developed by other team members:
 
 #####Team 1:  
  1. Ruwaifa Anwar  
- 2. -open-  
+ 2. Danilo Cicalese  
  3. -open-  
  4. -open-  
  5. -open-  
