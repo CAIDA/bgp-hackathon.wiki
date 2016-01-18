@@ -132,7 +132,7 @@ Validate BGP updates based on RPKI data, i.e., check if the origin AS of an IP p
 
 **Proposed by**: Matthias Wählisch, Andreas Reuter  
 **Domain experts that can offer help:** Ethan Katz-Bassett, Brandon Schlinker, Chiara Orsini, Matthias Wählisch  
-**Interested Participants:** Randy Bush (1), Andreas Reuter (1), Emile Aben (1), Andrew Weiner (3), Alejandro Acosta (3)
+**Interested Participants:** Randy Bush (1), Andreas Reuter (1), Emile Aben (1), Andrew Weiner (3)
 
 #####Team 1:  
  1. Andreas Reuter  
@@ -220,7 +220,7 @@ Comment from Christoph Dietzel: _Additionally to the upstream measurements I wou
 Comment from Tianbo Gu: _We can also add some other goals here. (a) BGP "failing" events can happen in Tier-1, T-ier2 or Tier-3 ISP. These failing event may trigger differenct influence on both control and data plane. We can measure such things when fail-over happens. (b) Analyze the failover process, and investigate if we have any methods to speed up the converge._
 
 **Domain experts that can offer help**: Ethan Katz-Bassett, Chiara Orsini, Fontas Dimitropoulos     
-**Interested Participants**: Christoph Dietzel (1), Maite Gonzalez Mendoza (1), Caterina Munoz (1), Tianbo Gu (1), Bruno Machado (1), Azzam Alsudais (2), Thomas Holterbach (1)
+**Interested Participants**: Christoph Dietzel (1), Maite Gonzalez Mendoza (1), Caterina Munoz (1), Tianbo Gu (1), Bruno Machado (1), Azzam Alsudais (2), Thomas Holterbach (1), Alejandro Acosta (2)
 
 #####Team 1:  
  1. Christoph Dietzel  
@@ -242,7 +242,7 @@ Using our bgp parsing golang libraries we need to:
 - develop appropriate BMP schema annotations for the db backend in cql
 
 **Domain experts that can offer help**: Spiros Thanasoulas, Christos Papadopoulos  
-**Interested Participants**: Alejandro Acosta (1), Andrew Mulhern (2)
+**Interested Participants**: Andrew Mulhern (2)
 
 #####Team 1:  
  1. -open-  
@@ -273,7 +273,7 @@ Add BMP support to BIRD and/or Quagga
 
 
 **Domain experts that can offer help**: John Kemp, Alistair King, Spiros Thanasoulas, Brandon Schlinker  
-**Interested Participants**: Abhishek Dwaraki (1), Priyanka Kedalagudde (1), Yi-Ching Chiu (1), Yasuhiro Ohara (1), Alejandro Acosta (2), Azzam Alsudais (3)
+**Interested Participants**: Abhishek Dwaraki (1), Priyanka Kedalagudde (1), Yi-Ching Chiu (1), Yasuhiro Ohara (1), Azzam Alsudais (3)
 
 #####Team 1:  
  1. -open-  
@@ -304,7 +304,7 @@ Replay BGP updates from BGPStream / MRT / other formats into BGP daemons
 * Comment from Brandon Schlinker: _we'd like to be able to play BGP updates into Quagga, BIRD, and other routing engines. In addition, I think this is a good case for using ExaBGP, although I'll admit that I'm a little concerned about Python's ability to keep up with playback of updates at an IXP route server or something similar. One option may be to run multiple ExaBGP instances, each handling playback from a small set of peers, thus allowing parallelization._
 
 **Domain experts that can offer help**: John Kemp, Spiros Thanasoulas, Brandon Schlinker, Alistair King  
-**Interested Participants**: _TBD_
+**Interested Participants**: Alejandro Acosta
 
 #####Team 1:  
  1. -open-  
@@ -532,7 +532,7 @@ Tool based on trace routes and continuous monitoring of BGP updates from sources
 It might also be possible to make use of probes from RIPE Atlas to measure where the traffic is going by issuing traceroutes to the hijacked prefix. These feature could be developed during the hackathon._
 
 **Domain experts that can offer help**: Ethan Katz-Bassett, Brandon Schlinker, Chiara Orsini, Alberto Dainotti  
-**Interested Participants**: Nicolas Vivet (1), Mingwei Zhang (2), Danilo Cicalese (2), M. Jonker (2), Andrew Weiner (2), Bruno Machado (2), Roya Ensafi (2), Gavriil Chaviaras (2), Petros Gigis (2), Wouter de Vries (3), Christoph Dietzel (3), Yi-Ching Chiu (3)
+**Interested Participants**: Nicolas Vivet (1), Mingwei Zhang (2), Danilo Cicalese (2), M. Jonker (2), Andrew Weiner (2), Bruno Machado (2), Roya Ensafi (2), Gavriil Chaviaras (2), Petros Gigis (2), Wouter de Vries (3), Christoph Dietzel (3), Yi-Ching Chiu (3), Alejandro Acosta (1)
 
 #####Team 1:  
  1. -open-  
