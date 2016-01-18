@@ -428,7 +428,7 @@ If such a correlation is indeed possible, there may be several applications. In 
 **Interested Participants**: Reza Motamedi (1), Wouter de Vries (2), Christoph Dietzel (2), M. Jonker (1), Andrew Weiner (1), Pierre-Antoine Vervier (2), Rachee Singh (2), Thomas Holterbach (2), Mark Iversen (2), Adriano Faggiani (1), Roderick Fanou (3), Victor Sanchez (3)
 
 #####Team 1:  
- 1. -open-  
+ 1. Thomas Holterbach  
  2. -open-  
  3. -open-  
  4. -open-  
