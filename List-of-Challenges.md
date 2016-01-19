@@ -752,3 +752,23 @@ Note: It would be nice if this server did not need to have one BGPStream instanc
  5. -open-  
 
 *****************************************************************************************************************
+
+## VIZ-3
+Interactive Internet Map
+
+**Proposed by**: Vasco Asturiano
+
+**Goal**: Build a graph of the Internet topology with interactive map-like navigation functionality.
+
+Using AS adjacencies, represent a global graph of the Internet topology, analogous to [AS Core](http://www.caida.org/research/topology/as_core_network/2015/), but combined with generic mapping interactive capabilities, enabling navigation and drill-down functionality by means of zooming/panning, searching and filtering. Searching for a particular AS can drop you right into a network neighbourhood allowing a seamless transaction between the macro and micro view. Potential more advanced features can include f.e. highlighting shortest paths between any two arbitrary nodes and enabling a temporal dimension by animating topology changes over time.
+
+Obvious challenges here include the sheer volume of BGP data to handle, of which clustering and filtering should play important roles to allow a performant system.
+
+**Tasks**:
+
+The system should consist of a REST API and a user-facing web application leveraging browser interactive capabilities using D3, etc.
+
+* Process and convert BGP dump/snapshot data into an AS adjacency node-link data structure (or reuse existing data from AS-Core?)
+* Collect AS-Rank and Geolocation (longitude) meta information for the involved ASes
+* Define and implement the API composition, including functionality for node aggregation and filtering
+* Develop visualization interface featuring a polar projection layout and interactive navigation controls
