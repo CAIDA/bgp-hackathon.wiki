@@ -772,3 +772,10 @@ The system should consist of a REST API and a user-facing web application levera
 * Collect AS-Rank and Geolocation (longitude) meta information for the involved ASes
 * Define and implement the API composition, including functionality for node aggregation and filtering
 * Develop visualization interface featuring a polar projection layout and interactive navigation controls
+
+#####Team 1:
+1. -open-
+2. -open-
+3. -open-
+4. -open-
+5. -open-
