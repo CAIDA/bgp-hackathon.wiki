@@ -694,7 +694,7 @@ A framework for operational route verification
 **Interested Participants**: M. Jonker (3), Rachee Singh (3), Tianbo Gu (3), Rob Shakir (3)
 
 #####Team 1:  
- 1. -open-  
+ 1. Mattijs Jonker
  2. -open-  
  3. -open-  
  4. -open-  
