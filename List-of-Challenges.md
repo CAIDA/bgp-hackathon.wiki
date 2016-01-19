@@ -340,7 +340,7 @@ Make ASRank updated automatically continuously (e.g., per day).
 **Interested Participants**: Alexander Isavnin (1), Roderick Fanou (1), Victor Sanchez (1), Maite Gonzalez Mendoza (2), Caterina Munoz (2), Yi-Ching Chiu (2), Dmitry Kohmanyuk (2), Nathan Owens (2), Yasuhiro Ohara (2), Andrew Mulhern (3)
 
 #####Team 1:  
- 1. -open-  
+ 1. Caterina Munoz  
  2. -open-  
  3. -open-  
  4. -open-  
