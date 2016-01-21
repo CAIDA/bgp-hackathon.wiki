@@ -586,7 +586,7 @@ Additionally, these feature could be developed by other team members:
  1. Ruwaifa Anwar  
  2. Danilo Cicalese  
  3. Nicolas Vivet
- 4. -open-  
+ 4. Kaname Nishizuka  
  5. -open-  
 
 *****************************************************************************************************************
