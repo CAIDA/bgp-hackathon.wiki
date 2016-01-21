@@ -304,10 +304,10 @@ Replay BGP updates from BGPStream / MRT / other formats into BGP daemons
 * Comment from Brandon Schlinker: _we'd like to be able to play BGP updates into Quagga, BIRD, and other routing engines. In addition, I think this is a good case for using ExaBGP, although I'll admit that I'm a little concerned about Python's ability to keep up with playback of updates at an IXP route server or something similar. One option may be to run multiple ExaBGP instances, each handling playback from a small set of peers, thus allowing parallelization._
 
 **Domain experts that can offer help**: John Kemp, Spiros Thanasoulas, Brandon Schlinker, Alistair King  
-**Interested Participants**: Alejandro Acosta
+**Interested Participants**: Alejandro Acosta (1)
 
 #####Team 1:  
- 1. -open-  
+ 1. Alejandro Acosta  
  2. -open-  
  3. -open-  
  4. -open-  
@@ -535,7 +535,7 @@ It might also be possible to make use of probes from RIPE Atlas to measure where
 **Interested Participants**: Nicolas Vivet (1), Mingwei Zhang (2), Danilo Cicalese (2), M. Jonker (2), Andrew Weiner (2), Bruno Machado (2), Roya Ensafi (2), Gavriil Chaviaras (2), Petros Gigis (2), Wouter de Vries (3), Christoph Dietzel (3), Yi-Ching Chiu (3), Alejandro Acosta (1)
 
 #####Team 1:  
- 1. -open-  
+ 1. Alejandro Acosta  
  2. -open-  
  3. -open-  
  4. -open-  
