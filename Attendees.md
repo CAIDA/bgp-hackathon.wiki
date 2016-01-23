@@ -34,7 +34,7 @@
 |<sub>Observer</sub>|Erin Kenneally|DHS|
 |<sub>Organizer</sub>|Ethan Katz-Bassett|University of Southern California|
 |<sub>Challenge participant</sub>|**Francesco Benedetto**|Roma Tre University|
-|<sub>Challenge participant</sub>|**Gavriil Chaviaras**|FORTH|
+|<sub>Challenge participant</sub>|**Gavriil Chaviaras**|University of Crete , FORTH|
 |<sub>Jury</sub>|Geoff Huston|APNIC|
 |<sub>Jury</sub>|Geoff Voelker|UCSD|
 |<sub>Domain Expert</sub>|Italo Cunha|Universidade Federal de Minas Gerais|
