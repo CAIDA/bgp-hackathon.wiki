@@ -201,13 +201,6 @@ Use BGPStream (e.g., pybgpstream or bgpreader) to observe changes. Option to coo
  4. Roya Ensafi
  5. Nick Wolff  
 
-#####Team 2:  
- 1. Gavriil Chaviaras
- 2. -open-  
- 3. -open-  
- 4. -open-  
- 5. -open-  
-
 *****************************************************************************************************************
 ## FAILOVER-1 
 **Motivation**: ASes often connect to multiple providers for better resiliency and performance purposes, which is known as multi-homing. However, BGP backup connections are sometimes tested only when a real outage happens. This is problematic because without testing, potential misconfigurations cannot be promptly identified. As a result, when a BGP outage happens, the failover mechanism could also fail to work.
