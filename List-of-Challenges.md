@@ -486,7 +486,7 @@ Application-specific Transit over BGP
 
 * Comment from Abhishek Dwaraki: _This could definitely prove to be more interesting on an SDN network that can do BGP peering._
 
-**Proposed by**: Fontas Dimitropoulos
+**Proposed by**: Fontas Dimitropoulos, Pavlos Sermpezis
 **Domain experts that can offer help**: Ethan Katz-Bassett, Brandon Schlinker, Alistair King, Fontas Dimitropoulos  
 **Interested Participants**: Reza Motamedi (2), Abhishek Dwaraki (3), Tianbo Gu (2), Priyanka Kedalagudde (3)
 
