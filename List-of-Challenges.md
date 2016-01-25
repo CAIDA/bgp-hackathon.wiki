@@ -536,7 +536,7 @@ It might also be possible to make use of probes from RIPE Atlas to measure where
 **Interested Participants**: Nicolas Vivet (1), Mingwei Zhang (2), Danilo Cicalese (2), M. Jonker (2), Andrew Weiner (2), Bruno Machado (2), Roya Ensafi (2), Gavriil Chaviaras (2), Petros Gigis (2), Wouter de Vries (3), Christoph Dietzel (3), Yi-Ching Chiu (3), Alejandro Acosta (1)
 
 #####Team 1:  
- 1. -open-
+ 1. Gigis Petros
  2. -open-  
  3. -open-  
  4. -open-  
