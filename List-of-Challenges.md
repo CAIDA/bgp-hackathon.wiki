@@ -219,6 +219,7 @@ Comment from Christoph Dietzel: _Additionally to the upstream measurements I wou
 
 Comment from Tianbo Gu: _We can also add some other goals here. (a) BGP "failing" events can happen in Tier-1, T-ier2 or Tier-3 ISP. These failing event may trigger differenct influence on both control and data plane. We can measure such things when fail-over happens. (b) Analyze the failover process, and investigate if we have any methods to speed up the converge._
 
+**Proposed by**: Fontas Dimitropoulos
 **Domain experts that can offer help**: Ethan Katz-Bassett, Chiara Orsini, Fontas Dimitropoulos     
 **Interested Participants**: Christoph Dietzel (1), Maite Gonzalez Mendoza (1), Caterina Munoz (1), Tianbo Gu (1), Bruno Machado (1), Azzam Alsudais (2), Thomas Holterbach (1), Alejandro Acosta (2)
 
@@ -485,7 +486,7 @@ Application-specific Transit over BGP
 
 * Comment from Abhishek Dwaraki: _This could definitely prove to be more interesting on an SDN network that can do BGP peering._
 
-
+**Proposed by**: Fontas Dimitropoulos
 **Domain experts that can offer help**: Ethan Katz-Bassett, Brandon Schlinker, Alistair King, Fontas Dimitropoulos  
 **Interested Participants**: Reza Motamedi (2), Abhishek Dwaraki (3), Tianbo Gu (2), Priyanka Kedalagudde (3)
 
