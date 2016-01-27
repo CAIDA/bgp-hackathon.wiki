@@ -31,6 +31,7 @@ See the [Hackathon webpage](http://www.caida.org/workshops/bgp-hackathon/1602/) 
 |:no_entry_sign: **Applications closed**|Sorry, applications for this year's hackathon are no longer being accepted|
 |:clipboard: [[Agenda]]|Up-to-date agenda|
 |:white_check_mark: [Format and Rules](https://github.com/CAIDA/bgp-hackathon/wiki/Format-and-Rules) | Criteria, rules, prizes |
+|:trophy: [Prizes](https://github.com/CAIDA/bgp-hackathon/wiki/Format-and-Rules#prizes) | A prize for each member of the top three teams|
 |:package: [[Platforms Documentation]]|Brief descriptions of platforms available|
 |:dart: [List of Challenges](https://github.com/CAIDA/bgp-hackathon/wiki/List-of-Challenges) | Candidate challenges/projects|
 |:busts_in_silhouette: [[Attendees]]|Complete attendee list, including Domain Experts, Organizers, Jury|
