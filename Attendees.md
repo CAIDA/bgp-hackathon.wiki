@@ -26,6 +26,7 @@
 |<sub>Organizer</sub>|Christos Papadopoulos|Colorado State University|
 |<sub>Organizer</sub>|Cindy Wong|CAIDA|
 |<sub>Domain Expert</sub>|Colin Petrie|RIPE NCC|
+|<sub>Observer</sub>|Collin Anderson|Measurement Lab|
 |<sub>Challenge participant</sub>|**Daniel Kopp**|DE-CIX|
 |<sub>Challenge participant</sub>|**Danilo Cicalese**|Telecom ParisTech|
 |<sub>Challenge participant</sub>|**Danilo Giordano**|Politecnico di Torino|
@@ -43,6 +44,7 @@
 |<sub>Challenge participant</sub>|**Kaname Nishizuka**|NTT Communications|
 |<sub>Domain Expert</sub>|Kaveh Ranjbar|RIPE NCC|
 |<sub>Domain Expert</sub>|kc claffy|CAIDA|
+|<sub>Challenge participant</sub>|**Luca Sani**|CNR Pisa|
 |<sub>Challenge participant</sub>|**Maite Gonzalez**|NICLabs, Universidad de Chile|
 |<sub>Challenge participant</sub>|**Mark Iversen**|SPAWAR Systems Center, Pacific|
 |<sub>Domain Expert</sub>|Martin Levy|CloudFlare, inc.|
