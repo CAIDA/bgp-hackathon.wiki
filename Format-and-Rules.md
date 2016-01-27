@@ -10,7 +10,10 @@ Food and drinks will be provided throughout the two-day event.
 Please note everyone entering the building during the hackathon will need to be registered and pre-approved, and will be required to sign a University campus liability waiver on check-in.
 
 # Prizes
-The three teams that produce the best results will receive prizes (the prizes will be announced soon).
-All participants will receive CAIDA t-shirts and mugs.
+The three teams that produce the best results will receive prizes. The prize awarded to each member of the three winning teams will be [Pebble smartwatch](https://www.pebble.com/pebble-time-steel-smartwatch-features) -- a waterproof, hackable smartwatch compatible with both iPhone and Android smartphones.  We will award at most 5 watches (depending on the number of team members) to each winning team.
+ 
+All participants will receive commemorative CAIDA t-shirts and mugs.
+
+
 
 
