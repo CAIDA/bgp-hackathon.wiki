@@ -342,8 +342,8 @@ Make ASRank updated automatically continuously (e.g., per day).
 
 #####Team 1:  
  1. Caterina Munoz  
- 2. -open-  
- 3. -open-  
+ 2. Roderick Fanou 
+ 3. Victor Sanchez
  4. -open-  
  5. -open-  
 
