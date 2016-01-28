@@ -69,6 +69,7 @@
 |<sub>Challenge participant</sub>|**Roderick Fanou**|CAIDA / IMDEA Networks Institute|
 |<sub>Challenge participant</sub>|**Roya Ensafi**|Princeton University|
 |<sub>Challenge participant</sub>|**Ruwaifa Anwar**|Stony Brook University, New York|
+|<sub>Jury</sub>|Saif Hasan|Facebook|
 |<sub>Challenge participant</sub>|**Shane Alcock**|University of Waikato|
 |<sub>Organizer</sub>|Spiros Thanasoulas|Colorado State University|
 |<sub>Observer</sub>|Tanja Zseby|TU Wien|
