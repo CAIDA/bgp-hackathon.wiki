@@ -21,6 +21,7 @@
 |<sub>Challenge participant</sub>|**Bruno Machado**|Universidade Federal de Minas Gerais|
 |<sub>Challenge participant</sub>|**Calvin Ardi**|University of Southern California|
 |<sub>Challenge participant</sub>|**Caterina Munoz**|Universidad de Chile, NicLabs Chile|
+|<sub>Challenge participant</sub>|**Charles Brock**|ICASA / NMT|
 |<sub>Domain Expert</sub>|Chiara Orsini|CAIDA|
 |<sub>Challenge participant</sub>|**Christoph Dietzel**|DE-CIX / TU Berlin|
 |<sub>Organizer</sub>|Christos Papadopoulos|Colorado State University|
