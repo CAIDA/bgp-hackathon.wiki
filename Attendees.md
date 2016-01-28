@@ -45,6 +45,7 @@
 |<sub>Challenge participant</sub>|**Kaname Nishizuka**|NTT Communications|
 |<sub>Domain Expert</sub>|Kaveh Ranjbar|RIPE NCC|
 |<sub>Domain Expert</sub>|kc claffy|CAIDA|
+|<sub>Observer</sub>|Kevin Thompson|NSF|
 |<sub>Challenge participant</sub>|**Luca Sani**|CNR Pisa|
 |<sub>Challenge participant</sub>|**Maite Gonzalez**|NICLabs, Universidad de Chile|
 |<sub>Challenge participant</sub>|**Mark Iversen**|SPAWAR Systems Center, Pacific|
