@@ -163,7 +163,7 @@ Currently, BIRD is the dominant route server implementation and lacks a BMP impl
 - Test implementation using OpenBMP and self-developed scalability tools
 
 **Proposed by**: Daniel Kopp, Christoph Dietzel  
-**Domain experts that can offer help**: _TBD_  
+**Domain experts that can offer help**: Saif Hasan  
 **Interested Participants**: Daniel Kopp, Christoph Dietzel  
 
 #####Team 1:  
@@ -715,7 +715,7 @@ It would be useful to be able to display variables related to performance.
 
 
 **Proposed by**: Ethan Katz-Bassett and CAIDA
-**Domain experts that can offer help**: Brad Huffaker, Young Hyun, Matthew Luckie, Ethan Katz-Bassett  
+**Domain experts that can offer help**: Brad Huffaker, Young Hyun, Matthew Luckie, Ethan Katz-Bassett, Saif Hasan
 **Interested Participants**: Massimo Candela (1), Francesco Benedetto (1), Shane Alcock (2), Reza Motamedi (3), Maite Gonzalez Mendoza (3), Vasco Asturiano (3), Dmitry Kohmanyuk (3)
 
 #####Team 1:  
@@ -773,6 +773,8 @@ The system should consist of a REST API and a user-facing web application levera
 * Collect AS-Rank and Geolocation (longitude) meta information for the involved ASes
 * Define and implement the API composition, including functionality for node aggregation and filtering
 * Develop visualization interface featuring a polar projection layout and interactive navigation controls
+
+**Domain experts that can offer help**: Saif Hasan
 
 #####Team 1:
 1. -open-
