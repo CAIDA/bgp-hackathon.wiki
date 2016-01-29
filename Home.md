@@ -6,6 +6,7 @@ See the [Hackathon webpage](http://www.caida.org/workshops/bgp-hackathon/1602/) 
 ## News and Updates
 |Date|Announcement|
 |---|---|
+|Jan&nbsp;29&nbsp;2016|The [[Jury]] has been finalized.|
 |Jan&nbsp;15&nbsp;2016|Challenge participants: Emails have gone out regarding team formation. Check your inboxes, request your github write access, and sign up for a team on the [[List of Challenges]].|
 |Jan&nbsp;12,&nbsp;2016|A complete list of accepted [BGP Hackathon Attendees](https://github.com/CAIDA/bgp-hackathon/wiki/Attendees) is posted.|
 |Jan&nbsp;11,&nbsp;2016|We are no longer accepting applications for participation to the hackathon, due to overwhelming response. Thank you for those who have applied. All accepted attendees should check their email this week for time-sensitive updates. A full attendees list will be posted shortly.|
@@ -59,4 +60,3 @@ See the [Hackathon webpage](http://www.caida.org/workshops/bgp-hackathon/1602/) 
    * Route Views: John Kemp
    * CSU/BGPMon: Christos Papadopoulos, Spiros Thanasoulas
    * RIPE-NCC: Robert Kisteleki, Romeo Zwart, Vesna Manojlovic
-
