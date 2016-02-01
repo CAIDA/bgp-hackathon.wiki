@@ -379,7 +379,7 @@ Develop your own Link-Rank algorithm
 **Interested Participants**: Daniel Kopp (1), Vasco Asturiano (1), Pierre-Antoine Vervier (1), Rachee Singh (1), Mingwei Zhang (1), Alexander Isavnin (2), Abhishek Dwaraki (2), Priyanka Kedalagudde (2), Roderick Fanou (2), Victor Sanchez (2), Yasuhiro Ohara (3)
 
 #####Team 1:  
- 1. -open-  
+ 1. Pierre-Antoine Vervier
  2. -open-  
  3. -open-  
  4. -open-  
