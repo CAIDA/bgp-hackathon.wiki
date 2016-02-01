@@ -719,7 +719,7 @@ It would be useful to be able to display variables related to performance.
 **Interested Participants**: Massimo Candela (1), Francesco Benedetto (1), Shane Alcock (2), Reza Motamedi (3), Maite Gonzalez Mendoza (3), Vasco Asturiano (3), Dmitry Kohmanyuk (3)
 
 #####Team 1:  
- 1. -open-  
+ 1. Massimo Candela  
  2. -open-  
  3. -open-  
  4. -open-  
