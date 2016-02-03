@@ -224,7 +224,7 @@ Comment from Tianbo Gu: _We can also add some other goals here. (a) BGP "failing
 **Interested Participants**: Christoph Dietzel (1), Maite Gonzalez Mendoza (1), Caterina Munoz (1), Tianbo Gu (1), Bruno Machado (1), Azzam Alsudais (2), Thomas Holterbach (1), Alejandro Acosta (2)
 
 #####Team 1:  
- 1. Christoph Dietzel  
+ 1. -open-  
  2. -open-  
  3. -open-  
  4. -open-  
@@ -432,7 +432,7 @@ If such a correlation is indeed possible, there may be several applications. In 
  1. Thomas Holterbach  
  2. Rachee Singh  
  3. Yi-Ching Chiu 
- 4. -open-  
+ 4. Christoph Dietzel 
  5. -open-  
 
 *****************************************************************************************************************
