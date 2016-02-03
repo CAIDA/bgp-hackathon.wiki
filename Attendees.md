@@ -6,7 +6,6 @@
 |<sub>Organizer</sub>|Alex Ma|CAIDA|
 |<sub>Domain Expert</sub>|Alexander Azimov|Qrator Labs|
 |<sub>Challenge participant</sub>|**Alexander Isavnin**|The Open Net Association|
-|<sub>Challenge participant</sub>|**Ali Safari Khatouni**|Politecnico di Torino|
 |<sub>Organizer</sub>|Alistair King|CAIDA|
 |<sub>Jury</sub>|Alvaro Retana|Cisco|
 |<sub>Domain Expert</sub>|Amogh Dhamdhere|CAIDA|
