@@ -89,12 +89,12 @@ The goal of the mPlane team participating the BGP Hackathon will be building an 
 * Visualize the queried results.
 
 **Proposed by**: Ali Safari Khatouni, Stefano Traverso  
-**Interested Participants:** Ali Safari Khatouni, Danilo Giordano  
+**Interested Participants:** Danilo Giordano  
 **Contacts:** ali.safari[at]polito.it, stefano.traverso[at]polito.it  
 
 #####Team 1:  
- 1. Ali Safari Khatouni   
- 2. Danilo Giordano  
+ 1. Danilo Giordano   
+ 2. -open-   
  3. -open-  
  4. -open-  
  5. -open-  
