@@ -16,7 +16,7 @@ The following is the preliminary agenda for the hackathon. Check back periodical
 |12:30 - 13:30|lunch|
 |13:30 - 18:30|work|
 |18:30 - 19:30|dinner|
-|19:30 - 23:59|work|
+|19:30 - 23:00|work|
 
 (The room will be closed from midnight Saturday to 7:30am Sunday morning)
 
