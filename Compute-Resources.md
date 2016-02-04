@@ -34,7 +34,7 @@ _Comet has 1944 compute nodes. Each with 24 CPUs,128GB RAM_
 
  - `/home/$USER`: for scripts, binaries etc. **Not** for data.
  - `/oasis/scratch/comet/$USER/temp_project`:  has 1.1PB available for your data
- - `/scratch/$USER/$SLURM_JOBID`  node-local SSD storage
+ - `/scratch/$USER/$SLURM_JOBID` 320GB of  node-local SSD storage
 
 ### Compute Nodes
 
