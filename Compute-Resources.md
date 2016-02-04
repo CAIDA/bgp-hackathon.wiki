@@ -31,15 +31,16 @@ _Comet has 1944 compute nodes. Each with 24 CPUs,128GB RAM_
  - **Do not overwrite .ssh/authorized_keys (append is fine)**
 
 ### Compute Nodes
- There are several ways to get access to compute nodes.
+ There are a couple ways to get access to compute nodes.
 
 From the login nodes:
- - `getnodes <node-count>`: Blocks until the scheduler assigns nodes. Will output the hostnames of the acquired nodes -- participants can then SSH directly to those nodes.
- - `my_hadoop`: provisions an Hadoop cluster on the fly (more info to come soon)
- - `my_spark`: provisions a Spark cluster on the fly (more info to come soon)
- - `qsub`: Use the scheduler (slurm) to run a batch job (for users already familiar with batch job submission)
+ - `get-nodes <node-count>`: Blocks until the scheduler assigns nodes. Will output the hostnames of the acquired nodes -- participants can then SSH directly to those nodes.
+ - `hadoop-bootstrap <node-count>`: provisions an Hadoop cluster on the fly
+ - `sbatch`: Submit a traditional job for batch processing (advanced)
 
-
+Once you have jobs running (i.e., you have been allocated compute nodes):
+ - `myjobs`: Lists the jobs you currently have
+ - `nodes <job-id>`: Lists the hostnames of compute nodes for the given job
 
 ### Data Storage
 
