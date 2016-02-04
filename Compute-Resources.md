@@ -4,7 +4,7 @@ We have secured an allocation on the Comet
 supercomputer located here at SDSC (http://comet.sdsc.edu).
 
 Teams will be allocated a user account upon formation, and they will be able to
-log in and use some simple scripts to obtain interactive access to compute nodes
+log in and use some simple scripts to obtain ssh access from your laptop, to compute nodes
 (each node has 24 CPUs and 128GB of RAM). There will also be scripts to
 dynamically allocate a dedicated Hadoop and/or Spark cluster within the
 supercomputer.
