@@ -71,7 +71,8 @@ Git: http://git.netsec.colostate.edu
 ## RIPE RIS
 RIPE NCC's BGP collector service; similar to RouteViews. BGP RIB dumps and update messages are available as downloadable dumps, as well as an experimental real-time streaming format (including custom filtering for peer, ASN, prefix, etc.) via websockets.
 
-Website: https://www.ripe.net/analyse/internet-measurements/routing-information-service-ris
+Hackathon information: http://www.ris.ripe.net/hackathon/
+Main Website: https://www.ripe.net/analyse/internet-measurements/routing-information-service-ris
 
 ## RIPEstat
 RIPEstat is a web-based interface that provides "everything you ever wanted to know" about IP address space, Autonomous System Numbers (ASNs), and related information for hostnames and countries in one place. It presents registration and routing data, DNS data, geographical information, abuse contacts and more from the RIPE NCC's internal data sets as well as from external sources, such as other Regional Internet Registries and IANA. RIPEstat's main web-based interface presents this information in the form of widgets that can be embedded on any webpage. It also provides an API to access the raw data for use in advanced applications.
