@@ -4,7 +4,7 @@ The following is the preliminary agenda for the hackathon. Check back periodical
 ### Day 0
 |Friday (Feb 5)|(optional)|
 |----|----|
-|19:00 - 21:00|informal pre-hackathon social for those already in town|
+|18:00 - 21:00|informal pre-hackathon social for those already in town at [Home Plate](http://www.yelp.com/biz/home-plate-sports-cafe-san-diego)|
 
 ### Day 1
 |Saturday (Feb 6)||
@@ -18,7 +18,7 @@ The following is the preliminary agenda for the hackathon. Check back periodical
 |18:30 - 19:30|dinner|
 |19:30 - 23:00|work|
 
-(The room will be closed from midnight Saturday to 7:30am Sunday morning)
+(The room will be closed from 11:00pm Saturday to 7:30am Sunday morning)
 
 ### Day 2
 |Sunday (Feb 7)||
