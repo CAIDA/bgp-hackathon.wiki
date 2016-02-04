@@ -62,6 +62,9 @@ Although Charthouse has not yet been publicly released, domain-experts will prov
 BGPmon is a next generation tool that monitors BGP routing information in real-time. BGPmon gathers BGP data from connected peers and provide realtime routing information in various formats, like XML.
 
 Website: http://www.bgpmon.io
+Git: http://git.netsec.colostate.edu
+[Readme file][3399]
+[3399]:http://git.netsec.colostate.edu/?p=bgpmon.git;a=blob_plain;f=README;h=1b7388deffaf449d5fd32aad4a1f30065f0b5fc0;hb=HEAD
 
 ## RIPE RIS
 RIPE NCC's BGP collector service; similar to RouteViews. BGP RIB dumps and update messages are available as downloadable dumps, as well as an experimental real-time streaming format (including custom filtering for peer, ASN, prefix, etc.) via websockets.
