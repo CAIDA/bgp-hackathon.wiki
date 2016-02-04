@@ -588,7 +588,7 @@ Additionally, these feature could be developed by other team members:
  2. Danilo Cicalese  
  3. Nicolas Vivet
  4. Kaname Nishizuka  
- 5. -open-  
+ 5. Danilo Giordano 
 
 *****************************************************************************************************************
 ## OUTAGES-1
