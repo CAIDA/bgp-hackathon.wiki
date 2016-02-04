@@ -55,4 +55,4 @@ Installed tools/libraries:
  - `bgpreader` (https://bgpstream.caida.org/docs/tools/bgpreader)
  - `bgpcorsaro` (https://bgpstream.caida.org/docs/tools/bgpcorsaro)
  - PyBGPStream (http://bgpstream.caida.org/docs/api/pybgpstream)
- - `pip` -- for installing Python packages (_do not use sudo_)
+ - `pip`: for installing Python packages (_do not use sudo_)
