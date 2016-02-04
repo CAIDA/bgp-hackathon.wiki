@@ -45,7 +45,7 @@ _Comet has 1944 compute nodes. Each with 24 CPUs,128GB RAM_
  - `my_spark`: provisions a Spark cluster on the fly (more info to come soon)
  - `qsub`: Use the scheduler (slurm) to run a batch job (for users already familiar with batch job submission)
 
-**Note:** Do not perform computation on login nodes (comet-lnX)
+**Note:** Do not perform computation on login nodes (comet-ln)
 
 ### Environment
 
