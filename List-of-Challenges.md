@@ -93,7 +93,7 @@ The goal of the mPlane team participating the BGP Hackathon will be building an 
 **Contacts:** ali.safari[at]polito.it, stefano.traverso[at]polito.it  
 
 #####Team 1:  
- 1. Danilo Giordano   
+ 1. -open-    
  2. -open-   
  3. -open-  
  4. -open-  
