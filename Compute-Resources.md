@@ -11,9 +11,9 @@ supercomputer.
 
 We have already installed the BGPStream stack on Comet, and expect to have
 software from the other platforms ready before Saturday. While Comet will be
-great for data- and compute-intensive processing, because we will not have root
-access on the compute nodes, it may prove too time-consuming to manually install
-non-standard software packages (e.g., database servers, etc.). As a result, we
+great for data- and compute-intensive processing, it may prove too time-consuming to manually install
+non-standard software packages (e.g., database servers, etc.), since we will not have root
+access on the compute nodes. As a result, we
 expect that participants may need to make use of their own laptops for running
 such services.
 
