@@ -24,6 +24,20 @@ Vivet: https://github.com/nizox/bgp-hackathon
 ## Comet Usage Notes
 _Comet has 1944 compute nodes. Each with 24 CPUs,128GB RAM_
 
+### General Usage Steps
+ 1. Copy code to `/home` on Comet  
+    e.g., `rsync -av /path/to/my/code/ USER@comet.sdsc.edu:my/code/`
+ 2. Edit/build/compile/test code
+ 3. Copy data needed to scratch on Comet  
+    e.g., `rsync -av /path/to/lots/of/data/ USER@comet.sdsc.edu:/oasis/scratch/comet/USER/temp_project/`
+ 4. Grab some compute resources  
+    e.g., `[USER@comet-ln2 ~]$ get-nodes 1`
+ 5. SSH to the compute node (use `myjobs` and `nodes` to get a list of compute nodes)
+    e.g., `[USER@comet-ln2 ~]$ ssh comet-17-17.sdsc.edu`
+ 6. Run processing!
+
+Note, compute resources are yours for 12 hours. Once you have nodes allocated, you can SSH in and out as if they are your own servers.
+
 ### Login Nodes (used to access compute nodes)
  - We will initially allocate one user account per team
  - Login via SSH to USER@comet.sdsc.edu
