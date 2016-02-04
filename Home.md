@@ -22,6 +22,7 @@ See the [Hackathon webpage](http://www.caida.org/workshops/bgp-hackathon/1602/) 
 |Dec 8, 2015|Open application period|<sub>Closed on January 11, 2016</sub>|
 |Dec 22, 2015|Deadline to apply for travel grant|<sub>No longer offering travel grants to new applicants</sub>|
 |Jan 11, 2016|Applications closed|<sub>Maximum capacity reached</sub>|
+|Feb 5, 2016|Pre-hackathon social|<sub>Friday, 6p-9p</sub>|
 |Feb 6-7, 2016|BGP Hackathon|<sub>Saturday, Sunday</sub>|
 |Feb 8-10, 2016|[NANOG San Diego](http://nanog.org/meetings/nanog66/home)|<sub>Monday, Tuesday, Wednesday</sub>|
 |Feb 10-12, 2016|[AIMS 2016 Workshop](http://www.caida.org/workshops/aims/1602/)|<sub>Wednesday, Thursday, Friday</sub>|
