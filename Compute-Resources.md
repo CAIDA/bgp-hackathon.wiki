@@ -17,7 +17,7 @@ access on the compute nodes_. As a result, we
 expect that participants may need to make use of their own laptops for running
 such services.
 
-If you're interested in playing around with BGPStream before the hackathon, you
+If you're interested in playing around with the various platforms before the hackathon, you
 may want to take a look at the Vagrant environment put together by Nicolas
 Vivet: https://github.com/nizox/bgp-hackathon
 
