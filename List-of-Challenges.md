@@ -381,7 +381,7 @@ Develop your own Link-Rank algorithm
 #####Team 1:  
  1. Pierre-Antoine Vervier
  2. Yasuhiro Ohara  
- 3. -open-  
+ 3. Daniel Kopp
  4. -open-  
  5. -open-  
 
