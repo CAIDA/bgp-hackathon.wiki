@@ -600,8 +600,9 @@ Additionally, these feature could be developed by other team members:
  3. Nicolas Vivet
  4. Kaname Nishizuka  
  5. Danilo Giordano 
-
-*****************************************************************************************************************
+ 6. Charles Brock
+ 7. Bruno Machado
+****************************************************************************************************************
 ## OUTAGES-1
 Automated detection of BGP outages.
 
