@@ -30,6 +30,6 @@ The following is the preliminary agenda for the hackathon. Check back periodical
 |13:30 - 17:30|work|
 |17:30 - 18:30|presentations|
 |18:30 - 19:30|break|
-|19:30 - 22:00|dinner party and awards ceremony (prizes!)|
+|19:30 - 22:00|dinner party and awards ceremony (prizes!) **_in a different building_**|
 
 In addition to the provided meals, there will also be snacks, fruit, and drinks available throughout the entire event.
