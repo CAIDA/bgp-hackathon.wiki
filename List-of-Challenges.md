@@ -62,9 +62,9 @@ plane as observed from different data and control plane VPs.
 **Contacts:** amogh[at]caida.org  
 
 #####Team 1:
-1. -open-
-2. -open-
-3. -open-
+1. Nathan Owens
+2. Andrew Mulhern
+3. Mark Iversen
 4. -open-
 5. -open-
 
@@ -696,9 +696,9 @@ A framework for operational route verification
 
 #####Team 1:  
  1. Mattijs Jonker
- 2. Nathan Owens  
- 3. Andrew Mulhern
- 4. Mark Iverson  
+ 2. -open-
+ 3. -open-
+ 4. -open-
  5. -open-  
 
 *****************************************************************************************************************
