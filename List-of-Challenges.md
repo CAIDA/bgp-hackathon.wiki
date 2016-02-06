@@ -144,7 +144,7 @@ Validate BGP updates based on RPKI data, i.e., check if the origin AS of an IP p
 **Interested Participants:** Randy Bush (1), Andreas Reuter (1), Emile Aben (1), Andrew Weiner (3)
 
 #####Team 1:  
- 1. Andreas Reuter  
+ 1. -open-  
  2. -open-  
  3. -open-  
  4. -open-  
