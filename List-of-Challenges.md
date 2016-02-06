@@ -26,8 +26,33 @@ or nearby computers over bluetooth, and display information provided by them, or
 **Proposed by**: Randy Bush  
 **Interested Participants:** Spiros Thanasoulas, Daniel Rammer  
 **Contacts:** randy@psg.com  
-  
-## STABILITY-1
+
+*****************************************************************************************************************  
+## PEERING-1
+
+**Motivation:**
+The PEERING BGP testbed enables a new style of routing research: the testbed peers with real networks at locations around the world to exchange routes and traffic, and researchers can grab a slice of the testbed to run experiments. Instead of passive observation of existing routes (which eliminates "what if" experiments) or modeling the network (which limits the realism because we cannot accurately capture all aspects of the Internet), experiments participate in the BGP ecosystem.
+
+While PEERING has been useful in a range of research projects, over time, it has hit two major hurdles:
+(a) Deploying an experiment requires configuration and handholding from PEERING operators, creating a barrier to entry.
+(b) As the testbed expands to more locations and more peers, the existing approach to operating it has produced substantial operational burden, leading to site downtime and other problems.
+
+In this project, we will redesign the PEERING infrastructure to scale better to support more researchers, richer experiments, and more sites. This work will include new approaches to:
+* The router software at sites
+* The "client" software that experiments run to connect to PEERING
+* The centralized component of PEERING that allocates resources to experiments, tracks experiments, and monitors sites
+
+**Tasks:**
+
+
+**Proposed by**: Brandon Schlinker    
+**Contacts:** team@peering.usc.edu  
+
+#####Team 1:
+1. Brandon Schlinker
+2. Italo Cunha
+
+*****************************************************************************************************************## STABILITY-1
 
 **Motivation:**
 Investigating the correlation between control and data plane
