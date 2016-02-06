@@ -394,6 +394,7 @@ Develop your own Link-Rank algorithm
  4. Priyanka Kedalagudde  
  5. Tianbo Gu
  6. Abhishek Dwaraki
+ 7. Alexander Isavnin
 
 *****************************************************************************************************************
 ## DATAPLANE-1
