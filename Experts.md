@@ -9,7 +9,7 @@ The following is a list of domain experts / mentors available to answer technica
 |Massimo Candela|RIPE NCC|BGPlay, RIPE Atlas, RIPE RIS, RIPE Stat|
 |Ítalo Cunha|Universidade Federal de Minas Gerais|PEERING|
 |Alberto Dainotti|CAIDA, UC San Diego|BGPStream, Charthouse|
-|Amogh Dhamdhere|CAIDA, UC San Diego||
+|Amogh Dhamdhere|CAIDA, UC San Diego|AS-Rank, Ark|
 |Xenofontas Dimitropoulos|FORTH| SDN, RIPE RIS, AS Rank |
 |Tim Evens|Cisco|BMP|
 |Tomonori Fujita|NTT Communications|GoBGP|
