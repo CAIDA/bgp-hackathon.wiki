@@ -109,25 +109,25 @@ The goal of the mPlane team participating the BGP Hackathon will be building an 
  4. Ankit Gupta
  5. -open-  
 
-## RPKI-1
-
 **Motivation:**
-Identify prefix hijacks.
+Longitudinal recording of RPKI based origin validation deployment. 
 
 **Background:**
-The Resource Public Key Infrastructure (RPKI) is a security framework dedicated to securing the Internet routing infrastructure. It uses cryptographic certificates to prove the ownership of Internet number resources (i.e. AS numbers and IP prefixes). Part of the RPKI are Route Origin Authorization (ROA) objects, which authorizes an autonomous system to originate one or more prefixes. 
+The Resource Public Key Infrastructure (RPKI) is a security framework dedicated to securing the Internet routing infrastructure. It uses cryptographic certificates to prove the ownership of Internet number resources (i.e. AS numbers and IP prefixes). Part of the RPKI are Route Origin Authorization (ROA) objects, which authorizes an autonomous system to originate one or more prefixes. BGP speaking routers can use ROAs in their routing decisions, for example rejecting invalid announcements.
+
 
 **Goals:**
-Validate BGP updates based on RPKI data, i.e., check if the origin AS of an IP prefix is authorized to announce this prefix. Compare the validation outcome with other approaches (e.g., heuristics developed during the hackathon). Discuss invalid BGP updates (do they indicate a mistake in the BGP announcements or in the RPKI data?).
+Start a platform for longitudinal study of propagation and deployment of RPKI based origin validation on the Internet.
 
 **Tasks:**
+* Static configuration of anchor and test. 
+* Dynamic configuration of anchor and test using the previously built config file
+* Using BGPStream to output routing decisions for anchor and test.
+* Analysis of BGPStreams output to infer origin validation policy.
+* Building a config file to control injection of announcements and capturing of routes using BGPStream.
 
-* Extend BGPStream to perform RPKI live validation using the [RTRlib](https://github.com/rtrlib/rtrlib).
-* Verify your implementation by, for example,
-  * observing [(RPKI) Routing Beacons](https://www.ripe.net/analyse/internet-measurements/routing-information-service-ris/current-ris-routing-beacons).
-  * injecting incorrect routes in PEERING.
-* Analyse all BGP updates (how many invalids, valids, and not found?).
-* Analyze invalid BGP updates in more detail (see [SIGCOMM'12](http://conferences.sigcomm.org/sigcomm/2012/paper/sigcomm/p103.pdf), for example).
+**Follow up tasks:**
+* Dynamic configuration of RPKI data. //Longterm, unclear
 
 
 **Background Literature:**
@@ -136,19 +136,8 @@ Validate BGP updates based on RPKI data, i.e., check if the origin AS of an IP p
 * S. Goldberg: [Why Is It Taking So Long to Secure Internet Routing?](http://queue.acm.org/detail.cfm?id=2668966), In: The Communications of the ACM (ACM Queue). October 2014.
 * Daniele Iamartino, Cristel Pelsser, Randy Bush. [Measuring BGP Route Origin Registration and Validation, PAM 2015](https://archive.psg.com/141223.route-origin-pam2015.pdf)
 
-* Comment from Andrew Weiner: _I believe there is significant overlap between this challenge and HIJACKS-1._
-
-
-**Proposed by**: Matthias Wählisch, Andreas Reuter  
 **Domain experts that can offer help:** Ethan Katz-Bassett, Brandon Schlinker, Chiara Orsini, Matthias Wählisch  
-**Interested Participants:** Randy Bush (1), Andreas Reuter (1), Emile Aben (1), Andrew Weiner (3)
-
-#####Team 1:  
- 1. -open-  
- 2. -open-  
- 3. -open-  
- 4. -open-  
- 5. -open-  
+**Interested Participants:** Randy Bush (1), Andreas Reuter (1), Emile Aben (1), Andrew Weiner (3) 
 
 *****************************************************************************************************************
 ## IXP-1
