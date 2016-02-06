@@ -39,6 +39,7 @@ See the [Hackathon webpage](http://www.caida.org/workshops/bgp-hackathon/1602/) 
 |:busts_in_silhouette: [[Attendees]]|Complete attendee list, including Domain Experts, Organizers, Jury|
 |:neckbeard: [[Experts]]| List of domain experts / mentors available to ask questions to|
 |:incoming_envelope: [[Mailing Lists]]|Ways to contact people involved with the hackathon|
+|:speech_balloon: [Chat room](https://bgp-hackathon.slack.com)|Real-time collaboration and chat via Slack|
 |:link: [Hackathon Webpage](http://www.caida.org/workshops/bgp-hackathon/1602/)|Hackathon background and administrative information|
 
 ***
