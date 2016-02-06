@@ -136,7 +136,7 @@ Start a platform for longitudinal study of propagation and deployment of RPKI ba
 * S. Goldberg: [Why Is It Taking So Long to Secure Internet Routing?](http://queue.acm.org/detail.cfm?id=2668966), In: The Communications of the ACM (ACM Queue). October 2014.
 * Daniele Iamartino, Cristel Pelsser, Randy Bush. [Measuring BGP Route Origin Registration and Validation, PAM 2015](https://archive.psg.com/141223.route-origin-pam2015.pdf)
 
-**Domain experts that can offer help:** Ethan Katz-Bassett, Brandon Schlinker, Chiara Orsini, Matthias Wählisch  
+**Domain experts that can offer help:** Randy Bush, Ethan Katz-Bassett, Brandon Schlinker, Chiara Orsini, Matthias Wählisch  
 **Interested Participants:** Randy Bush (1), Andreas Reuter (1), Emile Aben (1), Andrew Weiner (3) 
 
 *****************************************************************************************************************
