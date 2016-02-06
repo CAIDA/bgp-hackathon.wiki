@@ -36,14 +36,13 @@
 |<sub>Organizer</sub>|Ethan Katz-Bassett|University of Southern California|
 |<sub>Challenge participant</sub>|**Francesco Benedetto**|Roma Tre University|
 |<sub>Challenge participant</sub>|**Gavriil Chaviaras**|University of Crete , FORTH|
-|<sub>Jury</sub>|Geoff Huston|APNIC|
 |<sub>Jury</sub>|Geoff Voelker|UCSD|
 |<sub>Domain Expert</sub>|Italo Cunha|Universidade Federal de Minas Gerais|
 |<sub>Organizer</sub>|John Kemp|Routeviews|
 |<sub>Domain Expert</sub>|Joshua George|Google|
 |<sub>Challenge participant</sub>|**Kaname Nishizuka**|NTT Communications|
 |<sub>Domain Expert</sub>|Kaveh Ranjbar|RIPE NCC|
-|<sub>Domain Expert</sub>|kc claffy|CAIDA|
+|<sub>Jury</sub>|kc claffy|CAIDA|
 |<sub>Observer</sub>|Kevin Thompson|NSF|
 |<sub>Challenge participant</sub>|**Luca Sani**|CNR Pisa|
 |<sub>Challenge participant</sub>|**Maite Gonzalez**|NICLabs, Universidad de Chile|
