@@ -720,7 +720,7 @@ It would be useful to be able to display variables related to performance.
 
 #####Team 1:  
  1. Massimo Candela  
- 2. -open-  
+ 2. Maite Gonzalez 
  3. -open-  
  4. -open-  
  5. -open-  
