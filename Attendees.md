@@ -13,6 +13,7 @@
 |<sub>Challenge participant</sub>|**Andrew Mulhern**|Comcast|
 |<sub>Challenge participant</sub>|**Andrew Weiner**|Northwestern University |
 |<sub>Domain Expert</sub>|Anees  Shaikh|Google|
+|<sub>Challenge Participant</sub>|Ankit Gupta|University of Southern California|
 |<sub>Jury</sub>|Ann Cox|DHS|
 |<sub>Challenge participant</sub>|**Azzam Alsudais**|CU Boulder|
 |<sub>Domain Expert</sub>|Bradley Huffaker|CAIDA|
@@ -72,7 +73,9 @@
 |<sub>Domain Expert</sub>|Saif Hasan|Facebook|
 |<sub>Challenge participant</sub>|**Shane Alcock**|University of Waikato|
 |<sub>Organizer</sub>|Spiros Thanasoulas|Colorado State University|
+|<sub>Challenge participant</sub>|**Sunny Fugate**|SPAWAR|
 |<sub>Observer</sub>|Tanja Zseby|TU Wien|
+|<sub>Challenge participant</sub>|**Theo Zourzouvillys**|Jive Communications|
 |<sub>Observer</sub>|Thomas Augustine|SPAWAR Systems Center, Pacific|
 |<sub>Challenge participant</sub>|**Thomas Holterbach**|ETH Zurich|
 |<sub>Challenge participant</sub>|**Tianbo Gu**|University of Massachusetts, Amherst|
