@@ -391,8 +391,9 @@ Develop your own Link-Rank algorithm
  1. Pierre-Antoine Vervier
  2. Yasuhiro Ohara  
  3. Daniel Kopp
- 4. -open-  
- 5. -open-  
+ 4. Priyanka Kedalagudde  
+ 5. Tianbo Gu
+ 6. Abhishek Dwaraki
 
 *****************************************************************************************************************
 ## DATAPLANE-1
