@@ -102,12 +102,7 @@ The goal of the mPlane team participating the BGP Hackathon will be building an 
 *****************************************************************************************************************
 ## RPKI-42
 
-#####Team 1:  
- 1. Andreas Reuter  
- 2. Randy Bush  
- 3. Calvin Ardi
- 4. Ankit Gupta
- 5. -open-  
+
 
 **Motivation:**
 Longitudinal recording of RPKI based origin validation deployment. 
@@ -138,6 +133,13 @@ Start a platform for longitudinal study of propagation and deployment of RPKI ba
 
 **Domain experts that can offer help:** Randy Bush, Ethan Katz-Bassett, Brandon Schlinker, Chiara Orsini, Matthias Wählisch  
 **Interested Participants:** Randy Bush (1), Andreas Reuter (1), Emile Aben (1), Andrew Weiner (3) 
+
+#####Team 1:  
+ 1. Andreas Reuter  
+ 2. Randy Bush  
+ 3. Calvin Ardi
+ 4. Ankit Gupta
+ 5. -open-  
 
 *****************************************************************************************************************
 ## IXP-1
