@@ -191,7 +191,7 @@ Use BGPStream (e.g., pybgpstream or bgpreader) to observe changes. Option to coo
 
 * Comment from Italo Cunha: _I guess this is covered under "Understanding routing impact of adding/removing instances", but an interesting analysis would be to evaluate how many points you need to announce from to achieve a performance target, or predicting the impact of anycasting from extra locations._
 
-**Domain experts that can offer help**: Ethan Katz-Bassett, Chiara Orsini, Fontas Dimitropoulos  
+**Domain experts that can offer help**: Ethan Katz-Bassett, Chiara Orsini, Fontas Dimitropoulos, Alexander Azimov  
 **Interested Participants**: Wouter de Vries (1), Ricardo Schmidt (1), Danilo Cicalese (1), Gavriil Chaviaras (1), Petros Gigis (1), Azzam Alsudais (1), Nick Wolff (1), Roya Ensafi (1), Dmitry Kohmanyuk (1), Nathan Owens (1), Andrew Mulhern (1), Mark Iversen (1)
 
 #####Team 1:  
@@ -220,7 +220,7 @@ Comment from Christoph Dietzel: _Additionally to the upstream measurements I wou
 Comment from Tianbo Gu: _We can also add some other goals here. (a) BGP "failing" events can happen in Tier-1, T-ier2 or Tier-3 ISP. These failing event may trigger differenct influence on both control and data plane. We can measure such things when fail-over happens. (b) Analyze the failover process, and investigate if we have any methods to speed up the converge._
 
 **Proposed by**: Fontas Dimitropoulos    
-**Domain experts that can offer help**: Ethan Katz-Bassett, Chiara Orsini, Fontas Dimitropoulos     
+**Domain experts that can offer help**: Ethan Katz-Bassett, Chiara Orsini, Fontas Dimitropoulos, Alexander Azimov     
 **Interested Participants**: Christoph Dietzel (1), Maite Gonzalez Mendoza (1), Caterina Munoz (1), Tianbo Gu (1), Bruno Machado (1), Azzam Alsudais (2), Thomas Holterbach (1), Alejandro Acosta (2)
 
 #####Team 1:  
@@ -337,7 +337,7 @@ Make ASRank updated automatically continuously (e.g., per day).
 
 * Comment from Francisco Montoto: _Looks like a REST API for querying the data could add value to the data consumers_
 
-**Domain experts that can offer help**: Matthew Luckie, Brad Huffaker, Amogh Dhamdhere  
+**Domain experts that can offer help**: Matthew Luckie, Brad Huffaker, Amogh Dhamdhere, Alexander Azimov  
 **Interested Participants**: Alexander Isavnin (1), Roderick Fanou (1), Victor Sanchez (1), Maite Gonzalez Mendoza (2), Caterina Munoz (2), Yi-Ching Chiu (2), Dmitry Kohmanyuk (2), Nathan Owens (2), Yasuhiro Ohara (2), Andrew Mulhern (3)
 
 #####Team 1:  
@@ -375,7 +375,7 @@ Develop your own Link-Rank algorithm
 
 * Comment from Italo Cunha: _Might be worth considering traffic attraction in the challenge._
 
-**Domain experts that can offer help**: Chiara Orsini, Fontas Dimitropoulos, Ethan Katz-Bassett, Emile Aben  
+**Domain experts that can offer help**: Chiara Orsini, Fontas Dimitropoulos, Ethan Katz-Bassett, Emile Aben, Alexander Azimov  
 **Interested Participants**: Daniel Kopp (1), Vasco Asturiano (1), Pierre-Antoine Vervier (1), Rachee Singh (1), Mingwei Zhang (1), Alexander Isavnin (2), Abhishek Dwaraki (2), Priyanka Kedalagudde (2), Roderick Fanou (2), Victor Sanchez (2), Yasuhiro Ohara (3)
 
 #####Team 1:  
@@ -425,7 +425,7 @@ If such a correlation is indeed possible, there may be several applications. In 
 
 * Rahul Hiran: _I have already tried to accomplish such a task in my research paper "PrefiSec: A Distributed Alliance Framework for Collaborative BGP Monitoring and Prefix-based Security"._
 
-**Domain experts that can offer help**: Ethan Katz-Bassett, Italo Cunha, Matthew Luckie, Young Hyun, Emile Aben  
+**Domain experts that can offer help**: Ethan Katz-Bassett, Italo Cunha, Matthew Luckie, Young Hyun, Emile Aben, Alexander Azimov  
 **Interested Participants**: Reza Motamedi (1), Wouter de Vries (2), Christoph Dietzel (2), M. Jonker (1), Andrew Weiner (1), Pierre-Antoine Vervier (2), Rachee Singh (2), Thomas Holterbach (2), Mark Iversen (2), Adriano Faggiani (1), Roderick Fanou (3), Victor Sanchez (3)
 
 #####Team 1:  
@@ -532,7 +532,7 @@ Tool based on trace routes and continuous monitoring of BGP updates from sources
 * Comment from Nicolas Vivet: _Once BGP hijacks are detected in real time (see HIJACKS-2), it might be possible to filter events on interesting prefixes and/or ASNs and announce, as a result, more specific prefixes, for example, using ExaBGP. However, this solution is potentially limited if the hijacker already announces one or more /24.
 It might also be possible to make use of probes from RIPE Atlas to measure where the traffic is going by issuing traceroutes to the hijacked prefix. These feature could be developed during the hackathon._
 
-**Domain experts that can offer help**: Ethan Katz-Bassett, Brandon Schlinker, Chiara Orsini, Alberto Dainotti  
+**Domain experts that can offer help**: Ethan Katz-Bassett, Brandon Schlinker, Chiara Orsini, Alberto Dainotti, Alexander Azimov  
 **Interested Participants**: Nicolas Vivet (1), Mingwei Zhang (2), Danilo Cicalese (2), M. Jonker (2), Andrew Weiner (2), Bruno Machado (2), Roya Ensafi (2), Gavriil Chaviaras (2), Petros Gigis (2), Wouter de Vries (3), Christoph Dietzel (3), Yi-Ching Chiu (3), Alejandro Acosta (1)
 
 #####Team 1:  
@@ -580,7 +580,7 @@ Additionally, these feature could be developed by other team members:
 -interface to visualize current BGP hijacks
 -Twitter/email connector to send alerts when an hijack is happening_
 
-**Domain experts that can offer help**: Alberto Dainotti, Chiara Orsini, Alistair King, Ethan Katz-Bassett, Spiros Thanasoulas, Christos Papadopoulos  
+**Domain experts that can offer help**: Alberto Dainotti, Chiara Orsini, Alistair King, Ethan Katz-Bassett, Spiros Thanasoulas, Christos Papadopoulos, Alexander Azimov  
 **Interested Participants**: Ruwaifa Anwar (1), Calvin Ardi (1), kaname nishizuka (1), Adriano Faggiani (2), Daniel Kopp (2), Vasco Asturiano (2), Emile Aben (2), Nicolas Vivet (2), Alexander Isavnin (3), Danilo Cicalese (3), Pierre-Antoine Vervier (3), Mark Iversen (3)
 
 #####Team 1:  
@@ -602,7 +602,7 @@ to accomplish:
 - implement a client program to the db cluster that populates the keyspace
 - either through plain CQL or via using spark write a correlating detector function.we can run that periodically or via signaling the daemon.
 
-**Domain experts that can offer help**: Spiros Thanasoulas, Christos Papadopoulos  
+**Domain experts that can offer help**: Spiros Thanasoulas, Christos Papadopoulos, Alexander Azimov  
 **Interested Participants**: Calvin Ardi (2), Roya Ensafi (3), Daniel Kopp (3)
 
 #####Team 1:  
