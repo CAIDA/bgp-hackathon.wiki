@@ -746,9 +746,9 @@ It would be useful to be able to display variables related to performance.
 **Domain experts that can offer help**: Brad Huffaker, Young Hyun, Matthew Luckie, Ethan Katz-Bassett, Saif Hasan
 **Interested Participants**: Massimo Candela (1), Francesco Benedetto (1), Shane Alcock (2), Reza Motamedi (3), Maite Gonzalez Mendoza (3), Vasco Asturiano (3), Dmitry Kohmanyuk (3)
 
-#####Team 1:  
- 1. Massimo Candela  
- 2. Maite Gonzalez 
+#####Team 1: 
+ 1. -open-  
+ 2. -open-   
  3. -open-  
  4. -open-  
  5. -open-  
@@ -774,11 +774,11 @@ Note: It would be nice if this server did not need to have one BGPStream instanc
 **Interested Participants**: Massimo Candela (2), Randy Bush (2), Francesco Benedetto (2), Nick Wolff (2), Shane Alcock (3), Mingwei Zhang ( 3.  
 
 #####Team 1:  
- 1. randy
- 2. -open-  
- 3. -open-  
- 4. -open-  
- 5. -open-  
+ 1. Massimo Candela  
+ 2. Maite Gonzalez 
+ 3. Saif Hasan
+ 4. Francesco Benedetto
+
 
 *****************************************************************************************************************
 
@@ -805,8 +805,9 @@ The system should consist of a REST API and a user-facing web application levera
 **Domain experts that can offer help**: Saif Hasan
 
 #####Team 1:
-1. -open-
-2. -open-
+1. Vasco Asturiano
+2. Pierre-Antoine Vervier
 3. -open-
 4. -open-
 5. -open-
+6. Non competing Expert: Bradley Huffaker
