@@ -192,7 +192,7 @@ Currently, BIRD is the dominant route server implementation and lacks a BMP impl
 **Interested Participants**: Daniel Kopp, Christoph Dietzel  
 
 #####Team 1:  
- 1. Daniel Kopp  
+ 1. -open-  
  2. -open-
  3. -open-  
  4. -open-  
