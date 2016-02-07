@@ -49,8 +49,8 @@ In this project, we will redesign the PEERING infrastructure to scale better to 
 **Contacts:** team@peering.usc.edu  
 
 #####Team 1:
-1. Brandon Schlinker
-2. Italo Cunha
+1. Non competing Expert: Brandon Schlinker
+2. Non competing Expert: Italo Cunha
 
 *****************************************************************************************************************
 ## STABILITY-1
