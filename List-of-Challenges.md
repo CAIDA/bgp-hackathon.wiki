@@ -624,6 +624,7 @@ Additionally, these feature could be developed by other team members:
  6. Charles Brock
  7. Bruno Machado
 ****************************************************************************************************************
+
 ## OUTAGES-1
 Automated detection of BGP outages.
 
