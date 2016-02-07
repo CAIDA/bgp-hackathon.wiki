@@ -52,7 +52,8 @@ In this project, we will redesign the PEERING infrastructure to scale better to 
 1. Brandon Schlinker
 2. Italo Cunha
 
-*****************************************************************************************************************## STABILITY-1
+*****************************************************************************************************************
+## STABILITY-1
 
 **Motivation:**
 Investigating the correlation between control and data plane
