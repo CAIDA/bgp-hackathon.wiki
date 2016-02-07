@@ -109,4 +109,4 @@ and they might reconstruct an entire RIB just from that one peer.
 
 Periscope is an overlay measurement platform which provides a standardized interface to Looking Glass (LG) servers deployed by individual AS and IXP operators. Periscope offers a RESTful API that can be used to retrieve the available LG vantage points, issue measurements for three types of LG commands (`show ip bgp`, `traceroute`, `ping`), query the status of measurements and retrieve the output in three different formats (json, iplane or the raw format returned by the LG). Periscope imposes two limits (a user-specific and a global) on the frequency and number of requests issued to each LG in order to ensure that the querying rates will conform to the intended LG usage and prevent misuse that can overwhelm the LGs with excessive number of requests. 
 
-Documentation: http://www.caida.org/tools/utilities/looking-glass-api/
+Documentation: http://104.197.64.148/docs/howto.php
