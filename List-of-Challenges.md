@@ -666,8 +666,14 @@ OpenConfig support for Quagga / BIRD / gobgp
 **Domain experts that can offer help**: Anees Shaikh, Ethan Katz-Bassett, Chiara Orsini, Alistair King   
 **Interested Participants**: Rob Shakir (1)
 
+
 #####Team 1:  
- 1. -open-  
+ 1. Non competing Expert: Anees Shaikh
+ 1. Non competing Expert: Rob Shakir 
+ 1. Theo Zourzouvillys
+ 1. 
+
+
  2. -open-  
  3. -open-  
  4. -open-  
