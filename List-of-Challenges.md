@@ -728,6 +728,8 @@ A framework for operational route verification
 **Domain experts that can offer help**: Anees Shaikh, Ethan Katz-Bassett, Chiara Orsini, Alistair King  
 **Interested Participants**: M. Jonker (3), Rachee Singh (3), Tianbo Gu (3), Rob Shakir (3)
 
+Mattijs got familiar with PyBGPStream and worked on mapping BGP RIBS to OpenConfig's Yang model for RIBS (openconfig-rib-bgp). Future steps: Develop a simple language to express validation predicates etc. as explained in the Goals section.
+
 #####Team 1:  
  1. Mattijs Jonker
  2. -open-
