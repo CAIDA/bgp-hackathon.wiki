@@ -666,6 +666,8 @@ OpenConfig support for Quagga / BIRD / gobgp
 **Domain experts that can offer help**: Anees Shaikh, Ethan Katz-Bassett, Chiara Orsini, Alistair King   
 **Interested Participants**: Rob Shakir (1)
 
+**Accomplished**: Completed a prototype to extract data from Quagga BGPd and present in OpenConfig structure and format. Tested with several actual network BGP configurations.
+Future steps: extend to be able to set configuration values using OpenConfig.
 
 #####Team 1:  
 
