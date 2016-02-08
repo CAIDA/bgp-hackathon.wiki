@@ -668,17 +668,15 @@ OpenConfig support for Quagga / BIRD / gobgp
 
 
 #####Team 1:  
- 1. Non competing Expert: Anees Shaikh
- 1. Non competing Expert: Rob Shakir 
+
  1. Theo Zourzouvillys
- 1. 
-
-
- 2. -open-  
- 3. -open-  
- 4. -open-  
- 5. -open-  
-
+ 2. Rob Shakir
+ 3. Mattijs Jonker
+ 4. -open-
+ 5. -open-
+ 6. Non competing Expert: Anees Shaikh
+ 7. Non competing Expert: Josh George
+ 
 *****************************************************************************************************************
 ## OPENCONFIG-2 
 OpenConfig-based normalization of configuration and monitoring for research/measurement testbeds (PEERING, BGPStream, BGPMon, RouteViews, RIPE RIS)
