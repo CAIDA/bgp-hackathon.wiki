@@ -10,24 +10,6 @@ Feedback/content can be provided in different ways:
 Participants will have the chance to make their final team and challenge selection on the 1st morning of the hackathon event. However, below you will find preliminary associations of participants with challenges based on expressed preferences and/or their expertise.
 
 *****************************************************************************************************************
-## PEBBLEWATCH-1 (sideproject)
-
-**Motivation**
-Create a monitoring widget for the pebble watch to allow it to display possible prefix hijacks, AS-path detours or BGP link states.
-
-**Background** 
-The pebble watch is running a variant of the FreeRTOS kernel named PebbleOS. It can communicate with smartphones
-or nearby computers over bluetooth, and display information provided by them, or fetched directly from the web (?)
-
-**Tasks**
- 1. Investigate the possibility of either using pebble.js or a custom app on a smartphone to fetch live data either from the BGPMon web interface or from other sources.
- 2. For the bgpmon source case, if needed create a custom web API for the watch that only provides back the relevant info that it can display
-
-**Proposed by**: Randy Bush  
-**Interested Participants:** Spiros Thanasoulas, Daniel Rammer  
-**Contacts:** randy@psg.com  
-
-*****************************************************************************************************************  
 ## PEERING-1
 
 **Motivation:**
@@ -825,3 +807,21 @@ The system should consist of a REST API and a user-facing web application levera
 4. -open-
 5. -open-
 6. Non competing Expert: Bradley Huffaker
+
+## PEBBLEWATCH-1 (sideproject)
+
+**Motivation**
+Create a monitoring widget for the pebble watch to allow it to display possible prefix hijacks, AS-path detours or BGP link states.
+
+**Background** 
+The pebble watch is running a variant of the FreeRTOS kernel named PebbleOS. It can communicate with smartphones
+or nearby computers over bluetooth, and display information provided by them, or fetched directly from the web (?)
+
+**Tasks**
+ 1. Investigate the possibility of either using pebble.js or a custom app on a smartphone to fetch live data either from the BGPMon web interface or from other sources.
+ 2. For the bgpmon source case, if needed create a custom web API for the watch that only provides back the relevant info that it can display
+
+**Proposed by**: Randy Bush  
+**Interested Participants:** Spiros Thanasoulas, Daniel Rammer  
+**Contacts:** randy@psg.com  
+
