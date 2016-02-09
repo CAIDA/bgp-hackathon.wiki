@@ -1,12 +1,12 @@
 |Role|Full Name|Insitution/Affiliation|
 |---|---|---|
 |<sub>Challenge participant</sub>|**Abhishek Dwaraki**|University of Massachusetts, Amherst|
-|<sub>Organizer</sub>|Alberto Dainotti|CAIDA|
+|<sub>Organizer/Expert</sub>|Alberto Dainotti|CAIDA|
 |<sub>Challenge participant</sub>|**Alejandro Acosta**|LACNIC|
 |<sub>Organizer</sub>|Alex Ma|CAIDA|
 |<sub>Domain Expert</sub>|Alexander Azimov|Qrator Labs|
 |<sub>Challenge participant</sub>|**Alexander Isavnin**|The Open Net Association|
-|<sub>Organizer</sub>|Alistair King|CAIDA|
+|<sub>Organizer/Expert</sub>|Alistair King|CAIDA|
 |<sub>Jury</sub>|Alvaro Retana|Cisco|
 |<sub>Domain Expert</sub>|Amogh Dhamdhere|CAIDA|
 |<sub>Challenge participant</sub>|**Andreas Reuter**|Freie Universitat Berlin|
@@ -17,14 +17,14 @@
 |<sub>Jury</sub>|Ann Cox|DHS|
 |<sub>Challenge participant</sub>|**Azzam Alsudais**|CU Boulder|
 |<sub>Domain Expert</sub>|Bradley Huffaker|CAIDA|
-|<sub>Organizer</sub>|Brandon Schlinker|University of Southern California|
+|<sub>Organizer/Expert</sub>|Brandon Schlinker|University of Southern California|
 |<sub>Challenge participant</sub>|**Bruno Machado**|Universidade Federal de Minas Gerais|
 |<sub>Challenge participant</sub>|**Calvin Ardi**|University of Southern California|
 |<sub>Challenge participant</sub>|**Caterina Munoz**|Universidad de Chile, NicLabs Chile|
 |<sub>Challenge participant</sub>|**Charles Brock**|ICASA / NMT|
 |<sub>Domain Expert</sub>|Chiara Orsini|CAIDA|
 |<sub>Challenge participant</sub>|**Christoph Dietzel**|DE-CIX / TU Berlin|
-|<sub>Organizer</sub>|Christos Papadopoulos|Colorado State University|
+|<sub>Organizer/Expert</sub>|Christos Papadopoulos|Colorado State University|
 |<sub>Organizer</sub>|Cindy Wong|CAIDA|
 |<sub>Domain Expert</sub>|Colin Petrie|RIPE NCC|
 |<sub>Observer</sub>|Collin Anderson|Measurement Lab|
@@ -39,7 +39,7 @@
 |<sub>Challenge participant</sub>|**Gavriil Chaviaras**|University of Crete , FORTH|
 |<sub>Jury</sub>|Geoff Voelker|UCSD|
 |<sub>Domain Expert</sub>|Italo Cunha|Universidade Federal de Minas Gerais|
-|<sub>Organizer</sub>|John Kemp|Routeviews|
+|<sub>Organizer/Expert</sub>|John Kemp|Routeviews|
 |<sub>Domain Expert</sub>|Joshua George|Google|
 |<sub>Challenge participant</sub>|**Kaname Nishizuka**|NTT Communications|
 |<sub>Domain Expert</sub>|Kaveh Ranjbar|RIPE NCC|
@@ -66,7 +66,7 @@
 |<sub>Challenge participant</sub>|**Reza Motamedi**|University of Oregon|
 |<sub>Challenge participant</sub>|**Ricardo Schmidt**|University of Twente|
 |<sub>Challenge participant</sub>|**Rob Shakir**|Jive Communications|
-|<sub>Organizer</sub>|Robert Kisteleki|RIPE NCC|
+|<sub>Organizer/Expert</sub>|Robert Kisteleki|RIPE NCC|
 |<sub>Challenge participant</sub>|**Roderick Fanou**|CAIDA / IMDEA Networks Institute|
 |<sub>Challenge participant</sub>|**Roya Ensafi**|Princeton University|
 |<sub>Challenge participant</sub>|**Ruwaifa Anwar**|Stony Brook University, New York|
@@ -86,7 +86,7 @@
 |<sub>Challenge participant</sub>|**Victor Sanchez Aguero**|Carlos III University|
 |<sub>Domain Expert</sub>|Wataru Ishida|NTT Communications|
 |<sub>Challenge participant</sub>|**Wouter de Vries**|University of Twente|
-|<sub>Organizer</sub>|Xenofontas Dimitropoulos|University of Crete / FORTH|
+|<sub>Organizer/Expert</sub>|Xenofontas Dimitropoulos|University of Crete / FORTH|
 |<sub>Challenge participant</sub>|**Yasuhiro Ohara**|NTT Communications|
 |<sub>Challenge participant</sub>|**Yi-Ching Chiu**|University of Southern California|
 |<sub>Domain Expert</sub>|Young Hyun|CAIDA|
