@@ -34,7 +34,7 @@
 |<sub>Challenge participant</sub>|**Dmitry Kohmanyuk**|UA|
 |<sub>Domain Expert</sub>|Emile Aben|RIPE NCC|
 |<sub>Observer</sub>|Erin Kenneally|DHS|
-|<sub>Organizer</sub>|Ethan Katz-Bassett|University of Southern California|
+|<sub>Organizer/Expert</sub>|Ethan Katz-Bassett|University of Southern California|
 |<sub>Challenge participant</sub>|**Francesco Benedetto**|Roma Tre University|
 |<sub>Challenge participant</sub>|**Gavriil Chaviaras**|University of Crete , FORTH|
 |<sub>Jury</sub>|Geoff Voelker|UCSD|
@@ -72,7 +72,7 @@
 |<sub>Challenge participant</sub>|**Ruwaifa Anwar**|Stony Brook University, New York|
 |<sub>Domain Expert</sub>|Saif Hasan|Facebook|
 |<sub>Challenge participant</sub>|**Shane Alcock**|University of Waikato|
-|<sub>Organizer</sub>|Spiros Thanasoulas|Colorado State University|
+|<sub>Organizer/Expert</sub>|Spiros Thanasoulas|Colorado State University|
 |<sub>Challenge participant</sub>|**Sunny Fugate**|SPAWAR|
 |<sub>Observer</sub>|Tanja Zseby|TU Wien|
 |<sub>Challenge participant</sub>|**Theo Zourzouvillys**|Jive Communications|
