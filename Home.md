@@ -6,6 +6,7 @@ See the [Hackathon webpage](http://www.caida.org/workshops/bgp-hackathon/1602/) 
 ## News and Updates
 |Date|Announcement|
 |---|---|
+|Feb&nbsp;8&nbsp;2016|The 1st BGP Hackathon was a success! The winners and [results of the hackathon](https://github.com/CAIDA/bgp-hackathon/wiki/Results-of-the-Hackathon) are posted.|
 |Jan&nbsp;29&nbsp;2016|The [[Jury]] has been finalized.|
 |Jan&nbsp;15&nbsp;2016|Challenge participants: Emails have gone out regarding team formation. Check your inboxes, request your github write access, and sign up for a team on the [[List of Challenges]].|
 |Jan&nbsp;12,&nbsp;2016|A complete list of accepted [BGP Hackathon Attendees](https://github.com/CAIDA/bgp-hackathon/wiki/Attendees) is posted.|
@@ -33,7 +34,7 @@ See the [Hackathon webpage](http://www.caida.org/workshops/bgp-hackathon/1602/) 
 |:no_entry_sign: **Applications closed**|Sorry, applications for this year's hackathon are no longer being accepted|
 |:clipboard: [[Agenda]]|Up-to-date agenda|
 |:white_check_mark: [Format and Rules](https://github.com/CAIDA/bgp-hackathon/wiki/Format-and-Rules) | Criteria, rules, prizes |
-|:trophy: [Prizes](https://github.com/CAIDA/bgp-hackathon/wiki/Format-and-Rules#prizes) | A prize for each member of the top three teams|
+|:trophy: [Winners](https://github.com/CAIDA/bgp-hackathon/wiki/Results-of-the-Hackathon) | The top winning teams|
 |:package: [[Platforms Documentation]]|Brief descriptions of platforms available|
 |:dart: [List of Challenges](https://github.com/CAIDA/bgp-hackathon/wiki/List-of-Challenges) | Candidate challenges/projects|
 |:busts_in_silhouette: [[Attendees]]|Complete attendee list, including Domain Experts, Organizers, Jury|
