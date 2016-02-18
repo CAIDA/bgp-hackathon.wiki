@@ -366,13 +366,12 @@ Develop your own Link-Rank algorithm
 **Interested Participants**: Daniel Kopp (1), Vasco Asturiano (1), Pierre-Antoine Vervier (1), Rachee Singh (1), Mingwei Zhang (1), Alexander Isavnin (2), Abhishek Dwaraki (2), Priyanka Kedalagudde (2), Roderick Fanou (2), Victor Sanchez (2), Yasuhiro Ohara (3)
 
 #####Team 1:  
- 1. Pierre-Antoine Vervier
- 2. Yasuhiro Ohara  
- 3. Daniel Kopp
- 4. Priyanka Kedalagudde  
- 5. Tianbo Gu
- 6. Abhishek Dwaraki
- 7. Alexander Isavnin
+ 1. Yasuhiro Ohara  
+ 2. Daniel Kopp
+ 3. Priyanka Kedalagudde  
+ 4. Tianbo Gu
+ 5. Abhishek Dwaraki
+ 6. Alexander Isavnin
 
 *****************************************************************************************************************
 ## DATAPLANE-1
