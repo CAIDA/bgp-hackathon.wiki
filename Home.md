@@ -1,10 +1,9 @@
 # CAIDA BGP Hackathon: Feb 6-7, 2016
+![BGP Hackathon 2016](https://www.caida.org/workshops/bgp-hackathon/1602/images/hackDSC_2937_00031.png)
+
 CAIDA, in cooperation with CSU, USC, UFMG, FORTH, Route Views, RIPE NCC, hosted a BGP Hackathon on the 6-7th of February 2016 at UC San Diego (La Jolla, CA, USA). The theme of the hackathon is "live BGP measurements and monitoring." 
 
 See the [Hackathon webpage](http://www.caida.org/workshops/bgp-hackathon/1602/) for background information.
-
-![BGP Hackathon 2016](https://www.caida.org/workshops/bgp-hackathon/1602/images/hackDSC_2937_00031.png)
-![BGP Hackathon 2016](https://www.caida.org/workshops/bgp-hackathon/1602/images/hackDSC_2970_00002bgphack.png)
 
 ## News and Updates
 |Date|Announcement|
@@ -19,6 +18,8 @@ See the [Hackathon webpage](http://www.caida.org/workshops/bgp-hackathon/1602/) 
 |Dec&nbsp;21,&nbsp;2015|We've clarified the [travel grant information](http://www.caida.org/workshops/bgp-hackathon/1602/index.xml#travelgrants) for applicants.|
 |Dec&nbsp;18,&nbsp;2015|Only a few more days to apply for travel grants (Tuesday, Dec 22)! Space at the hotel within walking distance from the hackathon site is filling up, so we're only going to make reservations for as many people as we have accepted! Late applicants will have to book their own hotels at another location and make their own transportation arrangements to get to the hackathon site on campus!|
 |Dec&nbsp;16,&nbsp;2015|Feedback and suggestions on new challenges are welcome! Added [IXP-1](https://github.com/CAIDA/bgp-hackathon/wiki/List-of-Challenges#ixp-1) and [MPLANE-1](https://github.com/CAIDA/bgp-hackathon/wiki/List-of-Challenges#mplane-1) to the challenge list.|
+
+![BGP Hackathon 2016](https://www.caida.org/workshops/bgp-hackathon/1602/images/hackDSC_2970_00002bgphack.png)
 
 ## Noteworthy dates
 |Date|Event|Details|
